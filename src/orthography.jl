@@ -204,7 +204,8 @@ const OXIA = let d = Dict{Char,Char}()
     for cp in 0x1F71:0x1FFB
         c = Char(cp)
         n = Unicode.normalize(string(c), :NFC)
-        if length(n) == 1 && first(n) != c
+        # Skip U+1FBE (prosgegrammeni), which also normalizes to plain iota.
+        if cp != 0x1FBE && length(n) == 1 && first(n) != c
             d[first(n)] = c
         end
     end

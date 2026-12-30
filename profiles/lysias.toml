@@ -1,0 +1,10 @@
+# Example profile. Use with --profile profiles/lysias.toml
+name = "lysias"
+base = "attic"              # inherit from a built-in profile
+dialects = ["attic", "prose"]
+mode = "rank"               # "filter" drops other dialects, "rank" lists them last
+unaugmented = false
+open_compounds = "never"    # "fallback", "always" or "never"
+exclude = ["poetic", "dialect_conflict"]
+crasis_agreement = true
+variants = ["lowercase", "elision", "prodelision", "spelling", "crasis", "enclitic_suffix"]

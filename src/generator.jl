@@ -58,10 +58,8 @@ function derive(L::Lexicon, r::Root, d::Derivation)
         if has(d.flags, FL_ALPHA_AFTER_EIR) && !eir
             return out
         end
-        if s0.base == 'η' && eir && !has(r.flags, FL_KEEP_ETA)
-            compatible(r.dialects, D_EPIC | D_IONIC) || return out
-            dial = D_EPIC | D_IONIC
-        end
+        # η suffixes stay available after ε, ι, ρ in every dialect, as in
+        # Morpheus. The -έω verbs need them (ποιήσω).
         s0.diaeresis && !(isempty(r.form) || isvowel(r.form[end])) && return out
     end
     suf = d.suffix
@@ -302,8 +300,7 @@ function build(L::Lexicon, x::WholeForm; prefix::Prefix=NO_PREFIX)
     flags = x.flags
     if !isverb(x.class)
         if !(x.accent in (ACC_FIXED, ACC_NONE, ACC_ENCLITIC)) && !hasaccent(w)
-            spec = nominal_accent(w, Word(), x.class, f, x.accent == ACC_ENCLITIC ? ACC_RECESSIVE : x.accent,
-                ACC_RECESSIVE, flags, flags)
+            spec = nominal_accent(w, Word(), x.class, f, x.accent, ACC_RECESSIVE, flags, flags)
             w = accentuate(w, length(w), spec)
         end
         x.accent == ACC_ENCLITIC && hasaccent(w) &&
@@ -380,6 +377,7 @@ end
 generate(L::Lexicon, lexeme::AbstractString, q::AbstractString; kw...) = generate(L, lexeme, Features(q); kw...)
 
 function generate(L::Lexicon, i::Int, q::Features=NO_FEATURES; profile=ALL_DIALECTS)
+    profile isa AbstractString && (profile = Morpheus2027.profile(profile))
     out = Generated[]
     keep(g) = matches(g.features, q) && accepts(profile, g) && push!(out, g)
     jobs = Tuple{Int,Prefix}[(i, NO_PREFIX)]

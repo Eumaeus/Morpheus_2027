@@ -109,7 +109,7 @@ end
 
 function with_suffix(c::Ctx, w::Word)
     hits = cased(c, w)
-    if isempty(hits) && enabled(c, :enclitic_suffix) && length(w) > 4 && letters(w[end-2:end]) == "περ"
+    if isempty(hits) && enabled(c, :enclitic_suffix) && length(w) > 3 && letters(w[end-2:end]) == "περ"
         for (g, tr) in cased(c, w[1:end-3])
             isverb(g.class) || push!(hits, (g, vcat(["suffix:-περ"], tr)))
         end
@@ -188,12 +188,12 @@ function all_passes(A::Analyzer, w::Word, p::Profile, elided::Bool, rej)
     return hits
 end
 
-function prodelision(A::Analyzer, w::Word, p::Profile, rej)
+function prodelision(A::Analyzer, w::Word, p::Profile, rej; elided::Bool=false)
     hits = Hit[]
     for v in ('ε', 'α')
-        h = all_passes(A, vcat([Letter(v; breath=SMOOTH)], w), p, false, rej)
+        h = all_passes(A, vcat([Letter(v; breath=SMOOTH)], w), p, elided, rej)
         if isempty(h) && (v == 'ε' || !hasaccent(w))
-            h = all_passes(A, vcat([Letter(v; breath=SMOOTH, accent=ACUTE)], stripaccent(w)), p, false, rej)
+            h = all_passes(A, vcat([Letter(v; breath=SMOOTH, accent=ACUTE)], stripaccent(w)), p, elided, rej)
         end
         for (g, tr) in h
             push!(hits, (g, vcat(["prodelision:" * string(v)], tr)))
@@ -218,12 +218,20 @@ end
 
 function to_analysis(L::Lexicon, token::String, g::Generated, tr::Vector{String})
     x = g.lexeme != 0 ? L.lexemes[g.lexeme] : nothing
-    return Analysis(token, to_unicode(g.form), lemma(L, g), x === nothing ? L.lexemes[g.base].id * "+" * join(g.preverbs, '+') : x.id,
+    return Analysis(token, to_unicode(g.form), lemma(L, g),
+        x === nothing ? L.lexemes[g.base].id * "+" * join(g.preverbs, '+') : x.id,
         comparison_key(L, g), pos_of(g), g.features, g.class.id, g.dialects, g.flags,
         x === nothing ? String[] : get(L.links, g.lexeme, String[]),
         g.stem_id, g.rule_id, vcat(tr, g.trace), g.source,
         x !== nothing && !x.provisional,
-        x === nothing || !haskey(L.aliases, g.lexeme) ? NO_TRACE : [L.lexemes[j].key for j in L.aliases[g.lexeme]])
+        x === nothing ? NO_TRACE : aliases_of(L, g))
+end
+
+function aliases_of(L::Lexicon, g::Generated)
+    a = get(L.aliases, g.lexeme, NO_TRACE)
+    (isempty(L.inner_aliases) || g.base != g.lexeme) && return a
+    inner = get(L.inner_aliases, first(split(g.stem_id, '+')), nothing)
+    return inner === nothing ? a : vcat(a, inner)
 end
 
 function finalize(L::Lexicon, token::String, hits::Vector{Hit}, p::Profile)
@@ -264,7 +272,7 @@ function run_analysis(A::Analyzer, token::String, p::Profile, rej)
     w = normalize_word(parse_greek(s))
     isempty(w) && return Analysis[]
     hits = if isapostrophe(first(s))
-        :prodelision in p.variants ? prodelision(A, w, p, rej) : Hit[]
+        :prodelision in p.variants ? prodelision(A, w, p, rej; elided=isapostrophe(last(s))) : Hit[]
     else
         all_passes(A, w, p, isapostrophe(last(s)), rej)
     end
@@ -286,7 +294,8 @@ function analyze(A::Analyzer, token::AbstractString; profile::Union{Profile,Abst
         res = run_analysis(A, t, p, rej)
         return res, rej
     end
-    k = (t, p.name)
+    k = (t, hash((p.name, p.dialects, p.mode, p.unaugmented, p.open_compounds, p.variants,
+        p.exclude, p.crasis_agreement, p.ignore_accents)))
     cached = lock(() -> get(A.cache, k, nothing), A.lock)
     cached === nothing || return cached
     res = run_analysis(A, t, p, nothing)

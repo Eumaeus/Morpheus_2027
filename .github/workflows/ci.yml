@@ -1,0 +1,25 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        julia: ['1.10', '1']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: ${{ matrix.julia }}
+      - uses: julia-actions/cache@v2
+      - run: julia --project=. -e 'using Pkg; Pkg.test()'
+      - run: julia -t auto --project=. bin/evaluate.jl --out "$RUNNER_TEMP/lysias1" --min-agreement 0.98
+      - if: matrix.julia == '1'
+        run: julia -t auto --project=. bin/evaluate.jl --corpus --sample 10 --out "$RUNNER_TEMP/corpus" --min-agreement 0.98

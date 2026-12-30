@@ -37,7 +37,8 @@ end
 
 """
 An inflecting stem. `preverb` names a preverb the stem must take.
-`inner_preverb` records a preverb already inside the stem; it is informational.
+`inner_preverb` records a preverb already inside the stem. It does not change
+the lemma, but the `preverb-lemma` spelling Morpheus used is kept as an alias.
 """
 struct Stem
     id::String
@@ -178,11 +179,12 @@ mutable struct Lexicon
     forms_of::Dict{Int,Vector{Int}}
     roots_of::Dict{Int,Vector{Int}}
     compound_of::Dict{Int,Int}
-    aliases::Dict{Int,Vector{Int}}      # other lemmata for the same compound
+    aliases::Dict{Int,Vector{String}}   # other external keys for the same lexeme
+    inner_aliases::Dict{String,String}  # stem id -> `preverb-lemma` key
 end
 
 Lexicon() = Lexicon(Dict(), Lexeme[], Dict(), Dict(), Dict(), Stem[], WholeForm[], Root[],
-    Dict(), Compound[], Dict(), Dict(), AugmentRule[], CrasisRule[], Dict(), Dict(), Dict(), Dict(), Dict(), Dict())
+    Dict(), Compound[], Dict(), Dict(), AugmentRule[], CrasisRule[], Dict(), Dict(), Dict(), Dict(), Dict(), Dict(), Dict())
 
 pushidx!(d::Dict{K,Vector{Int}}, k, v) where {K} = push!(get!(() -> Int[], d, k), v)
 
@@ -204,6 +206,12 @@ function add_lexeme!(L::Lexicon, x::Lexeme)
     L.lexeme_index[x.id] = i
     pushidx!(L.by_lemma, lemma_key(x.lemma), i)
     return i
+end
+
+function add_alias!(L::Lexicon, i::Int, key::String)
+    isempty(key) && return
+    v = get!(() -> String[], L.aliases, i)
+    key in v || push!(v, key)
 end
 
 function lookup(L::Lexicon, id::AbstractString)
@@ -276,8 +284,14 @@ function load!(L::Lexicon, dir::AbstractString)
         c = Compound(r["id"], lookup(L, r["lexeme"]), String.(split(r["preverbs"], '+')), lookup(L, r["base"]), S(r, "source"))
         push!(L.compounds, c)
         main = get!(L.compound_index, (join(c.preverbs, '+'), c.base), c.lexeme)
-        main == c.lexeme || pushidx!(L.aliases, main, c.lexeme)
+        main == c.lexeme || add_alias!(L, main, L.lexemes[c.lexeme].key)
         get!(L.compound_of, c.lexeme, length(L.compounds))
+    end
+    for x in Iterators.flatten((L.stems, L.forms, L.roots))
+        isempty(x.inner_preverb) && continue
+        p = get(L.preverbs, x.inner_preverb, nothing)
+        k = L.lexemes[x.lexeme].key
+        (p === nothing || isempty(k)) || (L.inner_aliases[x.id] = to_beta(p.form) * "-" * k)
     end
     for r in tab("augments")
         push!(L.augments, AugmentRule(r["id"], Symbol(r["kind"]), decode(r["from"]), decode(r["to"]), D(r),

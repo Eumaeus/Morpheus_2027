@@ -18,7 +18,7 @@ struct Analysis
     trace::Vector{String}
     source::String
     attested::Bool
-    aliases::Vector{String} # other external keys for the same compound
+    aliases::Vector{String} # other external keys for the same lexeme
 end
 
 function Base.show(io::IO, a::Analysis)
@@ -47,7 +47,7 @@ struct Analyzer
     prefixes::Dict{String,Vector{Prefix}}       # surface shape -> chains
     max_ending::Int
     max_prefix::Int
-    cache::Dict{Tuple{String,String},Vector{Analysis}}
+    cache::Dict{Tuple{String,UInt},Vector{Analysis}}
     lock::ReentrantLock
 end
 
@@ -295,7 +295,7 @@ function search!(S::Search)
     end
     search_verbs!(S, w, NO_PREFIX)
     for (i, p) in find_prefixes(A, w)
-            search_verbs!(S, w[i+1:end], p)
+        search_verbs!(S, w[i+1:end], p)
     end
     return S.found
 end

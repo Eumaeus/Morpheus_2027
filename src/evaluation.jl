@@ -30,6 +30,7 @@ struct Comparison
     scope_forms::Int
     scope_covered::Int
     all_base::Int
+    outside_found::Int
     total::Tally
     by_class::Dict{String,Tally}
     diffs::Vector{Diff}
@@ -49,7 +50,7 @@ function compare(A::Analyzer, forms::Vector{String}, base::Dict{String,Vector{Ba
     total = Tally()
     by = Dict{String,Tally}()
     diffs = Diff[]
-    covered = scope_forms = scope_covered = all_base = 0
+    covered = scope_forms = scope_covered = all_base = outside = 0
     for (w, as) in zip(forms, res)
         B = get(base, w, BaselineAnalysis[])
         isempty(as) || (covered += 1)
@@ -62,7 +63,7 @@ function compare(A::Analyzer, forms::Vector{String}, base::Dict{String,Vector{Ba
         all_base += length(every)
         mine = Dict{String,Analysis}()
         for a in as
-            # Credit the alias Morpheus happened to choose for this compound.
+            # Credit the alias Morpheus happened to use for this lexeme.
             lem = a.key
             for al in a.aliases
                 haskey(every, first(cmp_keys(al, a.features))) && (lem = al; break)
@@ -71,6 +72,7 @@ function compare(A::Analyzer, forms::Vector{String}, base::Dict{String,Vector{Ba
                 get!(mine, k, a)
             end
         end
+        outside += count(k -> !haskey(scoped, k) && haskey(mine, k), keys(every))
         if !isempty(scoped)
             scope_forms += 1
             isempty(as) || (scope_covered += 1)
@@ -99,7 +101,7 @@ function compare(A::Analyzer, forms::Vector{String}, base::Dict{String,Vector{Ba
         end
     end
     sort!(diffs; by=d -> (d.kind, d.class, d.form, d.lemma, d.features))
-    return Comparison(length(forms), covered, scope_forms, scope_covered, all_base, total, by, diffs)
+    return Comparison(length(forms), covered, scope_forms, scope_covered, all_base, outside, total, by, diffs)
 end
 
 # ---------------------------------------------------------------- gold
@@ -125,6 +127,9 @@ gold_lemma(s::AbstractString) = lemma_key(replace(s, r"%?[0-9]+$" => ""))
 
 """Candidate (lemma key, tag) pairs for scoring."""
 candidates(as::Vector{Analysis}) = [(gold_lemma(a.lemma), t) for a in as for t in postags(a)]
+"""Candidates that also accept the other Morpheus lemmata of a lexeme."""
+candidates_with_aliases(as::Vector{Analysis}) =
+    Tuple{String,String}[(gold_lemma(l), t) for a in as for l in (a.lemma, a.aliases...) for t in postags(a)]
 candidates(bs::Vector{BaselineAnalysis}) =
     [(gold_lemma(b.lemma), postag(:other, f)) for b in bs for f in expand(b.features)]
 
@@ -173,6 +178,7 @@ function legacy_tag_match(old::AbstractString, new::AbstractString)
     return true
 end
 
+homograph(s::AbstractString) = (m = match(r"[0-9]+$", s); m === nothing ? "" : String(m.match))
 legacy_lemma(s::AbstractString) = lemma_key(replace(s, r"%?[0-9]+$" => ""))
 
 """
@@ -182,7 +188,9 @@ For each legacy Dramaturg row (six columns, optionally preceded by a token
 URN), classify how a migration would resolve it:
 
 - `exact`: the same form, lemma, URN and tag exist unchanged.
-- `mapped`: exactly one new (lexeme, tag) matches on lemma, URN and compatible tag.
+- `mapped`: exactly one new (lexeme, tag) matches on lemma, URN and compatible
+  tag. Ties are broken by the homograph number Dramaturg kept in the Unicode
+  lemma and then by the legacy part of speech.
 - `ambiguous`: several new lexemes or tags match.
 - `missing`: no match.
 """
@@ -196,11 +204,22 @@ function carry_over(rows::Vector{Vector{String}}, A::Analyzer; profile=ALL_DIALE
         end
         lk = legacy_lemma(f[4])
         hits = Set{Tuple{String,String}}()
+        numbered = Set{Tuple{String,String}}()
+        num = homograph(f[3])
         for a in as
-            (f[5] in a.urns && (legacy_lemma(a.key) == lk || any(x -> legacy_lemma(x) == lk, a.aliases))) || continue
+            f[5] in a.urns || continue
+            ks = [k for k in (a.key, a.aliases...) if legacy_lemma(k) == lk]
+            isempty(ks) && continue
             for t in postags(a)
-                legacy_tag_match(f[6], t) && push!(hits, (a.lexeme_id, t))
+                legacy_tag_match(f[6], t) || continue
+                push!(hits, (a.lexeme_id, t))
+                !isempty(num) && any(k -> homograph(k) == num, ks) && push!(numbered, (a.lexeme_id, t))
             end
+        end
+        isempty(numbered) || (hits = numbered)
+        if length(hits) > 1
+            same = filter(h -> h[2][1] == f[6][1], hits)
+            isempty(same) || (hits = same)
         end
         push!(out, isempty(hits) ? "missing" : length(hits) == 1 ? "mapped" : "ambiguous")
     end

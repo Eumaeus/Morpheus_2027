@@ -32,7 +32,7 @@ postags(a::Analysis) = unique!([postag(a.pos, f) for f in expand(a.features)])
 """Render a lemma that may contain `-` or `,` separators."""
 function map_lemma(fn, s::AbstractString)
     parts = split(s, r"(?=[-,])|(?<=[-,])")
-    return join(p -> p in ("-", ",") || !hasgreek(p) ? p : fn(p), parts)
+    return join([p in ("-", ",") || !hasgreek(p) ? String(p) : fn(p) for p in parts])
 end
 
 """Unicode and Beta Code spellings of an input token."""
@@ -110,7 +110,7 @@ lexeme independently of the displayed lemma and tag. Together with `token`,
 `beta_form`, `dramaturg_lemma`, `beta_lemma`, `lsj_urn` and `postag`, each
 row also reconstructs the corresponding six-column Dramaturg row, so
 editorial choices recorded against either format can be joined to it.
-`alias_lemmata` lists other Morpheus lemmata for the same compound verb.
+`alias_lemmata` lists other Morpheus lemmata for the same lexeme or stem.
 """
 function write_full(io::IO, as::AbstractVector{Analysis}; header::Bool=true)
     header && println(io, join(FULL_HEADER, '\t'))
