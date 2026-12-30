@@ -1,0 +1,1996 @@
+*qesmofori/ois
+<NL>N qesmofori/ois,qesmofo/rion  neut dat pl			os_ou</NL><NL>N qesmofori/ois,qesmofo/rios  masc dat pl			os_ou</NL>
+*ma/rtures
+<NL>N ma/rtures,ma/rtus  masc/fem nom/voc pl			s_ros</NL>
+*no/mos
+<NL>N *no/mos  masc nom sg			os_ou</NL><NL>N no/mos,no/mos  masc nom sg			os_ou</NL>
+*sw/stratos
+<NL>N *sw/stratos  masc nom sg			os_ou</NL>
+ai)sxu/nh|
+<NL>N ai)sxu_/nh|,ai)sxu/nh  fem dat sg	attic epic ionic		h_hs</NL><NL>V ai)sxu_/nh|,ai)sxu/nw  aor subj mid 2nd sg			aor1,unw</NL><NL>V ai)sxu_/nh|,ai)sxu/nw  aor subj act 3rd sg			aor1,unw</NL><NL>V ai)sxu_/nh|,ai)sxu/nw  pres subj mp 2nd sg			w_stem,unw</NL><NL>V ai)sxu_/nh|,ai)sxu/nw  pres ind mp 2nd sg			w_stem,unw</NL><NL>V ai)sxu_/nh|,ai)sxu/nw  pres subj act 3rd sg			w_stem,unw</NL>
+ai)ti/a
+<NL>N ai)ti/a_,ai)/tios  fem nom/voc/acc dual			os_h_on</NL><NL>N ai)ti/a_,ai)/tios  fem nom/voc sg	attic doric aeolic		os_h_on</NL><NL>N ai)ti/a_,ai)ti/a  fem nom/voc/acc dual			h_hs</NL><NL>N ai)ti/a_,ai)ti/a  fem nom/voc sg	attic doric aeolic		h_hs</NL>
+ai)ti/an
+<NL>N ai)ti/a_n,ai)/tios  fem acc sg	attic doric aeolic		os_h_on</NL><NL>N ai)ti/a_n,ai)ti/a  fem acc sg	attic doric aeolic		h_hs</NL>
+ai)ti/ous
+<NL>N ai)/tios  masc acc pl			os_h_on</NL><NL>N ai)/tios  masc/fem acc pl			os_on</NL>
+ai(
+<NL>N o(  fem nom/voc pl		proclitic indeclform	article</NL>
+ai)/tion
+<NL>N ai)/tios  masc acc sg			os_h_on</NL><NL>N ai)/tios  neut nom/voc/acc sg			os_h_on</NL><NL>N ai)/tios  masc/fem acc sg			os_on</NL><NL>N ai)/tios  neut nom/voc/acc sg			os_on</NL><NL>V ai)te/w  imperf ind act 3rd pl	doric	unaugmented poetic	ew_pr,ew_denom</NL><NL>V ai)te/w  imperf ind act 1st sg	doric	unaugmented poetic	ew_pr,ew_denom</NL>
+ai(=sper
+<NL>N ai(=s,o(/s  fem dat pl		indeclform	relative</NL>
+au)tofw/rw|
+<NL>N au)to/fwros  masc/fem/neut dat sg			os_on</NL>
+au)toi/
+<NL>N au)to/s  masc nom/voc pl			art_adj</NL>
+au)tou/s
+<NL>N au)to/s  masc acc pl			art_adj</NL>
+au)toi=s
+<NL>N au)to/s  neut dat pl			art_adj</NL><NL>N au)to/s  masc dat pl			art_adj</NL>
+au)tou=
+<NL>N au)to/s  neut gen sg			art_adj</NL><NL>N au)to/s  masc gen sg			art_adj</NL><NL>N au)tou= 		indeclform	adverb</NL>
+au)ta/s
+<NL>N au)ta_/s,au)to/s  fem acc pl			art_adj</NL>
+au)th/
+<NL>N au)to/s  fem nom/voc sg	attic epic ionic		art_adj</NL>
+au)th/n
+<NL>N au)to/s  fem acc sg	attic epic ionic		art_adj</NL>
+au)to/
+<NL>N au)to/s  neut nom/voc/acc sg			art_adj</NL>
+au)to/n
+<NL>N au)to/s  masc acc sg			art_adj</NL>
+au)to/s
+<NL>N au)to/s  masc nom sg			art_adj</NL>
+au)th=|
+<NL>N au)to/s  fem dat sg	attic epic ionic		art_adj</NL>
+au)tw=n
+<NL>N au)to/s  neut gen pl			art_adj</NL><NL>N au)to/s  fem gen pl			art_adj</NL><NL>N au)to/s  masc gen pl			art_adj</NL>
+au)tw=|
+<NL>N au)to/s  neut dat sg			art_adj</NL><NL>N au)to/s  masc dat sg			art_adj</NL>
+au(toi=s
+<NL>N e(autou=  neut dat pl			art_adj</NL><NL>N e(autou=  masc dat pl			art_adj</NL>
+au)/leios
+<NL>N au)/leios  masc nom sg			os_h_on</NL><NL>N au)/leios  masc/fem nom sg			os_on</NL>
+au(/th
+<NL>N ou(=tos  fem nom/voc sg		indeclform	pron_adj1</NL>
+badi/zousan
+<NL>P badi/zw  pres part act fem acc sg	attic epic doric ionic		w_stem,izw</NL>
+basani/sh|s
+<NL>V basani/zw  aor subj act 2nd sg			aor1,izw</NL>
+belti/sth
+<NL>N be/ltistos  fem nom/voc sg	attic epic ionic	irreg_superl	os_h_on</NL>
+belti/stw|
+<NL>N be/ltistos  masc/neut dat sg		irreg_superl	os_h_on</NL>
+biazome/nous
+<NL>P bia/zw  pres part mp masc acc pl			w_stem,azw</NL>
+biasqe/ntwn
+<NL>P bia/zw  aor part pass masc/neut gen pl			aor_pass,azw</NL>
+bla/bhn
+<NL>N bla/bh  fem acc sg	attic epic ionic		h_hs</NL><NL>N bla/bos  neut acc sg			hs_eos</NL><NL>V bla/ptw  aor ind pass 3rd pl	epic doric aeolic	unaugmented	aor2_pass</NL><NL>V bla/ptw  aor ind pass 1st sg	homeric ionic	unaugmented	aor2_pass</NL>
+boulome/nois
+<NL>P bou/lomai  pres part mp masc/neut dat pl			w_stem,nw</NL>
+boulo/menos
+<NL>P bou/lomai  pres part mp masc nom sg			w_stem,nw</NL>
+bou/lei
+<NL>V bou/lomai  pres ind mp 2nd sg			w_stem,nw</NL>
+bou/lhtai
+<NL>V bou/lomai  pres subj mp 3rd sg			w_stem,nw</NL>
+bou/lomai
+<NL>V bou/lomai  pres ind mp 1st sg			w_stem,nw</NL>
+boa=|
+<NL>V boa/w  pres subj mp 2nd sg		contr	aw_pr,aw_denom</NL><NL>V boa/w  pres ind mp 2nd sg	epic	contr	aw_pr,aw_denom</NL><NL>V boa/w  pres subj act 3rd sg		contr	aw_pr,aw_denom</NL><NL>V boa/w  pres ind act 3rd sg	epic	contr	aw_pr,aw_denom</NL><NL>N boei/h  fem dat sg	epic doric ionic	contr	eh_ehs</NL><NL>N boh/  fem dat sg	doric aeolic		h_hs</NL>
+bi/a|
+<NL>N bi/ai,bi/a  fem nom/voc pl			h_hs</NL><NL>N bi/a_|,bi/a  fem dat sg	attic doric aeolic		h_hs</NL>
+gametai=s
+<NL>N gameth/  fem dat pl			h_hs</NL>
+ge
+<NL>N ge 		enclitic indeclform	particle</NL>
+gegenhme/nois
+<NL>P gi/gnomai  perf part mp masc/neut dat pl			perfp_vow,e_stem</NL>
+gegenhme/nou
+<NL>P gi/gnomai  perf part mp masc/neut gen sg			perfp_vow,e_stem</NL>
+gegone/nai
+<NL>V gi/gnomai  perf inf act			perf_act</NL>
+gege/nhtai
+<NL>V gi/gnomai  perf ind mp 3rd sg			perfp_vow,e_stem</NL>
+geito/nwn
+<NL>N gei/twn  masc/fem gen pl			wn_onos</NL>
+gene/sqai
+<NL>V gi/gnomai  aor inf mid			aor2</NL>
+geno/mena
+<NL>P gi/gnomai  aor part mid neut nom/voc/acc pl			aor2</NL>
+gigno/mena
+<NL>P gi/gnomai  pres part mp neut nom/voc/acc pl		pres_redupl	w_stem,reg_conj</NL>
+gnw/mhn
+<NL>N gnw/mh  fem acc sg	attic epic ionic		h_hs</NL>
+gnw/sesqe
+<NL>V gignw/skw  fut ind mid 2nd pl			reg_fut,o_stem</NL>
+grafa/s
+<NL>N grafa_/s,grafh/  fem acc pl			h_hs</NL><NL>N grafa_/s,grafh/s  masc acc pl			hs_ou</NL><NL>N grafa_/s,grafh/s  masc nom sg	epic doric aeolic		hs_ou</NL>
+gumno/n
+<NL>N gumno/s  masc acc sg			os_h_on</NL><NL>N gumno/s  neut nom/voc/acc sg			os_h_on</NL>
+gunaikwni=tin
+<NL>N gunaikwni=tis  fem acc sg			is_idos</NL>
+gunaiki/
+<NL>N gunh/  fem dat sg		indeclform	irreg_decl3</NL>
+gunaiko/s
+<NL>N gunh/  fem gen sg		indeclform	irreg_decl3</NL>
+gunaici/
+<NL>N gunh/  fem dat pl		indeclform	irreg_decl3</NL>
+gunai=ka
+<NL>N gunh/  fem acc sg		indeclform	irreg_decl3</NL>
+gunai=kas
+<NL>N gunh/  fem acc pl		indeclform	irreg_decl3</NL>
+gunai=kes
+<NL>N gunh/  fem nom/voc pl		indeclform	irreg_decl3</NL>
+gunh/
+<NL>N gunh/  fem nom sg		indeclform	irreg_decl3</NL>
+ga/r
+<NL>N ga/r 		indeclform	particle</NL>
+ge/nwmai
+<NL>V gi/gnomai  aor subj mid 1st sg			aor2</NL>
+gi/gnesqai
+<NL>V gi/gnomai  pres inf mp		pres_redupl	w_stem,reg_conj</NL>
+gi/gnetai
+<NL>V gi/gnomai  pres ind mp 3rd sg		pres_redupl	w_stem,reg_conj</NL>
+go/nata/
+<NL>N go/nata,go/nu  neut acc pl		indeclform	irreg_decl3</NL><NL>N go/nata,go/nu  neut nom pl		indeclform	irreg_decl3</NL>
+gh=mai
+<NL>V game/w  aor imperat mid 2nd sg			aor1</NL><NL>V game/w  aor inf act			aor1</NL>
+dedie/nai
+<NL>V dei/dw  perf inf act			perf_act</NL>
+dediw/s
+<NL>P dei/dw  perf part act masc nom/voc sg			perf_act</NL>
+deduko/tos
+<NL>P dedu_ko/tos,du/w2  perf part act masc/neut gen sg			perf_act,reg_conj</NL>
+deinota/thn
+<NL>N deino/s  fem acc superl sg	attic epic ionic		os_h_on</NL>
+deinh/
+<NL>N deino/s  fem nom/voc sg	attic epic ionic		os_h_on</NL>
+deino/teroi
+<NL>N deino/s  masc nom/voc comp pl			os_h_on</NL>
+deipnei=n
+<NL>V deipne/w  pres inf act	attic epic doric	contr	ew_pr,ew_denom</NL>
+dei=
+<NL>V de/omai  pres ind mp 2nd sg	attic epic doric ionic	contr	ew_pr,ew_denom</NL><NL>V de/w1  pres ind mp 2nd sg	attic epic doric ionic	contr	evw_pr,e_stem</NL><NL>V de/w1  pres imperat act 2nd sg	attic epic	contr	evw_pr,e_stem</NL><NL>V de/w1  pres ind act 3rd sg	attic epic doric ionic	contr	evw_pr,e_stem</NL><NL>V de/w1  imperf ind act 3rd sg	attic epic	contr unaugmented	evw_pr,e_stem</NL><NL>V de/w2  pres ind mp 2nd sg	attic epic doric ionic	contr	evw_pr,ev_stem</NL><NL>V de/w2  pres imperat act 2nd sg	attic epic	contr	evw_pr,ev_stem</NL><NL>V de/w2  pres ind act 3rd sg	attic epic doric ionic	contr	evw_pr,ev_stem</NL><NL>V de/w2  imperf ind act 3rd sg	attic epic	contr unaugmented	evw_pr,ev_stem</NL><NL>V dei=  imperf ind act 3rd sg	attic epic ionic	contr unaugmented impersonal	ew_pr</NL>
+dei=n
+<NL>V de/w1  pres inf act	attic epic doric	contr	evw_pr,e_stem</NL><NL>V de/w2  pres inf act	attic epic doric	contr	evw_pr,ev_stem</NL><NL>P dei=  pres part neut nom/voc/acc sg		impersonal	ew_pr</NL><NL>V dei=  pres inf act	attic epic doric	contr impersonal	ew_pr</NL>
+dei=na
+<NL>N dei=na  masc/fem/neut nom/acc sg	attic	indeclform	irreg_decl3</NL><NL>N dei=na  masc/fem/neut nom sg		indeclform	pron3</NL><NL>N dei=na  masc/fem acc sg		contr indeclform	pron3</NL><NL>N dei=na  neut nom/voc/acc pl		contr indeclform	pron3</NL>
+dei=pnon
+<NL>N dei=pnon  neut nom/voc/acc sg			os_ou</NL><NL>N dei=pnos  masc acc sg			os_ou</NL>
+dhmokrati/a|
+<NL>N dhmokrati/ai,dhmokrati/a  fem nom/voc pl			h_hs</NL><NL>N dhmokrati/a_|,dhmokrati/a  fem dat sg	attic doric aeolic		h_hs</NL>
+diagenome/nou
+<NL>P diagi/gnomai  aor part mid masc/neut gen sg			aor2</NL>
+diakei/menos
+<NL>P dia/keimai  perf part mp masc nom sg			ath_primary</NL><NL>P dia/keimai  pres part mp masc nom sg			ath_primary</NL>
+diakei=sqai
+<NL>V dia/keimai  pres inf mp			ath_primary</NL><NL>V diake/omai  pres inf mp	attic epic	contr	ew_pr,ew_denom</NL>
+diakonou=san
+<NL>P dia_konou=san,diakone/w  pres part act fem acc sg	attic epic doric	contr	ew_pr,ew_denom</NL>
+diapepragme/nwn
+<NL>P diapepra_gme/nwn,diapra/ssw  perf part mp fem gen pl		redupl	perfp_g,ss</NL><NL>P diapepra_gme/nwn,diapra/ssw  perf part mp masc/neut gen pl		redupl	perfp_g,ss</NL>
+diapracai/mhn
+<NL>V diapra/ssw  aor opt mid 1st sg			aor1,ss</NL><NL>V diapra/ssw  aor opt mid 1st sg			aor1,ss</NL><NL>V diapra_cai/mhn,diapra/ssw  aor opt mid 1st sg			aor1,ss</NL>
+diaprattome/nous
+<NL>P diapra/ssw  pres part mp masc acc pl	attic		w_stem,ss</NL><NL>P diapra_ttome/nous,diapra/ssw  pres part mp masc acc pl	attic		w_stem,ss</NL>
+diarrh/dhn
+<NL>N diarrh/dhn 		indeclform	adverb</NL>
+diafqei/ranta
+<NL>P diafqei/rw  aor part act neut nom/voc/acc pl			aor1,eirw</NL><NL>P diafqei/rw  aor part act masc acc sg			aor1,eirw</NL>
+diafqei/rein
+<NL>V diafqei/rw  pres inf act	attic epic	contr	w_stem,eirw</NL>
+diafqei/retai
+<NL>V diafqei/rw  aor subj mid 3rd sg	epic	short_subj	aor1,eirw</NL><NL>V diafqei/rw  pres ind mp 3rd sg			w_stem,eirw</NL>
+diafora/
+<NL>N diafora_/,diafora/  fem nom/voc/acc dual			h_hs</NL><NL>N diafora_/,diafora/  fem nom/voc sg	attic doric aeolic		h_hs</NL>
+diafugei=n
+<NL>V diafeu/gw  aor inf act	attic epic doric	contr	aor2</NL>
+didw=|
+<NL>V di/dwmi  pres subj act 3rd sg		pres_redupl	omi_pr,o_stem</NL>
+diege/nonto
+<NL>V diagi/gnomai  aor ind mid 3rd pl			aor2</NL>
+diekei/mhn
+<NL>V dia/keimai  imperf ind mp 1st sg			ath_primary</NL>
+dihgh/sasqai
+<NL>V dihge/omai  aor inf mp			aor1,ew_denom</NL><NL>V dihge/omai  aor inf mid			aor1,ew_denom</NL>
+dihgh/sato
+<NL>V dihge/omai  aor ind mid 3rd sg			aor1,ew_denom</NL><NL>V dih_gh/sato,dihge/omai  aor ind mid 3rd sg	attic epic doric ionic		aor1,ew_denom</NL><NL>V dihge/omai  aor ind mp 3rd sg	homeric ionic	unaugmented	aor1,ew_denom</NL><NL>V dihge/omai  aor ind mid 3rd sg	homeric ionic	unaugmented	aor1,ew_denom</NL>
+dikaiota/thn
+<NL>N di/kaios  fem acc superl sg	attic epic ionic		os_h_on</NL><NL>N di/kaios  fem acc superl sg	attic epic ionic		os_on</NL>
+dikaio/teron
+<NL>N di/kaios  adverbial comp			os_h_on</NL><NL>N di/kaios  masc acc comp sg			os_h_on</NL><NL>N di/kaios  neut nom/voc/acc comp sg			os_h_on</NL><NL>N di/kaios  adverbial comp			os_on</NL><NL>N di/kaios  masc acc comp sg			os_on</NL><NL>N di/kaios  neut nom/voc/acc comp sg			os_on</NL>
+dikasthri/w|
+<NL>N dikasth/rion  neut dat sg			os_ou</NL>
+dikasta/s
+<NL>N dikasta_/s,dikasth/s  masc acc pl			hs_ou</NL><NL>N dikasta_/s,dikasth/s  masc nom sg	epic doric aeolic		hs_ou</NL>
+dika/zein
+<NL>V dika/zw  pres inf act	attic epic	contr	w_stem,azw</NL>
+dioikou=sa
+<NL>P dioike/w  pres part act fem nom/voc sg	attic epic doric	contr	ew_pr,ew_denom</NL><NL>P dioike/w  pres part act fem nom/voc sg	attic epic doric	contr	ew_pr,ew_denom</NL>
+diplou=n
+<NL>N diplo/os  masc acc sg	attic	contr	oos_oh_oon</NL><NL>N diplo/os  neut nom/voc/acc sg	attic	contr	oos_oh_oon</NL><NL>P diplo/w  pres part act masc voc sg		contr	ow_pr,ow_denom</NL><NL>P diplo/w  pres part act neut nom/voc/acc sg		contr	ow_pr,ow_denom</NL><NL>V diplo/w  pres inf act	epic doric	contr	ow_pr,ow_denom</NL>
+diplh=n
+<NL>N diplo/os  fem acc sg	attic epic	contr	oos_oh_oon</NL>
+dia/
+<NL>N dia/ 		indeclform	prep</NL>
+dia/noian
+<NL>N dia/noia  fem acc sg			a_hs</NL>
+die/fqarken
+<NL>V diafqei/rw  plup ind act 3rd pl	epic doric aeolic		perf_act,reg_conj</NL><NL>V diafqei/rw  perf ind act 3rd sg		nu_movable	perf_act,reg_conj</NL>
+die/fqeire
+<NL>V diafqei/rw  aor ind act 3rd sg			aor1,eirw</NL><NL>V diafqei/rw  imperf ind act 3rd sg			w_stem,eirw</NL>
+dih|tw/mhn
+<NL>V dia/-diaita/w  imperf ind mp 1st sg		contr root_preverb	aw_pr,aw_denom</NL>
+dokw=
+<NL>V doka/zw  fut ind act 1st sg	attic epic ionic	contr	aw_fut,azw</NL><NL>V doke/w  pres subj act 1st sg	attic epic doric	contr	ew_pr,ew_denom</NL><NL>V doke/w  pres ind act 1st sg	attic epic doric	contr	ew_pr,ew_denom</NL><NL>N doko/n  neut gen sg	doric aeolic		os_ou</NL><NL>N doko/s  masc/fem gen sg	doric aeolic		os_ou</NL><NL>V doko/w  pres subj act 1st sg		contr	ow_pr,ow_denom</NL><NL>V doko/w  pres ind act 1st sg		contr	ow_pr,ow_denom</NL><NL>N dokw/  fem nom/voc/acc dual	doric aeolic	contr	w_oos</NL><NL>N dokw/  fem acc sg		contr	w_oos</NL>
+dou=nai
+<NL>V di/dwmi  aor inf act			omi_aor</NL>
+duname/nous
+<NL>P du/namai  pres part mp masc acc pl			ami_short,a_stem</NL>
+dunhqw=
+<NL>V du/namai  aor subj pass 1st sg	attic epic doric	contr	aor_pass,a_stem</NL>
+duoi=n
+<NL>N du/o  masc/fem/neut gen/dat dual		indeclform	numeral</NL>
+dusma/s
+<NL>N dusma_/s,dusmh/  fem acc pl			h_hs</NL>
+dwmati/ou
+<NL>N dwma/tion  neut gen sg		diminutive	os_ou</NL>
+dwmati/w|
+<NL>N dwma/tion  neut dat sg		diminutive	os_ou</NL>
+da/marti
+<NL>N da/mar  fem dat sg			r_rtos</NL>
+de/
+<NL>N de/ 		indeclform	particle</NL>
+de/oi
+<NL>V de/oi_,de/w1  pres opt act 3rd sg			evw_pr,e_stem</NL><NL>V de/oi_,de/w2  pres opt act 3rd sg			evw_pr,ev_stem</NL><NL>V de/oi_,dei=  pres opt act 3rd sg		impersonal	w_stem</NL>
+de/omai
+<NL>V de/omai  pres ind mp 1st sg	epic doric ionic aeolic parad_form		ew_pr,ew_denom</NL><NL>V de/w1  pres ind mp 1st sg			evw_pr,e_stem</NL><NL>V de/w2  pres ind mp 1st sg			evw_pr,ev_stem</NL>
+dh/sas
+<NL>P dh/sa_s,de/w1  aor part act masc nom/voc sg	attic epic ionic		aor1,e_stem</NL><NL>P dh/sa_s,de/w2  aor part act masc nom/voc sg	attic epic ionic		aor1,e_suppl</NL>
+di/kaia
+<NL>N di/kaios  neut nom/voc/acc pl			os_h_on</NL><NL>N di/kaios  neut nom/voc/acc pl			os_on</NL>
+di/kaion
+<NL>N di/kaios  masc acc sg			os_h_on</NL><NL>N di/kaios  neut nom/voc/acc sg			os_h_on</NL><NL>N di/kaios  masc/fem acc sg			os_on</NL><NL>N di/kaios  neut nom/voc/acc sg			os_on</NL>
+di/kas
+<NL>N di/ka_s,di/kh  fem acc pl			h_hs</NL><NL>N di/ka_s,di/kh  fem gen sg	doric aeolic		h_hs</NL>
+di/khn
+<NL>N di/kh  fem acc sg	attic epic ionic		h_hs</NL>
+da=|das
+<NL>N dai/s1  fem acc pl			s_dos</NL>
+dh=lon
+<NL>N dh=los  masc acc sg			os_h_on</NL><NL>N dh=los  neut nom/voc/acc sg			os_h_on</NL><NL>N dh=los  masc/fem acc sg			os_on</NL><NL>N dh=los  neut nom/voc/acc sg			os_on</NL>
+ei)
+<NL>N ei) 		proclitic indeclform	conj</NL>
+ei)de/nai
+<NL>V oi)=da  perf inf act			perf_act</NL>
+ei)do/tas
+<NL>P oi)=da  perf part act masc acc pl			perf_act</NL>
+ei)dw/s
+<NL>N ei)doi/  masc acc pl	doric		os_ou</NL><NL>P oi)=da  perf part act masc nom/voc sg			perf_act</NL>
+ei)ko/s
+<NL>P e)/oika  perf part act neut nom/voc/acc sg			perf_act</NL><NL>P ei)ko/s  perf part act neut nom/voc/acc sg			perf_act</NL>
+ei)pei=n
+<NL>V ei)=pon  aor inf act	attic epic doric	contr	aor2</NL>
+ei)pou=sa
+<NL>P ei)=pon  aor part act fem nom/voc sg	attic epic doric ionic		aor2</NL>
+ei)pw/n
+<NL>P ei)=pon  aor part act masc nom sg			aor2</NL>
+ei)rhme/nwn
+<NL>P e)rw=  perf part mp fem gen pl	epic ionic		perfp_vow,e_stem</NL><NL>P e)rw=  perf part mp masc/neut gen pl	epic ionic		perfp_vow,e_stem</NL>
+ei)s
+<NL>N ei)s 		proclitic indeclform	prep</NL>
+ei)sagagei=n
+<NL>V ei)sa/gw  aor inf act	attic epic doric	contr redupl	aor2</NL>
+ei)saggei/leie
+<NL>V ei)sagge/llw  aor opt act 3rd sg			aor1,ellw</NL>
+ei)sarpasqei/s
+<NL>P ei)sarpa/zw  aor part pass masc nom/voc sg			aor_pass,azw</NL>
+ei)selhluqo/tos
+<NL>P ei)se/rxomai  perf part act masc/neut gen sg		attic_redupl	perf_act</NL>
+ei)selqei=n
+<NL>V ei)se/rxomai  aor inf act	attic epic doric	contr	aor2</NL>
+ei)selqo/ntas
+<NL>P ei)se/rxomai  aor part act masc acc pl			aor2</NL>
+ei)serxo/meqa
+<NL>V ei)se/rxomai  pres ind mp 1st pl			w_stem</NL><NL>V ei)se/rxomai  imperf ind mp 1st pl	homeric ionic	unaugmented	w_stem</NL>
+ei)sie/nai
+<NL>V ei)/seimi  pres inf act			irreg_mi</NL><NL>V ei)si/hmi  pres inf act			irreg_mi</NL>
+ei)sio/ntes
+<NL>P ei)/seimi  pres part act masc nom/voc pl			irreg_mi</NL>
+ei)siw/n
+<NL>P ei)/seimi  pres part act masc nom sg			irreg_mi</NL>
+ei)se/rxetai
+<NL>V ei)se/rxomai  pres ind mp 3rd sg			w_stem</NL>
+ei)si/
+<NL>V ei)si,ei)mi/  pres ind act 3rd pl		enclitic	irreg_mi</NL>
+ei)so/dous
+<NL>N ei)/sodos  fem acc pl			os_ou</NL>
+ei)sh/|a
+<NL>V ei)sh/i+a,ei)/seimi  imperf ind act 1st sg	epic ionic		irreg_mi</NL>
+ei)sh/|ei
+<NL>V ei)/seimi  imperf ind act 3rd sg			irreg_mi</NL>
+ei)/
+<NL>N ei) 		proclitic indeclform	conj</NL>
+ei)/domen
+<NL>V ei)=don  aor ind act 1st pl		syll_augment	aor2</NL><NL>V oi)=da  perf subj act 1st pl	epic	short_subj	perf2_act</NL>
+ei)/h
+<NL>V e)a/w  imperf ind act 3rd sg	epic doric	contr	aw_pr,a_stem</NL><NL>V e)a/w  pres imperat act 2nd sg	epic doric	contr	aw_pr,a_stem</NL><NL>V e)a/w  imperf ind act 3rd sg	doric	syll_augment contr	aw_pr,a_stem</NL><NL>V e)a/w  imperf ind act 3rd sg	epic doric	syll_augment contr unaugmented poetic	aw_pr,a_stem</NL><NL>V ei)mi/  pres opt act 3rd sg			irreg_mi</NL>
+ei)/hn
+<NL>V ei)mi/  pres opt act 1st sg			irreg_mi</NL>
+ei)/hte
+<NL>V ei)mi/  pres opt act 2nd pl			irreg_mi</NL>
+ei)/per
+<NL>N ei)/per 		indeclform	conj</NL>
+ei)/rhtai
+<NL>V e)/romai  pres subj mp 3rd sg	epic ionic		w_stem</NL><NL>V e)rw=  perf ind mp 3rd sg	epic ionic		perfp_vow,e_stem</NL><NL>V ei)/rw  aor subj mid 3rd sg			aor1,eirw</NL><NL>V ei)/rw  pres subj mp 3rd sg			w_stem,eirw</NL><NL>V ei)/rw2  pres subj mid 3rd sg	epic ionic		w_stem,eirw</NL>
+ei)/rhto
+<NL>V e)rw=  plup ind mp 3rd sg	epic ionic		perfp_vow,e_stem</NL>
+ei)/sontai
+<NL>V ei)=mi  fut ind mid 3rd pl	epic		reg_fut</NL><NL>V oi)=da  fut ind mid 3rd pl			reg_fut</NL>
+ei(/lou
+<NL>V ai(re/w  aor ind mid 2nd sg	attic epic doric	syll_augment contr	aor2</NL>
+ei)=nai
+<NL>V ei)mi/  pres inf act			irreg_mi</NL>
+ei)=pon
+<NL>V ei)=pon  aor imperat act 2nd sg	epic ionic		aor1</NL><NL>V ei)=pon  aor ind act 3rd pl			aor2</NL><NL>V ei)=pon  aor ind act 1st sg			aor2</NL><NL>V ei)=pon  aor ind act 3rd pl	homeric ionic	syll_augment unaugmented	aor2</NL><NL>V ei)=pon  aor ind act 1st sg	homeric ionic	syll_augment unaugmented	aor2</NL><NL>N ei)=pos  masc acc sg			os_ou</NL>
+ei)=ta
+<NL>N ei)=ta 		indeclform	adverb</NL>
+ei)=xe
+<NL>V e)/xw  imperf ind act 3rd sg		syll_augment	w_stem,reg_conj</NL>
+ei)=xen
+<NL>V e)/xw  imperf ind act 3rd sg		syll_augment nu_movable	w_stem,reg_conj</NL>
+ei(=lkes
+<NL>V e(/lkw  imperf ind act 2nd sg		syll_augment	w_stem,reg_conj</NL>
+eu)qe/ws
+<NL>N eu)qe/ws 		indeclform	adverb</NL><NL>N eu)qh/s  adverbial	epic doric ionic aeolic		hs_es</NL><NL>N eu)qu/s1  adverbial			us_eia_u</NL><NL>N eu)qu/s2 		indeclform	adverb</NL>
+eu)qu/s
+<NL>N eu)qu/s1  masc nom sg			us_eia_u</NL><NL>N eu)qu/s2 		indeclform	adverb</NL>
+eu)fi/lhte
+<NL>N eu)fi/lhtos  masc voc sg			os_h_on</NL>
+eu(rh/sete
+<NL>V eu(ri/skw  fut ind act 2nd pl			reg_fut,e_stem</NL>
+eu)=
+<NL>N eu)= 		indeclform	adverb</NL>
+zhmiw/sousi
+<NL>V zhmio/w  aor subj act 3rd pl	epic	short_subj	aor1,ow_denom</NL><NL>P zhmio/w  fut part act masc/neut dat pl	attic epic doric ionic		reg_fut,ow_denom</NL><NL>V zhmio/w  fut ind act 3rd pl	attic epic doric ionic		reg_fut,ow_denom</NL>
+zhmi/ais
+<NL>N zhmi/a  fem dat pl			h_hs</NL>
+zhmi/an
+<NL>N zhmi/a_n,zhmi/a  fem acc sg	attic doric aeolic		h_hs</NL>
+zhmi/as
+<NL>N zhmi/a_s,zhmi/a  fem acc pl			h_hs</NL><NL>N zhmi/a_s,zhmi/a  fem gen sg	attic doric aeolic		h_hs</NL>
+zhtou=ntes
+<NL>P zhte/w  pres part act masc nom/voc pl	attic epic doric	contr	ew_pr,ew_denom</NL>
+hu(=ron
+<NL>V eu(ri/skw  aor ind act 3rd pl			aor2</NL><NL>V eu(ri/skw  aor ind act 1st sg			aor2</NL>
+qerapai/nhs
+<NL>N qera/paina  fem gen sg	attic epic ionic		a_hs</NL>
+qera/paina
+<NL>N qera/paina  fem nom/voc sg			a_hs</NL>
+qera/painan
+<NL>N qera/paina  fem acc sg			a_hs</NL>
+qera/pontas
+<NL>N qera/pwn  masc acc pl			wn_ontos</NL>
+qei=nai
+<NL>V qei/nw  aor imperat mid 2nd sg			aor1,einw</NL><NL>V qei/nw  aor inf act			aor1,einw</NL><NL>V ti/qhmi  aor inf act			emi_aor</NL>
+qa/naton
+<NL>N qa/natos  masc acc sg			os_ou</NL>
+qu/ra
+<NL>N qu/ra_,qu/ra  fem nom/voc/acc dual			h_hs</NL><NL>N qu/ra_,qu/ra  fem nom/voc sg	attic doric ionic aeolic		h_hs</NL>
+qu/rai
+<NL>N qu/ra  fem nom/voc pl			h_hs</NL><NL>N qu/ra_|,qu/ra  fem dat sg	attic doric ionic aeolic		h_hs</NL>
+qu/ran
+<NL>N qu/ra_n,qu/ra  fem acc sg	attic doric ionic aeolic		h_hs</NL>
+qu/ras
+<NL>N qu/ra_s,qu/ra  fem acc pl			h_hs</NL><NL>N qu/ra_s,qu/ra  fem gen sg	attic doric ionic aeolic		h_hs</NL>
+kaqesth/kasin
+<NL>V kaqesth/ka_sin,kaqi/sthmi  perf ind act 3rd pl		nu_movable	perf_act</NL>
+kaqeudh/sousa
+<NL>P kaqeu/dw  fut part act fem nom/voc sg	attic epic doric ionic		reg_fut</NL>
+kakoi=s
+<NL>N kako/s  masc/neut dat pl			os_h_on</NL><NL>V kako/w  pres opt act 2nd sg		contr	ow_pr,ow_denom</NL><NL>V kako/w  pres subj act 2nd sg		contr	ow_pr,ow_denom</NL><NL>V kako/w  pres ind act 2nd sg		contr	ow_pr,ow_denom</NL>
+kako/n
+<NL>N kako/s  masc acc sg			os_h_on</NL><NL>N kako/s  neut nom/voc/acc sg			os_h_on</NL>
+kakw=n
+<NL>N ka/kh  fem gen pl			h_hs</NL><NL>P kaka/zw  fut part act masc voc sg		contr	aw_fut,azw</NL><NL>P kaka/zw  fut part act neut nom/voc/acc sg		contr	aw_fut,azw</NL><NL>P kaka/zw  fut part act masc nom sg	attic epic ionic	contr	aw_fut,azw</NL><NL>N kako/s  fem gen pl			os_h_on</NL><NL>N kako/s  masc/neut gen pl			os_h_on</NL><NL>P kako/w  pres part act masc voc sg	doric aeolic	contr	ow_pr,ow_denom</NL><NL>P kako/w  pres part act neut nom/voc/acc sg	doric aeolic	contr	ow_pr,ow_denom</NL><NL>P kako/w  pres part act masc nom sg		contr	ow_pr,ow_denom</NL><NL>V kako/w  pres inf act	doric		ow_pr,ow_denom</NL>
+kalw=s
+<NL>N kalo/s  adverbial			os_h_on</NL>
+kaphlei/ou
+<NL>N kaphlei_/ou,kaphlei=on  neut gen sg			os_ou</NL>
+katabai/nousa
+<NL>P katabai/nw  pres part act fem nom/voc sg	attic epic doric ionic		w_stem,ainw</NL>
+kataba/llw
+<NL>V kataba/llw  pres subj act 1st sg			w_stem,allw</NL><NL>V kataba/llw  pres ind act 1st sg			w_stem,allw</NL>
+kataba/s
+<NL>P kataba_/s,katabai/nw  aor part act masc nom/voc sg	attic epic ionic		ath_h_aor</NL>
+katagignw/skein
+<NL>V katagignw/skw  pres inf act	attic epic	contr pres_redupl	w_stem,o_stem</NL>
+kataisxu/nousi
+<NL>P kataisxu_/nousi,kataisxu/nw  pres part act masc/neut dat pl	attic epic doric ionic		w_stem,unw</NL><NL>V kataisxu_/nousi,kataisxu/nw  pres ind act 3rd pl	attic epic doric ionic		w_stem,unw</NL><NL>V kataisxu_/nousi,kataisxu/nw  aor subj act 3rd pl	epic	short_subj	aor1,unw</NL><NL>V kataisxu_/nousi,kataisxu/nw  aor subj act 3rd pl	epic	short_subj	aor1,unw</NL><NL>P kataisxu_/nousi,kataisxu/nw  pres part act masc/neut dat pl	attic epic doric ionic		w_stem,unw</NL><NL>V kataisxu_/nousi,kataisxu/nw  pres ind act 3rd pl	attic epic doric ionic		w_stem,unw</NL>
+katakei/menon
+<NL>P kata/keimai  perf part mp masc acc sg			ath_primary</NL><NL>P kata/keimai  perf part mp neut nom/voc/acc sg			ath_primary</NL><NL>P kata/keimai  pres part mp masc acc sg			ath_primary</NL><NL>P kata/keimai  pres part mp neut nom/voc/acc sg			ath_primary</NL>
+kataleifqh=nai
+<NL>V katalimpa/nw  aor inf pass			aor_pass,reg_conj</NL>
+katalh/yoito
+<NL>V katalamba/nw  fut opt mid 3rd sg			reg_fut,reg_conj</NL>
+katalh/yomai
+<NL>V katalamba/nw  fut ind mid 1st sg			reg_fut,reg_conj</NL>
+katafugw/n
+<NL>P katafeu/gw  aor part act masc nom sg			aor2</NL>
+kateipou=san
+<NL>P katei=pon  aor part act fem acc sg	attic epic doric ionic		aor2</NL>
+kathgorou=si
+<NL>P kathgore/w  pres part act masc/neut dat pl	attic epic doric	contr	ew_pr,ew_denom</NL><NL>V kathgore/w  pres ind act 3rd pl	attic epic doric	contr	ew_pr,ew_denom</NL><NL>P kathgore/w  pres part act masc/neut dat pl	attic epic doric	comp_only contr	ew_pr,ew_denom</NL><NL>V kathgore/w  pres ind act 3rd pl	attic epic doric	comp_only contr	ew_pr,ew_denom</NL>
+kathgo/rei
+<NL>V kathgore/w  pres imperat act 2nd sg	attic epic	contr	ew_pr,ew_denom</NL><NL>V kathgore/w  imperf ind act 3rd sg	attic epic	comp_only contr	ew_pr,ew_denom</NL><NL>V kathgore/w  pres imperat act 2nd sg	attic epic	comp_only contr	ew_pr,ew_denom</NL><NL>V kathgore/w  imperf ind act 3rd sg	attic epic	contr unaugmented	ew_pr,ew_denom</NL><NL>V kathgore/w  imperf ind act 3rd sg	attic epic	comp_only contr unaugmented	ew_pr,ew_denom</NL>
+kata/
+<NL>N kata/ 		indeclform	prep</NL>
+kate/gnw
+<NL>V katagignw/skw  aor ind act 3rd sg			ath_w_aor,o_stem</NL>
+kate/labon
+<NL>V katalamba/nw  aor ind act 3rd pl			aor2,anw</NL><NL>V katalamba/nw  aor ind act 1st sg			aor2,anw</NL>
+kate/pesen
+<NL>V katapi/ptw  aor ind act 3rd sg		nu_movable	aor2</NL>
+kai/
+<NL>N kai/ 		indeclform	conj</NL>
+kai/toi
+<NL>N kai/toi 		indeclform	particle</NL>
+kai/toige
+<NL>N kai/toi 		indeclform	particle</NL>
+keime/nous
+<NL>P kei=mai  perf part mp masc acc pl			ath_primary</NL><NL>P kei=mai  pres part mp masc acc pl			ath_primary</NL>
+kekeleuko/tes
+<NL>P keleu/w  perf part act masc nom/voc pl		redupl	perf_act,euw</NL>
+keleu/ei
+<NL>V keleu/w  pres ind mp 2nd sg			w_stem,euw</NL><NL>V keleu/w  pres ind act 3rd sg			w_stem,euw</NL>
+keleu/ein
+<NL>V keleu/w  pres inf act	attic epic	contr	w_stem,euw</NL>
+keleu/ousi
+<NL>P keleu/w  pres part act masc/neut dat pl	attic epic doric ionic		w_stem,euw</NL><NL>V keleu/w  pres ind act 3rd pl	attic epic doric ionic		w_stem,euw</NL>
+keleu=sai
+<NL>P ke/llw  fut part act fem nom/voc pl	epic doric ionic	contr	ew_fut,ellw</NL><NL>V keleu/w  aor inf act			aor1,euw</NL>
+kinduneu/w
+<NL>V kindu_neu/w,kinduneu/w  pres subj act 1st sg			w_stem,euw</NL><NL>V kindu_neu/w,kinduneu/w  pres ind act 1st sg			w_stem,euw</NL>
+kinduneu/h|
+<NL>V kindu_neu/h|,kinduneu/w  pres subj mp 2nd sg			w_stem,euw</NL><NL>V kindu_neu/h|,kinduneu/w  pres ind mp 2nd sg			w_stem,euw</NL><NL>V kindu_neu/h|,kinduneu/w  pres subj act 3rd sg			w_stem,euw</NL>
+klei=n
+<NL>N klei/s  fem acc sg		indeclform	irreg_decl3</NL>
+kle/ptas
+<NL>N kle/pta_s,kle/pths  masc acc pl			hs_ou</NL><NL>N kle/pta_s,kle/pths  masc nom sg	epic doric aeolic		hs_ou</NL>
+kli/makos
+<NL>N kli_/makos,kli=mac  fem gen sg			c_kos</NL>
+kli/nh|
+<NL>N kli_/nh|,kli/nh  fem dat sg	attic epic ionic		h_hs</NL><NL>V kli_/nh|,kli/nw  aor subj mid 2nd sg			aor1,inw</NL><NL>V kli_/nh|,kli/nw  aor subj act 3rd sg			aor1,inw</NL><NL>V kli_/nh|,kli/nw  pres subj mp 2nd sg			w_stem,inw</NL><NL>V kli_/nh|,kli/nw  pres ind mp 2nd sg			w_stem,inw</NL><NL>V kli_/nh|,kli/nw  pres subj act 3rd sg			w_stem,inw</NL>
+kla=on
+<NL>P klai/w  pres part act masc voc sg	attic		w_stem,av_stem</NL><NL>P klai/w  pres part act neut nom/voc/acc sg	attic		w_stem,av_stem</NL><NL>V klai/w  imperf ind act 3rd pl	attic	unaugmented poetic	w_stem,av_stem</NL><NL>V klai/w  imperf ind act 1st sg	attic	unaugmented poetic	w_stem,av_stem</NL>
+krei=tton
+<NL>N krei/sswn  masc/fem voc comp sg	attic		wn_on_comp</NL><NL>N krei/sswn  neut nom/voc/acc comp sg	attic		wn_on_comp</NL>
+kuriwta/th
+<NL>N ku_riwta/th,ku/rios  fem nom/voc superl sg	attic epic ionic		os_h_on</NL><NL>N ku_riwta/th,ku/rios  fem nom/voc superl sg	attic epic ionic		os_on</NL>
+kuriw/teron
+<NL>N ku_riw/teron,ku/rios  adverbial comp			os_h_on</NL><NL>N ku_riw/teron,ku/rios  masc acc comp sg			os_h_on</NL><NL>N ku_riw/teron,ku/rios  neut nom/voc/acc comp sg			os_h_on</NL><NL>N ku_riw/teron,ku/rios  masc acc comp sg			os_on</NL><NL>N ku_riw/teron,ku/rios  neut nom/voc/acc comp sg			os_on</NL><NL>N ku_riw/teron,ku/rios  adverbial			os_on</NL>
+ka)gw/
+<NL>N a)gw/,a)go/s  masc nom/voc/acc dual			os_ou</NL><NL>N e)gw/,e)gw/  masc/fem nom/voc 1st sg		indeclform	pron1</NL>
+ka)kei/nh
+<NL>N e)kei/nh,e)kei=nos  fem nom/voc sg	attic epic ionic		art_adj</NL>
+ka)kei=nos
+<NL>N e)kei=nos,e)kei=nos  masc nom sg			art_adj</NL>
+ka/llion
+<NL>N ka/llion 		indeclform	adverb</NL><NL>N kalo/s  masc/fem voc comp sg			wn_on_comp</NL><NL>N kalo/s  neut nom/voc/acc comp sg			wn_on_comp</NL>
+ka/tw
+<NL>N ka/tos  masc/fem/neut nom/voc/acc dual			os_on</NL><NL>N ka/tos  masc/fem/neut gen sg	doric aeolic		os_on</NL><NL>N ka/tw 		indeclform	adverb</NL><NL>V kato/w  pres imperat act 2nd sg	doric aeolic	contr	ow_pr,ow_denom</NL><NL>V kato/w  imperf ind act 3rd sg	doric aeolic	contr unaugmented poetic	ow_pr,ow_denom</NL>
+ke/rdous
+<NL>N ke/rdos  neut gen sg	attic epic doric	contr	hs_eos</NL>
+ki/ndunon
+<NL>N ki/ndu_non,ki/ndunos  masc acc sg			os_ou</NL>
+ko/smios
+<NL>N ko/smios  masc nom sg			os_h_on</NL><NL>N ko/smios  masc/fem nom sg			os_on</NL>
+ku/rion
+<NL>N ku/rios  masc acc sg			os_ou</NL><NL>N ku_/rion,ku/rios  masc acc sg			os_h_on</NL><NL>N ku_/rion,ku/rios  neut nom/voc/acc sg			os_h_on</NL><NL>N ku_/rion,ku/rios  masc/fem acc sg			os_on</NL><NL>N ku_/rion,ku/rios  neut nom/voc/acc sg			os_on</NL><NL>V kure/w  imperf ind act 3rd pl	doric	unaugmented poetic	ew_pr,e_stem</NL><NL>V kure/w  imperf ind act 1st sg	doric	unaugmented poetic	ew_pr,e_stem</NL>
+labou=sa
+<NL>P lamba/nw  aor part act fem nom/voc sg	attic epic doric ionic		aor2,anw</NL>
+labo/ntes
+<NL>P lamba/nw  aor part act masc nom/voc pl			aor2,anw</NL>
+labw/n
+<NL>P lamba/nw  aor part act masc nom sg			aor2,anw</NL>
+lamba/nein
+<NL>V lamba/nw  pres inf act	attic epic	contr n_infix	w_stem,anw</NL>
+lamba/nwn
+<NL>P lamba/nw  pres part act masc nom sg		n_infix	w_stem,anw</NL>
+loidori/a
+<NL>N loidori/a_,loidori/a  fem nom/voc/acc dual			h_hs</NL><NL>N loidori/a_,loidori/a  fem nom/voc sg	attic doric aeolic		h_hs</NL>
+lou=sqai
+<NL>V lo/w  pres inf mp		contr	ow_pr,ow_denom</NL><NL>V lou/w  pres inf mp	attic epic	contr	ow_pr,o_stem</NL>
+lupei=n
+<NL>V lu_pei=n,lupe/w  pres inf act	attic epic doric	contr	ew_pr,ew_denom</NL>
+lupou/menon
+<NL>P lu_pou/menon,lupe/w  pres part mp masc acc sg	attic epic doric	contr	ew_pr,ew_denom</NL><NL>P lu_pou/menon,lupe/w  pres part mp neut nom/voc/acc sg	attic epic doric	contr	ew_pr,ew_denom</NL>
+la/bh|
+<NL>V lamba/nw  aor subj mp 2nd sg			aor2,anw</NL><NL>V lamba/nw  aor subj act 3rd sg			aor2,anw</NL>
+la/bh|s
+<NL>V lamba/nw  aor subj act 2nd sg			aor2,anw</NL>
+le/ge
+<NL>N le/gos  masc voc sg			os_h_on</NL><NL>V le/gw1  pres imperat act 2nd sg			w_stem,reg_conj</NL><NL>V le/gw1  imperf ind act 3rd sg	homeric ionic	unaugmented	w_stem,reg_conj</NL><NL>V le/gw2  pres imperat act 2nd sg			w_stem,reg_conj</NL><NL>V le/gw2  imperf ind act 3rd sg	homeric ionic	unaugmented	w_stem,reg_conj</NL><NL>V le/gw3  pres imperat act 2nd sg			w_stem,reg_conj</NL><NL>V le/gw3  imperf ind act 3rd sg	homeric ionic	unaugmented	w_stem,reg_conj</NL>
+le/gein
+<NL>V le/gw1  pres inf act	attic epic	contr	w_stem,reg_conj</NL><NL>V le/gw2  pres inf act	attic epic	contr	w_stem,reg_conj</NL><NL>V le/gw3  pres inf act	attic epic	contr	w_stem,reg_conj</NL>
+le/gousi
+<NL>P le/gw1  pres part act masc/neut dat pl	attic epic doric ionic		w_stem,reg_conj</NL><NL>V le/gw1  pres ind act 3rd pl	attic epic doric ionic		w_stem,reg_conj</NL><NL>P le/gw2  pres part act masc/neut dat pl	attic epic doric ionic		w_stem,reg_conj</NL><NL>V le/gw2  pres ind act 3rd pl	attic epic doric ionic		w_stem,reg_conj</NL><NL>P le/gw3  pres part act masc/neut dat pl	attic epic doric ionic		w_stem,reg_conj</NL><NL>V le/gw3  pres ind act 3rd pl	attic epic doric ionic		w_stem,reg_conj</NL>
+le/gwn
+<NL>N le/gos  fem gen pl			os_h_on</NL><NL>N le/gos  masc/neut gen pl			os_h_on</NL><NL>P le/gw1  pres part act masc nom sg			w_stem,reg_conj</NL><NL>P le/gw2  pres part act masc nom sg			w_stem,reg_conj</NL><NL>P le/gw3  pres part act masc nom sg			w_stem,reg_conj</NL>
+le/gwsi
+<NL>V le/gw1  pres subj act 3rd pl			w_stem,reg_conj</NL><NL>V le/gw2  pres subj act 3rd pl			w_stem,reg_conj</NL><NL>V le/gw3  pres subj act 3rd pl			w_stem,reg_conj</NL>
+lh/yesqai
+<NL>V lamba/nw  fut inf mid			reg_fut,reg_conj</NL>
+li/an
+<NL>N li/a_n,li/an 		indeclform	adverb</NL>
+lo/gous
+<NL>N lo/gos  masc acc pl			os_ou</NL><NL>V logo/w  imperf ind act 2nd sg	homeric ionic	contr unaugmented	ow_pr,ow_denom</NL>
+lo/gwn
+<NL>N lo/gos  masc gen pl			os_ou</NL><NL>V loga/w  imperf ind act 3rd pl	homeric ionic	contr unaugmented	aw_pr,aw_denom</NL><NL>V loga/w  imperf ind act 1st sg	homeric ionic	contr unaugmented	aw_pr,aw_denom</NL>
+lu/xnon
+<NL>N lu/xnon  neut nom/voc/acc sg			os_ou</NL><NL>N lu/xnos  masc acc sg			os_ou</NL>
+martu/rwn
+<NL>N ma/rturos  masc gen pl			os_ou</NL><NL>N ma/rtus  masc/fem gen pl			s_ros</NL>
+mastigwqei=san
+<NL>P masti_gwqei=san,mastigo/w  aor part pass fem acc sg			aor_pass,ow_denom</NL>
+me
+<NL>N e)gw/  masc/fem acc 1st sg		enclitic indeclform	pron1</NL>
+mega/lois
+<NL>N me/gas  masc/neut dat pl			os_h_on</NL>
+mege/qous
+<NL>N me/geqos  neut gen sg	attic epic doric	contr	hs_eos</NL>
+megi/sthn
+<NL>N me/gas  fem acc sg	attic epic ionic	irreg_superl	os_h_on</NL>
+mequ/wn
+<NL>P mequ/w  pres part act masc nom sg			w_stem,reg_conj</NL>
+mesto/s
+<NL>N mesto/s  masc nom sg			os_h_on</NL>
+metacu/
+<NL>N metacu/ 		indeclform	adverb</NL>
+metelqei=n
+<NL>V mete/rxomai  aor inf act	attic epic doric	contr	aor2</NL>
+meta/
+<NL>N meta/ 		indeclform	prep</NL>
+mei/zw
+<NL>N me/gas  neut acc comp pl		contr	wn_on_comp</NL><NL>N me/gas  neut nom comp pl		contr	wn_on_comp</NL><NL>N me/gas  masc/fem acc comp sg			wn_on_comp</NL>
+mei=nai
+<NL>V me/nw  aor imperat mid 2nd sg			aor1</NL><NL>V me/nw  aor inf act			aor1</NL>
+mhdemia=|
+<NL>N mhdei/s  fem dat sg	doric aeolic	indeclform	pron_adj3</NL>
+mhdeno/s
+<NL>N mhdei/s  gen sg		indeclform	pron_adj3</NL>
+mhdei/s
+<NL>N mhdei/s  masc nom/voc sg		indeclform	pron_adj3</NL>
+mhde/n
+<NL>N mhdei/s  neut nom/voc/acc sg		indeclform	pron_adj3</NL>
+mhde/na
+<NL>N mhdei/s  masc/fem acc sg		indeclform	pron_adj3</NL><NL>N mhdei/s  neut nom/voc/acc pl		indeclform	pron_adj3</NL>
+mhde/pote
+<NL>N mhde/pote 		indeclform	adverb</NL>
+mhtro/s
+<NL>N mh/thr  fem gen sg		indeclform	irreg_decl3</NL><NL>N mh/thr  fem gen sg		syncope	hr_eros</NL>
+mhxanw/menoi
+<NL>P mhxana/omai  pres part mp masc nom/voc pl		contr	aw_pr,aw_denom</NL>
+mikra/s
+<NL>N mi_kra_/s,mikro/s  fem acc pl			os_h_on</NL><NL>N mi_kra_/s,smikro/s  fem acc pl			os_h_on</NL>
+mikra=s
+<NL>N mi_kra=s,mikro/s  fem gen sg	attic doric aeolic		os_h_on</NL><NL>N mi_kra=s,smikro/s  fem gen sg	attic doric aeolic		os_h_on</NL>
+misei=sqai
+<NL>V mi_sei=sqai,mise/w  pres inf mp	attic epic	contr	ew_pr,ew_denom</NL>
+moi
+<NL>N e)gw/  masc/fem dat 1st sg		enclitic indeclform	pron1</NL>
+moixei/as
+<NL>N moixei/a_s,moixei/a  fem acc pl			h_hs</NL><NL>N moixei/a_s,moixei/a  fem gen sg	attic doric aeolic		h_hs</NL>
+moixou/s
+<NL>N moixo/s  masc acc pl			os_ou</NL>
+moixoi=s
+<NL>V moixa/w  pres opt act 2nd sg	attic epic doric ionic	contr	ew_pr,aw_denom</NL><NL>N moixo/s  masc dat pl			os_ou</NL>
+moixo/n
+<NL>N moixo/s  masc acc sg			os_ou</NL>
+moixw=n
+<NL>P moixa/w  pres part act masc voc sg		contr	aw_pr,aw_denom</NL><NL>P moixa/w  pres part act neut nom/voc/acc sg		contr	aw_pr,aw_denom</NL><NL>P moixa/w  pres part act masc nom sg	attic epic ionic	contr	aw_pr,aw_denom</NL><NL>P moixa/w  pres part act masc nom sg	attic epic doric ionic	contr	ew_pr,aw_denom</NL><NL>P moixa/zw  fut part act masc voc sg		contr	aw_fut,azw</NL><NL>P moixa/zw  fut part act neut nom/voc/acc sg		contr	aw_fut,azw</NL><NL>P moixa/zw  fut part act masc nom sg	attic epic ionic	contr	aw_fut,azw</NL><NL>N moixh/  fem gen pl			h_hs</NL><NL>N moixo/s  masc gen pl			os_ou</NL>
+mou
+<NL>N e)gw/  masc/fem gen 1st sg		enclitic indeclform	pron1</NL>
+moi/
+<NL>N moi,e)gw/  masc/fem dat 1st sg		enclitic indeclform	pron1</NL>
+ma/rturas
+<NL>N ma/rtus  masc/fem acc pl			s_ros</NL>
+ma/rtures
+<NL>N ma/rtus  masc/fem nom/voc pl			s_ros</NL>
+me/gista
+<NL>N me/gas  neut nom/voc/acc pl		irreg_superl	os_h_on</NL>
+me/giston
+<NL>N me/gas  masc acc sg		irreg_superl	os_h_on</NL><NL>N me/gas  neut nom/voc/acc sg		irreg_superl	os_h_on</NL>
+me/n
+<NL>N me/n 		indeclform	particle</NL>
+me/taulos
+<NL>N me/taulos  masc/fem nom sg			os_on</NL>
+mh/
+<NL>N mh/ 		indeclform	conj</NL>
+mh/te
+<NL>N mh/te 		indeclform	particle</NL>
+mh/thr
+<NL>N mh/thr  fem nom sg		indeclform	irreg_decl3</NL>
+mo/nhn
+<NL>N mo/nos  fem acc sg	attic epic ionic		os_h_on</NL>
+mo/non
+<NL>N mo/nos  masc acc sg			os_h_on</NL><NL>N mo/nos  neut nom/voc/acc sg			os_h_on</NL>
+mo/nos
+<NL>N mo/nos  masc nom sg			os_h_on</NL>
+mo/nou
+<NL>N mo/nos  masc/neut gen sg			os_h_on</NL><NL>V mono/w  pres imperat act 2nd sg		contr	ow_pr,ow_denom</NL><NL>V mono/w  imperf ind act 3rd sg	homeric ionic	contr unaugmented	ow_pr,ow_denom</NL>
+mu/lwna
+<NL>N mulw/n  masc acc sg			n_nos</NL>
+ma=llon
+<NL>N ma=llon 		indeclform	adverb</NL>
+neani/skon
+<NL>N nea_ni/skon,neani/skos  masc acc sg			os_ou</NL>
+nomoqe/ths
+<NL>N nomoqe/ths  masc nom sg			hs_ou</NL><NL>V nomoqete/w  imperf ind act 2nd sg	doric aeolic	contr unaugmented poetic	ew_pr,ew_denom</NL>
+nomi/zousa
+<NL>P nomi/zw  pres part act fem nom/voc sg	attic epic doric ionic		w_stem,izw</NL>
+nomi/zw
+<NL>V nomi/zw  pres subj act 1st sg			w_stem,izw</NL><NL>V nomi/zw  pres ind act 1st sg			w_stem,izw</NL>
+nou=n
+<NL>P ne/w  pres part act masc voc sg	attic epic doric	contr	ew_pr,ew_denom</NL><NL>P ne/w  pres part act neut nom/voc/acc sg	attic epic doric	contr	ew_pr,ew_denom</NL><NL>V ne/w  imperf ind act 3rd pl	attic epic doric	contr unaugmented	ew_pr,ew_denom</NL><NL>V ne/w  imperf ind act 1st sg	attic epic doric	contr unaugmented	ew_pr,ew_denom</NL><NL>P ne/w1  pres part act masc voc sg	attic epic doric	contr	ew_pr,ev_stem</NL><NL>P ne/w1  pres part act neut nom/voc/acc sg	attic epic doric	contr	ew_pr,ev_stem</NL><NL>V ne/w1  imperf ind act 3rd pl	attic epic doric	contr unaugmented	ew_pr,ev_stem</NL><NL>V ne/w1  imperf ind act 1st sg	attic epic doric	contr unaugmented	ew_pr,ev_stem</NL><NL>P ne/w2  pres part act masc voc sg	attic epic doric	contr	ew_pr,e_stem</NL><NL>P ne/w2  pres part act neut nom/voc/acc sg	attic epic doric	contr	ew_pr,e_stem</NL><NL>V ne/w2  imperf ind act 3rd pl	attic epic doric	contr unaugmented	ew_pr,e_stem</NL><NL>V ne/w2  imperf ind act 1st sg	attic epic doric	contr unaugmented	ew_pr,e_stem</NL><NL>P ne/w3  pres part act masc voc sg	attic epic doric	contr	ew_pr,e_stem</NL><NL>P ne/w3  pres part act neut nom/voc/acc sg	attic epic doric	contr	ew_pr,e_stem</NL><NL>V ne/w3  imperf ind act 3rd pl	attic epic doric	contr unaugmented	ew_pr,e_stem</NL><NL>V ne/w3  imperf ind act 1st sg	attic epic doric	contr unaugmented	ew_pr,e_stem</NL><NL>N no/os  masc acc sg	attic	contr	oos_oou</NL>
+nukti/
+<NL>N nu/c  fem dat sg			c_ktos</NL>
+nukto/s
+<NL>N nu/c  fem gen sg			c_ktos</NL>
+no/mize
+<NL>V nomi/zw  pres imperat act 2nd sg			w_stem,izw</NL><NL>V nomi/zw  imperf ind act 3rd sg	homeric ionic	unaugmented	w_stem,izw</NL>
+no/moi
+<NL>N no/mos  masc nom/voc pl			os_ou</NL>
+no/mois
+<NL>N no/mos  masc dat pl			os_ou</NL>
+no/mon
+<NL>N no/mos  masc acc sg			os_ou</NL>
+no/mos
+<NL>N no/mos  masc nom sg			os_ou</NL>
+no/mous
+<NL>N no/mos  masc acc pl			os_ou</NL>
+no/mwn
+<NL>N no/mos  masc gen pl			os_ou</NL>
+nu/ktwr
+<NL>N nu/ktwr 		indeclform	adverb</NL>
+nu=n
+<NL>N nu=n 		enclitic indeclform	adverb</NL>
+cu/lon
+<NL>N cu/lon  neut nom/voc/acc sg			os_ou</NL>
+oi)keiote/ras
+<NL>N oi)kei_ote/ra_s,oi)kei=os  fem acc comp pl			os_h_on</NL><NL>N oi)kei_ote/ra_s,oi)kei=os  fem gen comp sg	attic doric aeolic		os_h_on</NL><NL>N oi)kei_ote/ra_s,oi)kei=os  fem acc comp pl			os_on</NL><NL>N oi)kei_ote/ra_s,oi)kei=os  fem gen comp sg	attic doric aeolic		os_on</NL>
+oi)keio/thta
+<NL>N oi)keio/ths  fem acc sg			s_tos</NL>
+oi)kei/ws
+<NL>N oi)kei_/ws,oi)kei=os  adverbial			os_h_on</NL><NL>N oi)kei_/ws,oi)kei=os  masc acc pl	doric		os_h_on</NL><NL>N oi)kei_/ws,oi)kei=os  adverbial			os_on</NL><NL>N oi)kei_/ws,oi)kei=os  masc/fem acc pl	doric		os_on</NL><NL>V oi)keio/w  imperf ind act 2nd sg	doric aeolic	contr unaugmented poetic	ow_pr,ow_denom</NL>
+oi)kono/mos
+<NL>N oi)kono/mos  masc nom sg			os_ou</NL>
+oi)ki/an
+<NL>N oi)ki/a_n,oi)ki/a  fem acc sg	attic doric aeolic		h_hs</NL>
+oi)ki/as
+<NL>N oi)ki/a_s,oi)ki/a  fem acc pl			h_hs</NL><NL>N oi)ki/a_s,oi)ki/a  fem gen sg	attic doric aeolic		h_hs</NL>
+oi)ki/dion
+<NL>N oi)ki/dion  neut nom/voc/acc sg		diminutive	os_ou</NL><NL>N oi)ki/dios  masc acc sg			os_h_on</NL><NL>N oi)ki/dios  neut nom/voc/acc sg			os_h_on</NL>
+oi)ki/a|
+<NL>N oi)ki/ai,oi)ki/a  fem nom/voc pl			h_hs</NL><NL>N oi)ki/a_|,oi)ki/a  fem dat sg	attic doric aeolic		h_hs</NL>
+oi(
+<NL>N e(/  masc/fem dat sg	epic ionic	enclitic indeclform	pron3</NL><NL>N o(  masc nom/voc pl		proclitic indeclform	article</NL>
+oi)/etai
+<NL>V oi)/omai  pres ind mp 3rd sg			w_stem</NL>
+oi)/kade
+<NL>N oi)/kade 		indeclform	adverb</NL>
+oi)/koi
+<NL>V oi)/koi_,e)/oika  perf opt act 3rd sg	ionic		perf_act</NL><NL>N oi)/koi 		indeclform	adverb</NL>
+oi(/
+<NL>N oi(,e(/  masc/fem dat sg	epic ionic	enclitic indeclform	pron3</NL><NL>N o(  masc nom/voc pl		proclitic indeclform	article</NL><NL>N o(/s  masc nom pl		indeclform	relative</NL>
+oi(/tines
+<NL>N o(/stis  masc nom pl		indeclform	relative</NL>
+oi)=da
+<NL>V oi)=da  perf ind act 1st sg			ath_primary</NL>
+oi)=mai
+<NL>N oi)/mh  fem nom/voc pl			h_hs</NL><NL>V oi)/omai  pres ind mp 1st sg		syncope	w_stem</NL>
+oi(=a
+<NL>N oi(=os  neut nom/voc/acc pl			os_h_on</NL>
+oi(=oi/per
+<NL>N oi(=oi,oi(=os  masc nom/voc pl			os_h_on</NL>
+oi(=s
+<NL>N o(/s  masc/neut dat pl		indeclform	relative</NL>
+oi(=o/n
+<NL>N oi(=on,oi(=os  masc acc sg			os_h_on</NL><NL>N oi(=on,oi(=os  neut nom/voc/acc sg			os_h_on</NL>
+oi(=o/s
+<NL>N oi(=os,oi(=os  masc nom sg			os_h_on</NL>
+ou)
+<NL>N ou) 		proclitic indeclform	adverb</NL>
+ou)demi/a
+<NL>N ou)dei/s  fem nom/voc sg		indeclform	pron_adj1</NL><NL>N ou)demi/a_,ou)dei/s  fem nom/voc/acc dual		indeclform	pron_adj1</NL><NL>N ou)demi/a_,ou)dei/s  fem nom/voc/acc dual			os_h_on</NL><NL>N ou)demi/a_,ou)dei/s  fem nom/voc sg	attic doric aeolic		os_h_on</NL>
+ou)demi/an
+<NL>N ou)dei/s  fem acc sg		indeclform	pron_adj1</NL><NL>N ou)demi/a_n,ou)dei/s  fem acc sg	attic doric aeolic		os_h_on</NL>
+ou)deno/s
+<NL>N ou)dei/s  gen sg		indeclform	pron_adj3</NL>
+ou)dei/s
+<NL>N ou)dei/s  masc nom/voc sg		indeclform	pron_adj3</NL>
+ou)de/
+<NL>N ou)de/ 		indeclform	particle</NL><NL>N ou)do/s1  masc voc sg			os_ou</NL><NL>N ou)do/s2  fem voc sg	ionic		os_ou</NL>
+ou)de/n
+<NL>N ou)dei/s  neut nom/voc/acc sg		indeclform	pron_adj3</NL>
+ou)de/na
+<NL>N ou)dei/s  masc/fem acc sg		indeclform	pron_adj3</NL><NL>N ou)dei/s  neut nom/voc/acc pl		indeclform	pron_adj3</NL>
+ou)de/pote
+<NL>N ou)de/pote 		indeclform	adverb</NL>
+ou)k
+<NL>N ou) 		proclitic indeclform	adverb</NL>
+ou)ke/ti
+<NL>N ou)ke/ti 		indeclform	adverb</NL>
+ou)x
+<NL>N ou) 		proclitic indeclform	adverb</NL>
+ou)/pw
+<NL>N ou)/pw 		indeclform	adverb</NL>
+ou)/te
+<NL>N ou)/te 		indeclform	adverb</NL>
+ou(/s
+<NL>N o(/s  masc acc pl		indeclform	relative</NL>
+ou(/te
+<NL>V e(/te,i(/hmi  aor imperat act 2nd pl			ath_secondary</NL><NL>V e(/te,i(/hmi  aor ind act 2nd pl	epic ionic	unaugmented	ath_secondary</NL>
+ou(/tw
+<NL>N ou(/tws 		indeclform	adverb</NL>
+ou(/tws
+<NL>N ou(/tws 		indeclform	adverb</NL>
+ou)=n
+<NL>N ou)=n 		indeclform	particle</NL>
+ou(=toi
+<NL>N ou(=tos  masc nom/voc pl		indeclform	pron_adj1</NL>
+ou(=tos
+<NL>N ou(=tos  masc nom/voc sg		indeclform	pron_adj1</NL>
+paqei=n
+<NL>V pa/sxw  aor inf act	attic epic doric	contr	aor2</NL>
+paidi/on
+<NL>N paidi/on  neut nom/voc/acc sg		diminutive	os_ou</NL>
+paidi/skhn
+<NL>N paidi/skh  fem acc sg	attic epic ionic	diminutive	h_hs</NL>
+paidi/w|
+<NL>N pai/dion  neut dat sg			os_ou</NL><NL>N pai/dios  masc dat sg			os_ou</NL><NL>N paidi/on  neut dat sg		diminutive	os_ou</NL>
+pallakai=s
+<NL>N pallakh/  fem dat pl			h_hs</NL>
+parabai/nwn
+<NL>P parabai/nw  pres part act masc nom sg			w_stem,ainw</NL>
+paraggei=lai
+<NL>V paragge/llw  aor inf act			aor1,ellw</NL>
+parakale/sas
+<NL>P parakale/sa_s,parakale/w  aor part act masc nom/voc sg	attic epic ionic		aor1,e_stem</NL>
+parakeleu/ontai
+<NL>V parakeleu/omai  pres ind mp 3rd pl			w_stem,euw</NL><NL>V parakeleu/omai  pres ind mp 3rd pl			w_stem,euw</NL>
+paralabw/n
+<NL>P paralamba/nw  aor part act masc nom sg			aor2,anw</NL>
+paralei/pwn
+<NL>P paralei/pw  pres part act masc nom sg			w_stem,reg_conj</NL>
+paraskeua/zousi
+<NL>P paraskeua/zw  pres part act masc/neut dat pl	attic epic doric ionic		w_stem,azw</NL><NL>V paraskeua/zw  pres ind act 3rd pl	attic epic doric ionic		w_stem,azw</NL><NL>P paraskeua/zw  pres part act masc/neut dat pl	attic epic doric ionic		w_stem,azw</NL><NL>V paraskeua/zw  pres ind act 3rd pl	attic epic doric ionic		w_stem,azw</NL>
+paraskeua/sasqai
+<NL>V paraskeua/zw  aor inf mid			aor1,azw</NL><NL>V paraskeua/zw  aor inf mid			aor1,azw</NL>
+pareskeuasme/nhs
+<NL>P paraskeua/zw  perf part mp fem gen sg	attic epic ionic	redupl	perfp_d,azw</NL>
+paroini/a
+<NL>N paroini/a_,paroini/a  fem nom/voc/acc dual			h_hs</NL><NL>N paroini/a_,paroini/a  fem nom/voc sg	attic doric aeolic		h_hs</NL>
+para/
+<NL>N para/ 		indeclform	prep</NL><NL>N pa_ra/,phro/s  neut nom/voc/acc pl	doric		os_h_on</NL><NL>N pa_ra_/,phro/s  fem nom/voc/acc dual	doric		os_h_on</NL><NL>N pa_ra_/,phro/s  fem nom/voc sg	attic doric aeolic		os_h_on</NL>
+pare/dwka
+<NL>V paradi/dwmi  aor ind act 1st sg			aor1</NL>
+pare/labon
+<NL>V paralamba/nw  aor ind act 3rd pl			aor2,anw</NL><NL>V paralamba/nw  aor ind act 1st sg			aor2,anw</NL>
+paro/ntwn
+<NL>V pa/reimi1  pres imperat act 3rd pl	attic		irreg_mi</NL><NL>P pa/reimi1  pres part act masc/neut gen pl			irreg_mi</NL>
+pasw=n
+<NL>N pa_sw=n,pa=s  fem gen pl	attic epic ionic	indeclform	irreg_adj3</NL><NL>N pa=s  fem gen pl	doric	indeclform	irreg_adj3</NL>
+pata/cas
+<NL>P pata/ca_s,pata/ssw  aor part act masc nom/voc sg	attic epic ionic		aor1,ss</NL>
+pai/zein
+<NL>V pai/zw  pres inf act	attic epic	contr	w_stem,izw</NL><NL>V pai/+zein,pai/zw  pres inf act	attic epic	contr	w_stem,izw</NL>
+pau/sasqai
+<NL>V pau/w  aor inf mid			aor1,reg_conj</NL>
+pau/shtai
+<NL>V pau/w  aor subj mid 3rd sg			aor1,reg_conj</NL>
+pai=da
+<NL>N pai=s  masc/fem acc sg		indeclform	irreg_decl3</NL>
+pai=das
+<NL>N pai=s  masc/fem acc pl		indeclform	irreg_decl3</NL>
+peira=|s
+<NL>V peira/w  pres subj act 2nd sg		contr	aw_pr,aw_denom</NL><NL>V peira/w  pres ind act 2nd sg	epic	contr	aw_pr,aw_denom</NL><NL>V peira/zw  fut ind act 2nd sg	epic	contr	aw_fut,azw</NL>
+peisqei/h
+<NL>V pei/qw  aor opt pass 3rd sg			aor_pass,reg_conj</NL>
+peponqo/tes
+<NL>P pa/sxw  perf part act masc nom/voc pl			perf_act</NL>
+pepragme/na
+<NL>P pepra_gme/na,pra/ssw  perf part mp neut nom/voc/acc pl		redupl	perfp_g,ss</NL><NL>P pepra_gme/na_,pra/ssw  perf part mp fem nom/voc/acc dual		redupl	perfp_g,ss</NL><NL>P pepra_gme/na_,pra/ssw  perf part mp fem nom/voc sg	doric aeolic	redupl	perfp_g,ss</NL>
+pepusme/nos
+<NL>P punqa/nomai  perf part mp masc nom sg			perfp_d,reg_conj</NL>
+periagagw/n
+<NL>P peri+agagw/n,peria/gw  aor part act masc nom sg		raw_preverb redupl	aor2</NL>
+peritre/xein
+<NL>V peritre/xw  pres inf act	attic epic	contr	w_stem,reg_conj</NL>
+perie/streya
+<NL>V peri+e/streya,peristre/fw  aor ind act 1st sg		raw_preverb	aor1,reg_conj</NL>
+peri/
+<NL>N peri/ 		indeclform	prep</NL>
+pesou=sa
+<NL>P pi/ptw  aor part act fem nom/voc sg	attic epic doric ionic		aor2</NL>
+pei/qesqai
+<NL>V pei/qw  pres inf mp			w_stem,reg_conj</NL>
+pei/qontas
+<NL>P pei/qw  pres part act masc acc pl			w_stem,reg_conj</NL>
+pei/santas
+<NL>P pei/qw  aor part act masc acc pl			aor1,reg_conj</NL>
+pei/sesqai
+<NL>V pa/sxw  fut inf mid			reg_fut</NL><NL>V pei/qw  fut inf mid			reg_fut,reg_conj</NL>
+peu/setai
+<NL>V punqa/nomai  fut ind mid 3rd sg			reg_fut,reg_conj</NL>
+peu/sh|
+<NL>N peu/shi,peu=sis  fem dat sg	epic		is_ews</NL><NL>V punqa/nomai  fut ind mid 2nd sg			reg_fut,reg_conj</NL>
+plei/stous
+<NL>N plei_/stous,plei=stos  masc acc pl		irreg_superl	os_h_on</NL>
+plei/stwn
+<NL>N plei_/stwn,plei=stos  fem gen pl		irreg_superl	os_h_on</NL><NL>N plei_/stwn,plei=stos  masc/neut gen pl		irreg_superl	os_h_on</NL>
+plhgei/s
+<NL>P plh/ssw  aor part pass masc nom/voc sg			aor2_pass</NL><NL>P plh/ssw  aor part pass masc nom/voc sg			aor_pass,ss</NL>
+plou/sios
+<NL>N plou/sios  masc nom sg			os_h_on</NL>
+plh/n
+<NL>N plh/n 		indeclform	prep</NL>
+poqen
+<NL>N poqen 		enclitic indeclform	particle</NL>
+poiei=n
+<NL>V poie/w  pres inf act	attic epic doric	contr	ew_pr,ew_denom</NL>
+poihsai/mhn
+<NL>V poie/w  aor opt mid 1st sg			aor1,ew_denom</NL>
+poihte/on
+<NL>N poihte/os  masc acc sg			verb_adj2</NL><NL>N poihte/os  neut nom/voc/acc sg			verb_adj2</NL>
+poih/sein
+<NL>V poie/w  fut inf act	attic epic	contr	reg_fut,ew_denom</NL>
+poih/sete
+<NL>V poie/w  aor subj act 2nd pl	epic	short_subj	aor1,ew_denom</NL><NL>V poie/w  fut ind act 2nd pl			reg_fut,ew_denom</NL>
+poih/shtai
+<NL>V poie/w  aor subj mid 3rd sg			aor1,ew_denom</NL>
+poih/sousi
+<NL>V poie/w  aor subj act 3rd pl	epic	short_subj	aor1,ew_denom</NL><NL>P poie/w  fut part act masc/neut dat pl	attic epic doric ionic		reg_fut,ew_denom</NL><NL>V poie/w  fut ind act 3rd pl	attic epic doric ionic		reg_fut,ew_denom</NL>
+poih=|
+<NL>V poie/w  pres subj mp 2nd sg		contr	ew_pr,ew_denom</NL><NL>V poie/w  pres ind mp 2nd sg		contr	ew_pr,ew_denom</NL><NL>V poie/w  pres subj act 3rd sg		contr	ew_pr,ew_denom</NL><NL>N poio/s  fem dat sg	epic ionic		os_h_on</NL>
+pollou=
+<NL>N polu/s  masc/neut gen sg	ionic		os_h_on</NL>
+polla/kis
+<NL>N polla/kis 		indeclform	adverb</NL>
+polla/s
+<NL>N polla_/s,polu/s  fem acc pl			os_h_on</NL>
+pollh/n
+<NL>N polu/s  fem acc sg	attic epic ionic		os_h_on</NL>
+polupragmosu/nh|
+<NL>N polupragmosu/nh  fem dat sg	attic epic ionic		h_hs</NL>
+poli/tas
+<NL>N poli_/ta_s,poli/ths  masc acc pl			hs_ou</NL><NL>N poli_/ta_s,poli/ths  masc nom sg	epic doric aeolic		hs_ou</NL>
+polu/
+<NL>N polu/s  neut nom/voc/acc sg	attic epic	indeclform	irreg_adj3</NL>
+polu/n
+<NL>N polu/s  masc acc sg	attic epic	indeclform	irreg_adj3</NL>
+pragma/twn
+<NL>N pra_gma/twn,pra=gma  neut gen pl			ma_matos</NL>
+pratto/ntwn
+<NL>P pra_tto/ntwn,pra/ssw  pres part act masc/neut gen pl	attic		w_stem,ss</NL><NL>V pra_tto/ntwn,pra/ssw  pres imperat act 3rd pl	attic		w_stem,ss</NL>
+praxqe/nta
+<NL>P pra/ssw  aor part pass neut nom/voc/acc pl			aor_pass,ss</NL><NL>P pra/ssw  aor part pass masc acc sg			aor_pass,ss</NL><NL>P pra_xqe/nta,pra/ssw  aor part pass neut nom/voc/acc pl			aor_pass,ss</NL><NL>P pra_xqe/nta,pra/ssw  aor part pass masc acc sg			aor_pass,ss</NL>
+presbu=tis
+<NL>N presbu=tis  fem nom sg			is_idos</NL>
+proselhluqe/nai
+<NL>V prose/rxomai  perf inf act		attic_redupl	perf_act</NL>
+proselqou=sa
+<NL>P prose/rxomai  aor part act fem nom/voc sg	attic epic doric ionic		aor2</NL>
+prosei=xon
+<NL>V prose/xw  imperf ind act 3rd pl		syll_augment	w_stem,reg_conj</NL><NL>V prose/xw  imperf ind act 1st sg		syll_augment	w_stem,reg_conj</NL>
+prospoioume/nh
+<NL>P prospoie/w  pres part mp fem nom/voc sg	attic epic	contr	ew_pr,ew_denom</NL><NL>P prospoie/w  pres part mp fem nom/voc sg	attic epic	contr	ew_pr,ew_denom</NL>
+prosti/qhsi
+<NL>V prosti/qhmi  pres ind act 3rd sg			emi_pr</NL>
+prosfe/rwn
+<NL>P prosfe/rw  pres part act masc nom sg			w_stem</NL>
+prose/rxetai/
+<NL>V prose/rxetai,prose/rxomai  pres ind mp 3rd sg			w_stem</NL>
+prosi/oi
+<NL>V prosi/oi_,pro/seimi1  pres opt act 3rd sg			irreg_mi</NL>
+prosi/oito
+<NL>V pro/seimi1  pres opt mp 3rd sg	attic prose		irreg_mi</NL><NL>V prosi/hmi  pres opt mp 3rd sg			irreg_mi</NL>
+proi+o/ntos
+<NL>P pro+io/ntos,pro/eimi1  pres part act masc/neut gen sg		raw_preverb	irreg_mi</NL><NL>P pro+io/ntos,pro/eimi2  pres part act masc/neut gen sg	doric	raw_preverb	irreg_mi</NL>
+proh/|dh
+<NL>V pro+h/|dh,pro/oida  plup ind act 1st sg		raw_preverb	perf_act</NL><NL>V pro+h/|dh,pro/oida  plup ind act 3rd sg	doric aeolic	contr raw_preverb	perf_act</NL>
+pra/gmata
+<NL>N pra_/gmata,pra=gma  neut nom/voc/acc pl			ma_matos</NL>
+pra/gmatos
+<NL>N pra_/gmatos,pra=gma  neut gen sg			ma_matos</NL>
+pra/casqai
+<NL>V pra/ssw  aor inf mid			aor1,ss</NL><NL>V pra_/casqai,pra/ssw  aor inf mid			aor1,ss</NL>
+pra/ttontas
+<NL>P pra_/ttontas,pra/ssw  pres part act masc acc pl	attic		w_stem,ss</NL>
+pra/ttontes
+<NL>P pra_/ttontes,pra/ssw  pres part act masc nom/voc pl	attic		w_stem,ss</NL>
+pra/ttwn
+<NL>P pra_/ttwn,pra/ssw  pres part act masc nom sg	attic		w_stem,ss</NL>
+pro/keitai
+<NL>V pro/keimai  pres ind mp 3rd sg			ath_primary</NL>
+pro/s
+<NL>N pro/s 		indeclform	prep</NL>
+pro/swpon
+<NL>N pro/swpon  neut nom/voc/acc sg			os_ou</NL>
+pro/teron
+<NL>N pro/teros  masc acc sg		irreg_comp	os_h_on</NL><NL>N pro/teros  neut nom/voc/acc sg		irreg_comp	os_h_on</NL>
+prw/tw|
+<NL>N pro/teros  masc/neut dat sg		irreg_superl	os_h_on</NL><NL>N prw=tos  masc/neut dat sg			os_h_on</NL>
+prw=toi
+<NL>N pro/teros  masc nom/voc pl		irreg_superl	os_h_on</NL><NL>N prw=tos  masc nom/voc pl			os_h_on</NL>
+prw=ton
+<NL>N pro/teros  masc acc sg		irreg_superl	os_h_on</NL><NL>N pro/teros  neut nom/voc/acc sg		irreg_superl	os_h_on</NL><NL>N prw=tos  masc acc sg			os_h_on</NL><NL>N prw=tos  neut nom/voc/acc sg			os_h_on</NL>
+pa/gou
+<NL>N pa/gos  masc gen sg			os_ou</NL><NL>N pa_/gou,pa=gos  masc gen sg			os_ou</NL>
+pa/nta
+<NL>N pa=s  masc acc sg		indeclform	irreg_adj3</NL><NL>N pa=s  neut nom/voc/acc pl		indeclform	irreg_adj3</NL>
+pa/ntes
+<NL>N pa=s  masc nom/voc pl		indeclform	irreg_adj3</NL>
+pa/ntwn
+<NL>N pa=s  masc/neut gen pl		indeclform	irreg_adj3</NL>
+pa/sas
+<NL>P pa/sa_s,pa/ssw  aor part act masc nom/voc sg	attic epic ionic		aor1,reg_conj</NL><NL>V pa/ssw  aor ind act 2nd sg	homeric ionic	unaugmented	aor1,reg_conj</NL><NL>N pa/sa_s,pa=s  fem acc pl	doric	indeclform	irreg_adj3</NL><NL>N pa/sa_s,pa=s  fem gen sg	doric	indeclform	irreg_adj3</NL><NL>N pa_/sa_s,pa=s  fem acc pl	attic epic ionic	indeclform	irreg_adj3</NL>
+pa/trio/n
+<NL>N pa/trion,pa/trios  masc acc sg			os_h_on</NL><NL>N pa/trion,pa/trios  neut nom/voc/acc sg			os_h_on</NL><NL>N pa/trion,pa/trios  masc/fem acc sg			os_on</NL><NL>N pa/trion,pa/trios  neut nom/voc/acc sg			os_on</NL>
+pe/nhtos
+<NL>N pe/nhs  masc gen sg			s_tos</NL>
+pe/nte
+<NL>N pe/nte 		indeclform	numeral</NL>
+pi/stin
+<NL>N pi/stis  fem acc sg			is_ews</NL>
+po/lei
+<NL>N po/lis  fem nom/voc/acc dual	attic epic doric ionic	contr	is_ews</NL><NL>N po/lei+,po/lis  fem dat sg	epic doric ionic		is_ews</NL><NL>N po/lis  fem dat sg	attic epic doric ionic	contr	is_ews</NL><NL>V pole/w  pres imperat act 2nd sg	attic epic	contr	ew_pr,ew_denom</NL><NL>V pole/w  imperf ind act 3rd sg	attic epic	contr unaugmented	ew_pr,ew_denom</NL>
+po/leis
+<NL>N po/lis  fem nom/voc pl	attic epic doric ionic	contr	is_ews</NL><NL>N po/lis  fem nom/acc pl	attic epic doric ionic		is_ews</NL><NL>N po/lis  fem nom pl	attic epic ionic	contr	is_ews</NL><NL>V pole/w  imperf ind act 2nd sg	attic epic	contr unaugmented	ew_pr,ew_denom</NL><NL>N polu/s  masc nom/acc pl	epic		us_u</NL>
+po/lews
+<NL>N po/lew^s,po/lis  fem gen sg	attic epic doric ionic		is_ews</NL>
+po/teron
+<NL>N po/teros  masc acc sg			os_h_on</NL><NL>N po/teros  neut nom/voc/acc sg			os_h_on</NL>
+pu/qhtai
+<NL>V pu_/qhtai,pu/qw  pres subj pass 3rd sg			w_stem,reg_conj</NL><NL>V punqa/nomai  aor subj mp 3rd sg			aor2,anw</NL>
+pw/pote
+<NL>N pw/pote 		indeclform	adverb</NL>
+pa=san
+<NL>N pa=s  fem acc sg	attic epic ionic	indeclform	irreg_adj3</NL>
+pw=s
+<NL>N pw=s 		indeclform	interrog</NL><NL>N pw=s2 		indeclform	adverb</NL><NL>N pws 		enclitic indeclform	particle</NL>
+se
+<NL>N su/  acc 2nd sg		enclitic indeclform	pron1</NL>
+sidh/rion
+<NL>N sidh/rion  neut nom/voc/acc sg			os_ou</NL>
+siwph=|
+<NL>V siwpa/w  pres subj mp 2nd sg	doric	contr	aw_pr,aw_denom</NL><NL>V siwpa/w  pres ind mp 2nd sg	doric	contr	aw_pr,aw_denom</NL><NL>V siwpa/w  pres subj act 3rd sg	doric	contr	aw_pr,aw_denom</NL><NL>V siwpa/w  pres ind act 3rd sg	doric	contr	aw_pr,aw_denom</NL><NL>V siwpa/w  pres subj mp 2nd sg	epic ionic	contr	ew_pr,aw_denom</NL><NL>V siwpa/w  pres ind mp 2nd sg	epic ionic	contr	ew_pr,aw_denom</NL><NL>V siwpa/w  pres subj act 3rd sg	epic ionic	contr	ew_pr,aw_denom</NL><NL>N siwph/  fem dat sg	attic epic ionic		h_hs</NL>
+skeyw/meqa
+<NL>V ske/ptomai  aor subj mp 1st pl			aor1,ptw</NL>
+ske/yasqe
+<NL>V ske/ptomai  aor imperat mp 2nd pl			aor1,ptw</NL><NL>V ske/ptomai  aor ind mp 2nd pl	homeric ionic	unaugmented	aor1,ptw</NL>
+soi
+<NL>N su/  dat 2nd sg		enclitic indeclform	pron1</NL>
+soi/
+<NL>N so/s  masc nom/voc pl			os_h_on</NL><NL>N soi,su/  dat 2nd sg		enclitic indeclform	pron1</NL><NL>N su/  dat 2nd sg		indeclform	pron1</NL>
+sth/lhs
+<NL>N sth/lh  fem gen sg	attic epic ionic		h_hs</NL>
+suggnw/mhs
+<NL>N suggnw/mh  fem gen sg	attic epic ionic		h_hs</NL>
+sukofantw=n
+<NL>N su_kofantw=n,sukofa/nths  masc gen pl			hs_ou</NL><NL>P su_kofantw=n,sukofante/w  pres part act masc nom sg	attic epic doric	contr	ew_pr,ew_denom</NL>
+sullegh=nai
+<NL>V su/n-le/gw1  aor inf pass			aor2_pass</NL>
+sundeipnei=n
+<NL>V sundeipne/w  pres inf act	attic epic doric	contr	ew_pr,ew_denom</NL><NL>V sundeipne/w  pres inf act	attic epic doric	contr	ew_pr,ew_denom</NL>
+sundeipnou=nta
+<NL>P sundeipne/w  pres part act neut nom/voc/acc pl	attic epic doric	contr	ew_pr,ew_denom</NL><NL>P sundeipne/w  pres part act masc acc sg	attic epic doric	contr	ew_pr,ew_denom</NL><NL>P sundeipne/w  pres part act neut nom/voc/acc pl	attic epic doric	contr	ew_pr,ew_denom</NL><NL>P sundeipne/w  pres part act masc acc sg	attic epic doric	contr	ew_pr,ew_denom</NL>
+sundeipnh/sonta/
+<NL>P sundeipnh/sonta,sundeipne/w  fut part act neut nom/voc/acc pl			reg_fut,ew_denom</NL><NL>P sundeipnh/sonta,sundeipne/w  fut part act masc acc sg			reg_fut,ew_denom</NL><NL>P sundeipnh/sonta,sundeipne/w  fut part act neut nom/voc/acc pl			reg_fut,ew_denom</NL><NL>P sundeipnh/sonta,sundeipne/w  fut part act masc acc sg			reg_fut,ew_denom</NL>
+sunedei/pnei
+<NL>V sundeipne/w  imperf ind act 3rd sg	attic epic	contr	ew_pr,ew_denom</NL>
+suneide/nai
+<NL>V su/noida  perf inf act			perf_act</NL>
+suneiqisme/non
+<NL>P suneqi/zw  perf part mp masc acc sg		poetic redupl	perfp_d,izw</NL><NL>P suneqi/zw  perf part mp neut nom/voc/acc sg		poetic redupl	perfp_d,izw</NL>
+sunexome/nhn
+<NL>P suno/xwka  pres part mp fem acc sg	attic epic ionic		w_stem,reg_conj</NL>
+sunexw/roun
+<NL>V sugxwre/w  imperf ind act 3rd pl	attic epic doric	contr	ew_pr,ew_denom</NL><NL>V sugxwre/w  imperf ind act 1st sg	attic epic doric	contr	ew_pr,ew_denom</NL>
+sunh/|dei
+<NL>V su/noida  plup ind act 3rd sg	attic epic	contr	perf_act</NL>
+sfo/dra
+<NL>N sfo/dra 		indeclform	adverb</NL>
+swthri/an
+<NL>N swthri/a_n,swthri/a  fem acc sg	attic doric aeolic		h_hs</NL>
+swfronesta/thn
+<NL>N sw/frwn  fem acc superl sg	attic epic ionic		wn_on</NL>
+swfronei=n
+<NL>V swfrone/w  pres inf act	attic epic doric	contr	ew_pr,ew_denom</NL>
+se/
+<NL>N so/s  masc voc sg			os_h_on</NL><NL>N se,su/  acc 2nd sg		enclitic indeclform	pron1</NL><NL>N su/  acc 2nd sg		indeclform	pron1</NL>
+sh/n
+<NL>N sh/s  masc acc sg			hs_eos</NL><NL>N so/s  fem acc sg	attic epic ionic		os_h_on</NL>
+si/dhron
+<NL>N si/dhron  neut nom/voc/acc sg			os_ou</NL><NL>N si/dhros  masc acc sg			os_ou</NL>
+su/
+<NL>N su/  nom 2nd sg		indeclform	pron1</NL>
+sw/matos
+<NL>N sw_/matos,sw=ma  neut gen sg			ma_matos</NL>
+tau/thn
+<NL>N ou(=tos  fem acc sg	attic epic ionic	indeclform	pron_adj1</NL>
+tau/ths
+<NL>N ou(=tos  fem gen sg	attic epic ionic	indeclform	pron_adj1</NL>
+tai=s
+<NL>N o(  fem dat pl		indeclform	article</NL>
+tau=q'
+<NL>N tau=ta,ou(=tos  neut nom/voc/acc pl		indeclform	pron_adj1</NL>
+tau=ta
+<NL>N ou(=tos  neut nom/voc/acc pl		indeclform	pron_adj1</NL>
+tau=ta/
+<NL>N tau=ta,ou(=tos  neut nom/voc/acc pl		indeclform	pron_adj1</NL>
+te
+<NL>N te 		enclitic indeclform	particle</NL>
+teqnew=tos
+<NL>P qnh/skw  perf part act masc/neut gen sg			perf2_act</NL>
+tekmhri/ois
+<NL>N tekmh/rion  neut dat pl			os_ou</NL>
+teleutai/a|
+<NL>N teleutai_/a_|,teleutai=os  fem dat sg	attic doric aeolic		os_h_on</NL>
+teleutw=sa
+<NL>P teleuta/w  pres part act fem nom/voc sg	attic epic doric ionic	contr	aw_pr,aw_denom</NL>
+thnikau=ta
+<NL>N thnikau=ta 		indeclform	adverb</NL>
+ti
+<NL>N tis  neut nom/voc/acc sg		enclitic indeclform	indef</NL>
+tiqei/s
+<NL>P ti/qhmi  pres part act masc nom/voc sg			emi_pr</NL>
+timwri/a
+<NL>N ti_mwri/a_,timwri/a  fem nom/voc/acc dual			h_hs</NL><NL>N ti_mwri/a_,timwri/a  fem nom/voc sg	attic doric aeolic		h_hs</NL>
+timwri/an
+<NL>N ti_mwri/a_n,timwri/a  fem acc sg	attic doric aeolic		h_hs</NL>
+timwri/as
+<NL>N ti_mwri/a_s,timwri/a  fem acc pl			h_hs</NL><NL>N ti_mwri/a_s,timwri/a  fem gen sg	attic doric aeolic		h_hs</NL>
+timh/mati
+<NL>N ti/mhma  neut dat sg			ma_matos</NL>
+tina
+<NL>N tis  masc/fem acc sg		enclitic indeclform	indef</NL><NL>N tis  neut nom/voc/acc pl		enclitic indeclform	indef</NL>
+tina/
+<NL>N tina,tis  masc/fem acc sg		enclitic indeclform	indef</NL><NL>N tina,tis  neut nom/voc/acc pl		enclitic indeclform	indef</NL>
+tis
+<NL>N tis  masc/fem nom sg		enclitic indeclform	indef</NL>
+titqo/n
+<NL>N titqo/s  masc acc sg			os_ou</NL>
+toiau/thn
+<NL>N toiou=tos  fem acc sg	attic epic ionic		art_adj</NL>
+toiau=ta
+<NL>N toiou=tos  neut nom/voc/acc pl			art_adj</NL>
+toiou/tois
+<NL>N toiou=tos  masc dat pl			art_adj</NL><NL>N toiou=tos  neut dat pl			art_adj</NL>
+toiou/tous
+<NL>N toiou=tos  masc acc pl			art_adj</NL>
+toiou/twn
+<NL>N toiou=tos  masc gen pl			art_adj</NL><NL>N toiou=tos  neut gen pl			art_adj</NL>
+toiou=ton
+<NL>N toiou=tos  masc acc sg			art_adj</NL>
+tosou/tou
+<NL>N tosou=tos  neut gen sg			art_adj</NL><NL>N tosou=tos  masc gen sg			art_adj</NL>
+tosou=toi
+<NL>N tosou=tos  masc nom/voc pl			art_adj</NL>
+tou
+<NL>N tis  gen sg	attic	enclitic indeclform	indef</NL>
+tou)/pisqen
+<NL>N o)/pisqen,o)/pisqen 		indeclform	adverb</NL><NL>V e)/pi_sqen,pipi/skw  aor ind pass 3rd pl	epic		aor_pass,reg_conj</NL>
+toi/nun
+<NL>N toi/nun 		indeclform	particle</NL>
+tou/s
+<NL>N o(  masc acc pl		indeclform	article</NL>
+tou/tou
+<NL>N ou(=tos  masc/neut gen sg		indeclform	pron_adj1</NL>
+tou/tous
+<NL>N ou(=tos  masc acc pl		indeclform	pron_adj1</NL>
+tou/twn
+<NL>N ou(=tos  masc/fem/neut gen pl		indeclform	pron_adj1</NL>
+tou/tw|
+<NL>N ou(=tos  masc/neut dat sg		indeclform	pron_adj1</NL>
+toi=s
+<NL>N o(  masc/neut dat pl		indeclform	article</NL>
+tou=
+<NL>N o(  masc/neut gen sg		indeclform	article</NL><NL>N ti/s  gen sg	attic	indeclform	indecl</NL><NL>N tis  gen sg	attic	enclitic indeclform	indef</NL>
+tou=to
+<NL>N ou(=tos  neut nom/voc/acc sg		indeclform	pron_adj1</NL>
+tou=ton
+<NL>N ou(=tos  masc acc sg		indeclform	pron_adj1</NL>
+tou=to/
+<NL>N tou=to,ou(=tos  neut nom/voc/acc sg		indeclform	pron_adj1</NL>
+tria/konq'
+<NL>N tria/_konta,tria/konta 		indeclform	numeral</NL>
+tro/pois
+<NL>N tro/pos  masc dat pl			os_ou</NL>
+tro/pw|
+<NL>N tro/pos  masc dat sg			os_ou</NL>
+tugxa/nei
+<NL>V tugxa/nw  pres ind mp 2nd sg		n_infix	w_stem,anw</NL><NL>V tugxa/nw  pres ind act 3rd sg		n_infix	w_stem,anw</NL>
+tugxa/nein
+<NL>V tugxa/nw  pres inf act	attic epic	contr n_infix	w_stem,anw</NL>
+tugxa/nousin
+<NL>P tugxa/nw  pres part act masc/neut dat pl	attic epic doric ionic	nu_movable n_infix	w_stem,anw</NL><NL>V tugxa/nw  pres ind act 3rd pl	attic epic doric ionic	nu_movable n_infix	w_stem,anw</NL>
+tuxei=n
+<NL>V tugxa/nw  aor inf act	attic epic doric	contr	aor2,anw</NL>
+ta)lhqh=
+<NL>N a)lhqh=,a)lhqh/s  neut nom/voc/acc pl	attic epic doric	contr	hs_es</NL><NL>N a)lhqh=,a)lhqh/s  masc/fem/neut nom/voc/acc dual	doric aeolic	contr	hs_es</NL><NL>N a)lhqh=,a)lhqh/s  masc/fem acc sg	attic epic doric	contr	hs_es</NL>
+ta)=lla
+<NL>N a)/lla,a)/llos  neut nom/voc/acc pl			art_adj</NL><NL>N a)/lla_,a)/llos  fem nom/voc/acc dual			art_adj</NL><NL>N a)/lla_,a)/llos  fem nom/voc sg	doric aeolic		art_adj</NL>
+ta/
+<NL>N o(  neut acc pl		indeclform	article</NL><NL>N o(  neut nom/voc/acc pl		indeclform	article</NL><NL>N ta_/,o(  fem acc dual		indeclform	article</NL><NL>N ta_/,o(  fem nom/voc/acc dual		indeclform	article</NL><NL>N ti/s  neut nom/voc/acc pl		indeclform	indecl</NL>
+ta/s
+<NL>N ta_/s,o(  fem acc pl		indeclform	article</NL>
+ta/xista
+<NL>N ta/xistos  neut nom/voc/acc pl			os_h_on</NL><NL>N taxu/s  neut nom/voc/acc pl		irreg_superl	os_h_on</NL>
+te/
+<NL>N su/  acc 2nd sg	doric	indeclform	pron1</NL><NL>N te,te 		enclitic indeclform	particle</NL>
+te/ssares
+<NL>N te/ssares  masc/fem nom/voc pl			r_ros</NL>
+te/xnhn
+<NL>N te/xnh  fem acc sg	attic epic ionic		h_hs</NL>
+th/n
+<NL>N o(  fem acc sg	attic epic ionic	indeclform	article</NL>
+ti/
+<NL>N ti/s  neut nom/voc/acc sg		indeclform	indecl</NL><NL>N ti,tis  neut nom/voc/acc sg		enclitic indeclform	indef</NL>
+ti/qesqai
+<NL>V ti/qhmi  pres inf mp			emi_pr</NL>
+to/
+<NL>N o(  neut nom/voc/acc sg		indeclform	article</NL>
+to/n
+<NL>N o(  masc acc sg		indeclform	article</NL>
+to/te
+<NL>N to/te 		indeclform	adverb</NL>
+tw/
+<NL>N o(  fem nom/voc/acc dual		indeclform	article</NL><NL>N o(  masc/neut acc dual		indeclform	article</NL><NL>N o(  masc/neut nom/voc/acc dual		indeclform	article</NL><NL>N tw=| 		indeclform	adverb</NL>
+th=s
+<NL>N o(  fem gen sg	attic epic ionic	indeclform	article</NL>
+th=|
+<NL>N o(  fem dat sg	attic epic ionic	indeclform	article</NL><NL>N th=| 		indeclform	adverb</NL>
+tw=n
+<NL>N o(  fem gen pl		indeclform	article</NL><NL>N o(  masc/neut gen pl		indeclform	article</NL>
+tw=nde
+<NL>N o(/de  fem gen pl		indeclform	demonstr</NL><NL>N o(/de  masc/neut gen pl		indeclform	demonstr</NL>
+tw=|
+<NL>N o(  masc/neut dat sg		indeclform	article</NL><NL>N ti/s  dat sg	attic	indeclform	indecl</NL><NL>N tis  dat sg	attic epic	enclitic indeclform	indef</NL><NL>N tw=| 		indeclform	adverb</NL>
+fanero/n
+<NL>N fanero/s  masc acc sg			os_h_on</NL><NL>N fanero/s  neut nom/voc/acc sg			os_h_on</NL><NL>N fanero/s  masc/fem acc sg			os_on</NL><NL>N fanero/s  neut nom/voc/acc sg			os_on</NL>
+feidwlo/s
+<NL>N feidwlo/s  masc nom sg			os_h_on</NL><NL>N feidwlo/s  masc/fem nom sg			os_on</NL>
+foitw=n
+<NL>N foi/ths  masc gen pl			hs_ou</NL><NL>P foita/w  pres part act masc voc sg		contr	aw_pr,a_stem</NL><NL>P foita/w  pres part act neut nom/voc/acc sg		contr	aw_pr,a_stem</NL><NL>P foita/w  pres part act masc nom sg	attic epic ionic	contr	aw_pr,a_stem</NL><NL>P foita/w  pres part act masc nom sg	attic epic doric ionic	contr	ew_pr,a_stem</NL><NL>P foita/zw  fut part act masc voc sg		contr	aw_fut,azw</NL><NL>P foita/zw  fut part act neut nom/voc/acc sg		contr	aw_fut,azw</NL><NL>P foita/zw  fut part act masc nom sg	attic epic ionic	contr	aw_fut,azw</NL>
+fra/zei
+<NL>V fra/zw  pres ind mp 2nd sg			w_stem,azw</NL><NL>V fra/zw  pres ind act 3rd sg			w_stem,azw</NL>
+fula/ttontas
+<NL>P fula/ssw  pres part act masc acc pl	attic		w_stem,ss</NL>
+fa/skein
+<NL>V fa/skw  pres inf act	attic epic	contr	w_stem,a_stem</NL>
+fa/skwsin
+<NL>V fa/skw  pres subj act 3rd pl		nu_movable	w_stem,a_stem</NL>
+fi/lois
+<NL>N fi/los  masc/neut dat pl			os_h_on</NL>
+fi/los
+<NL>N fi/los  masc nom sg			os_h_on</NL>
+fi/lwn
+<NL>N fi/los  fem gen pl			os_h_on</NL><NL>N fi/los  masc/neut gen pl			os_h_on</NL><NL>N fi/lwn  masc nom/voc sg			n_nos</NL><NL>V filo/w  imperf ind act 3rd pl	doric aeolic	contr unaugmented poetic	ow_pr,ow_denom</NL><NL>V filo/w  imperf ind act 1st sg	doric aeolic	contr unaugmented poetic	ow_pr,ow_denom</NL>
+fo/non
+<NL>N fo/nos  masc acc sg			os_ou</NL>
+fo/nou
+<NL>N fo/nos  masc gen sg			os_ou</NL><NL>V fono/w  pres imperat act 2nd sg		contr	ow_pr,ow_denom</NL><NL>V fono/w  imperf ind act 3rd sg	homeric ionic	contr unaugmented	ow_pr,ow_denom</NL>
+xai/rein
+<NL>V xai/rw  pres inf act	attic epic	contr	w_stem,airw</NL>
+xei/riston
+<NL>N xei/ristos  masc acc sg			os_h_on</NL><NL>N xei/ristos  neut nom/voc/acc sg			os_h_on</NL><NL>N xei/rwn  masc acc sg		irreg_superl	os_h_on</NL><NL>N xei/rwn  neut nom/voc/acc sg		irreg_superl	os_h_on</NL>
+xei=re
+<NL>N xei/r  fem nom/voc/acc dual		indeclform	irreg_decl3</NL>
+xrhma/twn
+<NL>N xrh_ma/twn,xrh=ma  neut gen pl			ma_matos</NL>
+xrh/
+<NL>V xrh/  pres ind act 3rd sg		impersonal	ath_primary</NL>
+xrh/mata
+<NL>N xrh_/mata,xrh=ma  neut nom/voc/acc pl			ma_matos</NL>
+xro/non
+<NL>N xro/nos  masc acc sg			os_ou</NL>
+xro/nou
+<NL>N xro/nos  masc gen sg			os_ou</NL><NL>V xrono/w  pres imperat act 2nd sg		contr	ow_pr,ow_denom</NL><NL>V xrono/w  imperf ind act 3rd sg	homeric ionic	contr unaugmented	ow_pr,ow_denom</NL>
+xro/nw|
+<NL>N xro/nos  masc dat sg			os_ou</NL>
+xrh=sqai
+<NL>V xra/omai  pres inf mp	attic epic ionic	contr	ajw_pr,a_stem</NL><NL>V xra/omai  pres inf mp	doric ionic	contr	aw_pr,a_stem</NL><NL>V xra/omai  pres inf mp	doric ionic aeolic	contr	ew_pr,a_stem</NL><NL>V xra/w1  pres inf mp	doric	contr	aw_pr,a_stem</NL><NL>V xra/w2  pres inf mp	attic epic ionic	contr	ajw_pr,a_stem</NL><NL>V xra/w2  pres inf mp	doric ionic aeolic	contr	ew_pr,a_stem</NL><NL>V xrau/w  pres inf mp	doric	contr	aw_pr,av_stem</NL>
+yeudo/menoi
+<NL>P yeu/dw  pres part mp masc nom/voc pl			w_stem,reg_conj</NL>
+yeu/dontai
+<NL>V yeu/dw  pres ind mp 3rd pl			w_stem,reg_conj</NL>
+yeu/sh|
+<NL>P ye/w  pres part act fem dat sg	epic ionic	contr	ew_pr,ew_denom</NL><NL>V yeu/dw  aor subj mid 2nd sg			aor1,reg_conj</NL><NL>V yeu/dw  aor subj act 3rd sg			aor1,reg_conj</NL><NL>V yeu/dw  fut ind mid 2nd sg			reg_fut,reg_conj</NL>
+yofoi=en
+<NL>V yofe/w  pres opt act 3rd pl	attic epic doric	contr	ew_pr,ew_denom</NL>
+yuxa/s
+<NL>N yu_xa_/s,yuxh/  fem acc pl			h_hs</NL>
+yh=fon
+<NL>N yh=fos  fem acc sg			os_ou</NL>
+a)gagw/n
+<NL>P a)/gw  aor part act masc nom sg		redupl	aor2</NL>
+a)gaqh/
+<NL>N a)gaqo/s  fem nom/voc sg	attic epic ionic		os_h_on</NL>
+a)ganaktoi/h
+<NL>V a)ganakte/w  pres opt act 3rd sg			ew_pr,ew_denom</NL>
+a)gora/n
+<NL>N a)gora_/n,a)gora/  fem acc sg	attic doric aeolic		h_hs</NL>
+a)grou=
+<NL>V a_)grou=,a)gre/w  imperf ind mp 2nd sg	attic doric aeolic	contr	ew_pr,ew_denom</NL><NL>V a)gre/w  pres imperat mp 2nd sg	attic	contr	ew_pr,ew_denom</NL><NL>V a)gre/w  imperf ind mp 2nd sg	attic doric aeolic	contr unaugmented poetic	ew_pr,ew_denom</NL><NL>N a)gro/s  masc gen sg			os_ou</NL>
+a)grw=|
+<NL>N a)gro/s  masc dat sg			os_ou</NL>
+a)gw=nes
+<NL>N a)gw/n  masc nom/voc pl			n_nos</NL>
+a)delfou=
+<NL>N a)delfo/s  masc gen sg			os_ou</NL>
+a)dikei=n
+<NL>V a)dike/w  pres inf act	attic epic doric	contr	ew_pr,ew_denom</NL>
+a)dikei=sqai
+<NL>V a)dike/w  pres inf mp	attic epic	contr	ew_pr,ew_denom</NL>
+a)dikhma/twn
+<NL>N a)di/khma  neut gen pl			ma_matos</NL>
+a)dikoume/nois
+<NL>P a)dike/w  pres part mp masc/neut dat pl	attic epic doric	contr	ew_pr,ew_denom</NL>
+a)dikh/matos
+<NL>N a)di/khma  neut gen sg			ma_matos</NL>
+a)dh/lous
+<NL>N a)/dhlos  masc/fem acc pl			os_on</NL><NL>V a_)dh/lous,a)dhlo/w  imperf ind act 2nd sg	doric aeolic	contr	ow_pr,ow_denom</NL><NL>V a)dhlo/w  imperf ind act 2nd sg	homeric ionic	contr unaugmented	ow_pr,ow_denom</NL>
+a)di/kws
+<NL>N a)/dikos  adverbial			os_on</NL><NL>N a)/dikos  masc/fem acc pl	doric		os_on</NL>
+a)khko/ate
+<NL>V a)kou/w  perf ind act 2nd pl		attic_redupl	perf_act</NL>
+a)kolouqei=n
+<NL>V a)kolouqe/w  pres inf act	attic epic doric	contr	ew_pr,ew_denom</NL>
+a)kolouqh/sasa
+<NL>P a)kolouqh/sa_sa,a)kolouqe/w  aor part act fem nom/voc sg	attic epic ionic		aor1,ew_denom</NL>
+a)kou/ete
+<NL>V a_)kou/ete,a)kou/w  imperf ind act 2nd pl	doric aeolic		w_stem,reg_conj</NL><NL>V a)kou/w  pres imperat act 2nd pl			w_stem,reg_conj</NL><NL>V a)kou/w  pres ind act 2nd pl			w_stem,reg_conj</NL><NL>V a)kou/w  imperf ind act 2nd pl	epic doric ionic aeolic	unaugmented	w_stem,reg_conj</NL>
+a)kou/ousi
+<NL>P a)kou/w  pres part act masc/neut dat pl	attic epic doric ionic		w_stem,reg_conj</NL><NL>V a)kou/w  pres ind act 3rd pl	attic epic doric ionic aeolic		w_stem,reg_conj</NL>
+a)kribw=s
+<NL>N a)kri_bw=s,a)kribh/s  adverbial	attic epic doric	contr	hs_es</NL><NL>V a)kri_bw=s,a)kribo/w  pres ind act 2nd sg	doric aeolic	contr	ow_pr,ow_denom</NL><NL>N a)kri_bw=s,a)kribw=s 		indeclform	adverb</NL>
+a)lhqh=
+<NL>N a)lhqh/s  neut nom/voc/acc pl	attic epic doric	contr	hs_es</NL><NL>N a)lhqh/s  masc/fem/neut nom/voc/acc dual	doric aeolic	contr	hs_es</NL><NL>N a)lhqh/s  masc/fem acc sg	attic epic doric	contr	hs_es</NL>
+a)llotri/as
+<NL>N a)llotri/a_s,a)llo/trios  fem acc pl			os_h_on</NL><NL>N a)llotri/a_s,a)llo/trios  fem gen sg	attic doric aeolic		os_h_on</NL>
+a)lla/
+<NL>N a)lla/ 		indeclform	adverb</NL>
+a)llh/lois
+<NL>N a)llh/lwn  neut dat pl			art_adj</NL><NL>N a)llh/lwn  masc dat pl			art_adj</NL>
+a)naba/ntes
+<NL>P a)nabai/nw  aor part act masc nom/voc pl			ath_h_aor</NL>
+a)namimnh|sko/menos
+<NL>P a)namimnh/skw  pres part mp masc nom sg		pres_redupl	w_stem,a_stem</NL>
+a)nasta=sa
+<NL>P a)ni/sthmi  aor part act fem nom/voc sg			ami_aor</NL>
+a)ndrwni=tin
+<NL>N a)ndrw/n  fem acc sg			is_idos</NL><NL>N a)ndrwni=tis  fem acc sg			is_idos</NL>
+a)ndra/si
+<NL>N a)nh/r  masc dat pl		indeclform	irreg_decl3</NL>
+a)ndrw=n
+<NL>P a)ndro/w  pres part act masc voc sg	doric aeolic	contr	ow_pr,ow_denom</NL><NL>P a)ndro/w  pres part act neut nom/voc/acc sg	doric aeolic	contr	ow_pr,ow_denom</NL><NL>P a)ndro/w  pres part act masc nom sg		contr	ow_pr,ow_denom</NL><NL>V a)ndro/w  pres inf act	doric		ow_pr,ow_denom</NL><NL>N a)nh/r  masc gen pl		indeclform	irreg_decl3</NL>
+a)new|gme/nhs
+<NL>P a)noi/gnumi  perf part mp fem gen sg	attic epic ionic		perfp_g,reg_conj</NL>
+a)nqrw/pou
+<NL>N a)/nqrwpos  masc gen sg			os_ou</NL>
+a)nqrw/pwn
+<NL>N a)/nqrwpos  masc gen pl			os_ou</NL>
+a)nq'
+<NL>N a)nti/,a)nti/ 		indeclform	prep</NL>
+a)na/bhte
+<NL>V a)na/ptw  aor imperat pass 2nd pl			aor2_pass,ptw</NL><NL>V a)na_/bhte,a)na/ptw  aor ind pass 2nd pl	doric aeolic		aor2_pass,ptw</NL><NL>V a)na/ptw  aor ind pass 2nd pl	homeric ionic	unaugmented	aor2_pass,ptw</NL><NL>V a)nabai/nw  aor imperat act 2nd pl			ath_h_aor</NL><NL>V a)nabai/nw  aor ind act 2nd pl	homeric ionic	unaugmented	ath_h_aor</NL>
+a)na/gnwqi
+<NL>V a)nagignw/skw  aor imperat act 2nd sg			ath_w_aor,o_stem</NL>
+a)ne/w|cen
+<NL>V a)noi/gnumi  aor ind act 3rd sg		syll_augment nu_movable	aor1,reg_conj</NL>
+a)nh/r
+<NL>N a)nh/r  masc nom sg		indeclform	irreg_decl3</NL>
+a)ciw=
+<NL>V a_)ciw=,a)cia/w  imperf ind mp 2nd sg	doric aeolic	contr	aw_pr,iaw_denom</NL><NL>V a)cia/w  pres imperat mp 2nd sg		contr	aw_pr,iaw_denom</NL><NL>V a)cia/w  pres subj act 1st sg	attic epic ionic	contr	aw_pr,iaw_denom</NL><NL>V a)cia/w  pres ind act 1st sg	attic epic doric ionic aeolic	contr	aw_pr,iaw_denom</NL><NL>V a)cia/w  imperf ind mp 2nd sg	homeric ionic	contr unaugmented	aw_pr,iaw_denom</NL><NL>V a)cio/w  pres subj act 1st sg		contr	ow_pr,ow_denom</NL><NL>V a)cio/w  pres ind act 1st sg		contr	ow_pr,ow_denom</NL>
+a)ci/ais
+<NL>N a)/cios  fem dat pl			os_h_on</NL><NL>N a)ci/a  fem dat pl			h_hs</NL>
+a)ci/ous
+<NL>N a)/cios  masc acc pl			os_h_on</NL><NL>V a_)ci/ous,a)cio/w  imperf ind act 2nd sg	doric aeolic	contr	ow_pr,ow_denom</NL><NL>V a)cio/w  imperf ind act 2nd sg	homeric ionic	contr unaugmented	ow_pr,ow_denom</NL>
+a)panth/sas
+<NL>P a)panth/sa_s,a)panta/w  aor part act masc nom/voc sg	attic epic ionic		aor1,aw_denom</NL><NL>P a)panth/sa_s,a)panta/w  aor part act masc nom/voc sg	attic epic ionic		aor1,aw_denom</NL>
+a)pegnwko/tes
+<NL>P a)pogignw/skw  perf part act masc nom/voc pl			perf_act,o_stem</NL>
+a)peklh/|sqhn
+<NL>V a)poklei/w  aor ind pass 3rd pl	attic epic doric aeolic	early	aor_pass,reg_conj</NL><NL>V a)poklei/w  aor ind pass 1st sg	attic	early	aor_pass,reg_conj</NL>
+a)phlla/gh
+<NL>V a)pallacei/w  aor ind pass 3rd sg	attic epic ionic		aor_pass,ss</NL>
+a)piou=sa
+<NL>P a)/peimi1  pres part act fem nom/voc sg	doric	unasp_preverb	irreg_mi</NL><NL>P a)/peimi2  pres part act fem nom/voc sg	attic epic doric ionic	unasp_preverb	irreg_mi</NL>
+a)pie/nai
+<NL>V a)/peimi2  pres inf act		unasp_preverb	irreg_mi</NL><NL>V a)fi/hmi  pres inf act	ionic	unasp_preverb	irreg_mi</NL>
+a)piw/n
+<NL>P a)/peimi1  pres part act masc nom sg	doric	unasp_preverb	irreg_mi</NL><NL>P a)/peimi2  pres part act masc nom sg		unasp_preverb	irreg_mi</NL>
+a)pode/dotai
+<NL>V a)podi/dwmi  perf ind mp 3rd sg			perfp_vow,o_stem</NL>
+a)poqanou=sa
+<NL>P a)poqnh/skw  aor part act fem nom/voc sg	attic epic doric ionic		aor2</NL>
+a)poqa/nh|
+<NL>V a)poqnh/skw  aor subj mp 2nd sg			aor2</NL><NL>V a)poqnh/skw  aor subj act 3rd sg			aor2</NL>
+a)poktenw=
+<NL>V a)poktei/nw  fut ind act 1st sg	attic epic doric	contr	ew_fut,einw</NL>
+a)poktei/nein
+<NL>V a)poktei/nw  pres inf act	attic epic	contr	w_stem,einw</NL>
+a)poktei=nai
+<NL>V a)poktei/nw  aor inf act			aor1,einw</NL>
+a)poleleimme/nou
+<NL>P a)polimpa/nw  perf part mp masc/neut gen sg			perfp_p,reg_conj</NL>
+a)pole/sai
+<NL>V a)po/llumi  aor inf act			aor1,e_stem</NL><NL>V a)pole/sai_,a)po/llumi  aor opt act 3rd sg			aor1,e_stem</NL>
+a)porw=men
+<NL>V a)fora/w  pres subj act 1st pl	ionic	contr unasp_preverb	aw_pr,a_stem</NL><NL>V a)fora/w  pres ind act 1st pl	attic epic doric ionic aeolic parad_form prose	contr unasp_preverb	aw_pr,a_stem</NL><NL>V a)fora/w  pres subj act 1st pl	ionic	contr unasp_preverb	ew_pr,a_stem</NL><NL>V a)fora/w  imperf ind act 1st pl	ionic	contr unaugmented unasp_preverb	aw_pr,a_stem</NL><NL>V a)pore/w  pres subj act 1st pl	attic epic doric	contr	ew_pr,ew_denom</NL><NL>V a)porrai/nw  fut ind act 1st pl	epic	contr poetic raw_preverb	aw_fut,azw</NL>
+a)posbesqh=nai
+<NL>V a)posbe/nnumi  aor inf pass			aor_pass,e_stem</NL>
+a)poti/nein
+<NL>V a)poti/nw  pres inf act	attic epic	contr n_infix	w_stem,reg_conj</NL><NL>V a)poti_/nein,a)poti/nw  pres inf act	attic epic	contr n_infix	w_stem,reg_conj</NL>
+a)prosdokh/tws
+<NL>N a)prosdo/khtos  adverbial			os_on</NL><NL>N a)prosdo/khtos  masc/fem acc pl	doric		os_on</NL>
+a)ph/nthsa
+<NL>V a)panta/w  aor ind act 1st sg	attic epic ionic		aor1,aw_denom</NL>
+a)pw/lesen
+<NL>V a)po/llumi  aor ind act 3rd sg		nu_movable	aor1,e_stem</NL>
+a)ph/|ei
+<NL>V a)/peimi2  imperf ind act 3rd sg		unasp_preverb	irreg_mi</NL>
+a)rgu/rion
+<NL>N a)rgu/rion  neut nom/voc/acc sg			os_ou</NL>
+a)rxh=s
+<NL>N a)rxh/  fem gen sg	attic epic ionic		h_hs</NL>
+a)sqenesta/tois
+<NL>N a)sqenh/s  masc/neut dat superl pl			hs_es</NL>
+a)sme/nh
+<NL>N a)/smenos  fem nom/voc sg	attic epic ionic		os_h_on</NL><NL>V a_)sme/nh,a)smene/w  imperf ind act 3rd sg	doric aeolic	contr	ew_pr,ew_denom</NL><NL>V a)smene/w  pres imperat act 2nd sg	doric aeolic	contr	ew_pr,ew_denom</NL><NL>V a)smene/w  imperf ind act 3rd sg	doric aeolic	contr unaugmented poetic	ew_pr,ew_denom</NL>
+a)sfale/stata
+<NL>N a)sfalh/s  adverbial superl			hs_es</NL><NL>N a)sfalh/s  neut nom/voc/acc superl pl			hs_es</NL>
+a)fei/s
+<NL>P a)fi/hmi  aor part act masc nom/voc sg			irreg_mi</NL>
+a)figme/nos
+<NL>P a_)figme/nos,a)fi/zw  perf part mp masc nom sg	doric aeolic	redupl	perfp_g,izw</NL><NL>P a)fi_gme/nos,a)fikne/omai  perf part mp masc nom sg			perfp_g,reg_conj</NL>
+a)fiknou=mai
+<NL>V a)fikne/omai  pres ind mp 1st sg	attic epic doric aeolic	contr	ew_pr,ew_denom</NL><NL>V a)fikne/omai  pres ind mp 1st sg	attic epic doric	contr	ew_pr,e_stem</NL>
+a(marthma/twn
+<NL>N a(ma/rthma  neut gen pl			ma_matos</NL>
+a(marta/nein
+<NL>V a(marta/nw  pres inf act	attic epic	contr	w_stem,anw</NL>
+a(ma/rthma
+<NL>N a(ma/rthma  neut nom/voc/acc sg			ma_matos</NL>
+a(pa/ntwn
+<NL>N a(/pas  masc/neut gen pl			as_asa_an</NL>
+a(pa/shs
+<NL>N a(pa_/shs,a(/pas  fem gen sg	attic epic ionic		as_asa_an</NL>
+a(pa/sh|
+<NL>N a(pa_/sh|,a(/pas  fem dat sg	attic epic ionic		as_asa_an</NL>
+a)/deian
+<NL>N a)/deia  fem acc sg			a_hs</NL>
+a)/llas
+<NL>N a)/lla_s,a)/llos  fem acc pl			art_adj</NL><NL>N a)/lla_s,a)/llos  fem gen sg	doric aeolic		art_adj</NL>
+a)/llh
+<NL>N a)/llos  fem nom/voc sg	attic epic ionic		art_adj</NL>
+a)/llo
+<NL>N a)/llos  neut nom/voc/acc sg			art_adj</NL>
+a)/llon
+<NL>N a)/llos  masc acc sg			art_adj</NL>
+a)/llou
+<NL>N a)/llos  neut gen sg			art_adj</NL><NL>N a)/llos  masc gen sg			art_adj</NL><NL>N a)/llou 		indeclform	adverb</NL>
+a)/llous
+<NL>N a)/llos  masc acc pl			art_adj</NL>
+a)/llwn
+<NL>N a)/llos  neut gen pl			art_adj</NL><NL>N a)/llos  fem gen pl			art_adj</NL><NL>N a)/llos  masc gen pl			art_adj</NL>
+a)/n
+<NL>N a)/n1 		indeclform	particle</NL><NL>N a)/_n,a)/n2 	attic	indeclform	conj</NL><NL>N a)na/ 		poetic indeclform	prep</NL><NL>N e)a/n 		contr indeclform	conj</NL>
+a)/ndres
+<NL>N a)nh/r  masc nom/voc pl		indeclform	irreg_decl3</NL>
+a)/nqrwpoi
+<NL>N a)/nqrwpos  masc nom/voc pl			os_ou</NL>
+a)/nqrwpon
+<NL>N a)/nqrwpos  masc acc sg			os_ou</NL>
+a)/nqrwpos
+<NL>N a)/nqrwpos  masc nom sg			os_ou</NL>
+a)/nw
+<NL>N a)/noos  masc/fem/neut nom/voc/acc dual		contr a_priv	oos_oon</NL><NL>V a)/nw1  pres subj act 1st sg			w_stem</NL><NL>V a)/nw1  pres ind act 1st sg			w_stem</NL><NL>N a)/nw2 		indeclform	adverb</NL>
+a)/smenos
+<NL>N a)/smenos  masc nom sg			os_h_on</NL>
+a(/panta
+<NL>N a(/pas  neut nom/voc/acc pl			as_asa_an</NL><NL>N a(/pas  masc acc sg			as_asa_an</NL>
+a(/pantas
+<NL>N a(/pas  masc acc pl			as_asa_an</NL>
+a(/pantes
+<NL>N a(/pas  masc nom/voc pl			as_asa_an</NL>
+a(/yetai
+<NL>V a(/ptw  aor subj mid 3rd sg	epic	short_subj	aor1,ptw</NL><NL>V a(/ptw  fut ind mid 3rd sg			reg_fut,ptw</NL><NL>V a_(/yetai,a(/ptw  futperf ind mp 3rd sg	doric aeolic	redupl	fut_perf,ptw</NL>
+a)=qla
+<NL>N a_)=qla,a)=qlon  neut nom/voc/acc pl		contr	os_ou</NL>
+*)aqhnai=oi
+<NL>N *)aqhnai=os  masc nom/voc pl			os_h_on</NL>
+*)arei/ou
+<NL>N *)/areias  masc gen sg	doric aeolic		hs_ou</NL><NL>N *)/areios  masc/fem/neut gen sg			os_on</NL><NL>N *)/areios  masc gen sg			os_ou</NL><NL>N *)arei_/ou,*)arei=os  masc gen sg			os_ou</NL><NL>N a)/reios  masc/neut gen sg			os_h_on</NL><NL>N a)rei/ou,a)/reios  masc/neut gen sg			os_h_on</NL><NL>N a)rei/ou,a)/reios  masc/fem/neut gen sg			os_on</NL>
+*(armo/dion
+<NL>N *(armo/dios  masc acc sg			os_ou</NL><NL>N a(rmo/dion,a(rmo/dios  masc acc sg			os_h_on</NL><NL>N a(rmo/dion,a(rmo/dios  neut nom/voc/acc sg			os_h_on</NL>
+e)ba/dizon
+<NL>V badi/zw  imperf ind act 3rd pl			w_stem,izw</NL><NL>V badi/zw  imperf ind act 1st sg			w_stem,izw</NL>
+e)bo/a
+<NL>V e)bo/a_,boa/w  imperf ind act 3rd sg		contr	aw_pr,aw_denom</NL>
+e)gguta/tw
+<NL>N e)ggu/s 		irreg_superl indeclform	adverb</NL><NL>N e)ggu/tatos  masc/neut nom/voc/acc dual			os_h_on</NL><NL>N e)ggu/tatos  masc/neut gen sg	doric aeolic		os_h_on</NL><NL>N e)ggu/teros  masc/fem/neut nom/voc/acc dual		irreg_superl	os_on</NL><NL>N e)ggu/teros  masc/fem/neut gen sg	doric aeolic	irreg_superl	os_on</NL>
+e)ggu/s
+<NL>N e)ggu/s 		indeclform	adverb</NL>
+e)ggu/tata
+<NL>N e)ggu/s 		irreg_superl indeclform	adverb</NL><NL>N e)ggu/tatos  neut nom/voc/acc pl			os_h_on</NL><NL>N e)ggu/teros  neut nom/voc/acc pl		irreg_superl	os_on</NL>
+e)gnwke/nai
+<NL>V gignw/skw  perf inf act			perf_act,o_stem</NL>
+e)gnwsme/na
+<NL>P gignw/skw  perf part mp neut nom/voc/acc pl			perfp_s,o_stem</NL><NL>P e)gnwsme/na_,gignw/skw  perf part mp fem nom/voc/acc dual			perfp_s,o_stem</NL><NL>P e)gnwsme/na_,gignw/skw  perf part mp fem nom/voc sg	doric aeolic		perfp_s,o_stem</NL>
+e)gra/yato
+<NL>V gra/fw  aor ind mid 3rd sg			aor1,reg_conj</NL>
+e)ge/lwn
+<NL>V gela/w  imperf ind act 3rd pl		contr	aw_pr,a_stem</NL><NL>V gela/w  imperf ind act 1st sg		contr	aw_pr,a_stem</NL>
+e)ge/neto
+<NL>V gi/gnomai  aor ind mid 3rd sg			aor2</NL>
+e)gi/gneto
+<NL>V gi/gnomai  imperf ind mp 3rd sg		pres_redupl	w_stem,reg_conj</NL>
+e)gw/
+<NL>N e)gw/  masc/fem nom/voc 1st sg		indeclform	pron1</NL>
+e)deipnou=men
+<NL>V deipne/w  imperf ind act 1st pl	attic epic doric	contr	ew_pr,ew_denom</NL>
+e)dika/zeto
+<NL>V dika/zw  imperf ind mp 3rd sg			w_stem,azw</NL>
+e)dusko/lainen
+<NL>V duskolai/nw  imperf ind act 3rd sg		nu_movable	w_stem,ainw</NL>
+e)du/nato
+<NL>V du/namai  imperf ind mp 3rd sg			ami_short,a_stem</NL>
+e)qe/lh|
+<NL>V e)qe/lw  pres subj mp 2nd sg			w_stem</NL><NL>V e)qe/lw  pres ind mp 2nd sg			w_stem</NL><NL>V e)qe/lw  pres subj act 3rd sg			w_stem</NL>
+e)qh/lazen
+<NL>V qhla/zw  imperf ind act 3rd sg		nu_movable	w_stem,azw</NL>
+e)k
+<NL>N e)k 		proclitic indeclform	prep</NL>
+e)kba/llein
+<NL>V e)kba/llw  pres inf act	attic epic	contr	w_stem,allw</NL>
+e)kei/nais
+<NL>N e)kei=nos  fem dat pl			art_adj</NL>
+e)kei/nh
+<NL>N e)kei=nos  fem nom/voc sg	attic epic ionic		art_adj</NL>
+e)kei/nhn
+<NL>N e)kei=nos  fem acc sg	attic epic ionic		art_adj</NL>
+e)kei/nois
+<NL>N e)kei=nos  neut dat pl			art_adj</NL><NL>N e)kei=nos  masc dat pl			art_adj</NL>
+e)kei/nou
+<NL>N e)kei=nos  neut gen sg			art_adj</NL><NL>N e)kei=nos  masc gen sg			art_adj</NL><NL>V keno/w  imperf ind act 3rd sg	epic	contr	ow_pr,ow_denom</NL>
+e)kei/nh|
+<NL>N e)kei=nos  fem dat sg	attic epic ionic		art_adj</NL>
+e)kei/nw|
+<NL>N e)kei=nos  neut dat sg			art_adj</NL><NL>N e)kei=nos  masc dat sg			art_adj</NL>
+e)kei=non
+<NL>N e)kei=nos  masc acc sg			art_adj</NL>
+e)kei=nos
+<NL>N e)kei=nos  masc nom sg			art_adj</NL>
+e)kindu/neuon
+<NL>V e)kindu_/neuon,kinduneu/w  imperf ind act 3rd pl			w_stem,euw</NL><NL>V e)kindu_/neuon,kinduneu/w  imperf ind act 1st sg			w_stem,euw</NL>
+e)kfora/n
+<NL>N e)kfora_/n,e)kfora/  fem acc sg	attic doric aeolic		h_hs</NL>
+e)ka/qeudon
+<NL>V kata/-kaqeu/dw  imperf ind act 3rd pl		root_preverb	w_stem</NL><NL>V kata/-kaqeu/dw  imperf ind act 1st sg		root_preverb	w_stem</NL>
+e)ke/leuen
+<NL>V keleu/w  imperf ind act 3rd sg		nu_movable	w_stem,euw</NL>
+e)ke/leuon
+<NL>V keleu/w  imperf ind act 3rd pl			w_stem,euw</NL><NL>V keleu/w  imperf ind act 1st sg			w_stem,euw</NL>
+e)ke/leusa
+<NL>V keleu/w  aor ind act 1st sg			aor1,euw</NL>
+e)leu/qeron
+<NL>N e)leu/qeros  masc acc sg			os_h_on</NL><NL>N e)leu/qeros  neut nom/voc/acc sg			os_h_on</NL><NL>N e)leu/qeros  masc/fem acc sg			os_on</NL><NL>N e)leu/qeros  neut nom/voc/acc sg			os_on</NL>
+e)lqo/ntes
+<NL>P e)/rxomai  aor part act masc nom/voc pl			aor2</NL>
+e)lqw/n
+<NL>P e)/rxomai  aor part act masc nom sg			aor2</NL>
+e)la/mbanon
+<NL>V lamba/nw  imperf ind act 3rd pl		n_infix	w_stem,anw</NL><NL>V lamba/nw  imperf ind act 1st sg		n_infix	w_stem,anw</NL>
+e)la/ttonos
+<NL>N e)la/sswn  gen comp sg	attic		wn_on_comp</NL>
+e)mautou=
+<NL>N e)mautou=  masc/neut gen sg		indeclform	pron1</NL>
+e)mauto/n
+<NL>N e)mautou=  masc acc sg		indeclform	pron1</NL><NL>N e)mautou=  neut acc sg		indeclform	pron1</NL>
+e)mautw=|
+<NL>N e)mautou=  masc/neut dat sg		indeclform	pron1</NL>
+e)mnh/sqhn
+<NL>V mimnh/skw  aor ind pass 3rd pl	epic doric aeolic		aor_pass,a_stem</NL><NL>V mimnh/skw  aor ind pass 1st sg			aor_pass,a_stem</NL><NL>V mna/omai  imperf ind mp 3rd dual	doric	contr	aw_pr,a_stem</NL>
+e)moi/
+<NL>N e)gw/  masc/fem dat 1st sg		indeclform	pron1</NL><NL>N e)mo/s  masc nom/voc pl			os_h_on</NL>
+e)moi/xeuen
+<NL>V moixeu/w  imperf ind act 3rd sg		nu_movable	w_stem,euw</NL>
+e)mou/s
+<NL>N e)mo/s  masc acc pl			os_h_on</NL>
+e)mou=
+<NL>N e)gw/  masc/fem gen 1st sg		indeclform	pron1</NL><NL>V e)me/w  pres imperat mp 2nd sg	attic	contr	ew_pr,e_stem</NL><NL>V e)me/w  imperf ind mp 2nd sg	attic	contr unaugmented poetic	ew_pr,e_stem</NL><NL>N e)mo/s  masc/neut gen sg			os_h_on</NL>
+e)mpesei=n
+<NL>V e)mpi/tnw  aor inf act	attic epic doric	contr	aor2</NL>
+e)me/
+<NL>N e)gw/  masc/fem acc 1st sg		indeclform	pron1</NL><NL>N e)mo/s  masc voc sg			os_h_on</NL>
+e)mh/
+<NL>N e)mo/s  fem nom/voc sg	attic epic ionic		os_h_on</NL>
+e)mh/n
+<NL>N e)mo/s  fem acc sg	attic epic ionic		os_h_on</NL>
+e)mh=s
+<NL>V e)me/w  fut ind act 2nd sg	doric	contr	ew_fut,e_stem</NL><NL>V e)me/w  pres ind act 2nd sg	doric	contr	ew_pr,e_stem</NL><NL>N e)mo/s  fem gen sg	attic epic ionic		os_h_on</NL>
+e)n
+<NL>N e)n 		proclitic indeclform	prep</NL><NL>N ei)s 	doric aeolic	proclitic indeclform	prep</NL>
+e)nedreu/esqai
+<NL>V e)nedreu/w  pres inf mp			w_stem,euw</NL>
+e)nqumou/menos
+<NL>P e)nqume/omai  pres part mp masc nom sg	attic epic doric	contr	ew_pr,ew_denom</NL><NL>P e)nqu_mou/menos,e)nqume/omai  pres part mp masc nom sg	attic epic doric	comp_only contr	ew_pr,ew_denom</NL>
+e)nqumh/qhte
+<NL>V e)nqume/omai  aor ind mp 2nd pl	homeric ionic	unaugmented	aor_pass,ew_denom</NL><NL>V e)nqu_mh/qhte,e)nqume/omai  aor ind pass 2nd pl	homeric ionic	comp_only unaugmented	aor_pass,ew_denom</NL>
+e)ntau=qa
+<NL>N e)ntau=qa 		indeclform	adverb</NL>
+e)na/yasqai
+<NL>V e)na/ptw  aor inf mid			aor1,ptw</NL>
+e)ne/xesqai
+<NL>V e)ne/xw  pres inf mp			w_stem,reg_conj</NL>
+e)c
+<NL>N e)k 		proclitic indeclform	prep</NL>
+e)calei=yai
+<NL>V e)calei/fw  aor inf act			aor1,reg_conj</NL>
+e)camarta/nein
+<NL>V e)camarta/nw  pres inf act	attic epic	contr	w_stem,anw</NL>
+e)camarth/sontai
+<NL>V e)camarta/nw  fut ind mid 3rd pl			reg_fut,anw</NL>
+e)celqw/n
+<NL>P e)ce/rxomai  aor part act masc nom sg			aor2</NL>
+e)cepla/gh
+<NL>V e)kplh/ssw  aor ind pass 3rd sg			aor2_pass</NL><NL>V e)cepla_/gh,e)kplh/ssw  aor ind pass 3rd sg			aor_pass,ss</NL>
+e)ceurei=n
+<NL>V e)ceuri/skw  aor inf act	attic epic doric	contr	aor2</NL>
+e)chu=ren
+<NL>V e)ceuri/skw  aor ind act 3rd sg		nu_movable	aor2</NL>
+e)ce/rxomai
+<NL>V e)ce/rxomai  pres ind mp 1st sg			w_stem</NL>
+e)co/n
+<NL>P e)/cesti  pres part act masc voc sg			irreg_mi</NL><NL>P e)/cesti  pres part act neut nom/voc/acc sg			irreg_mi</NL>
+e)parei=te
+<NL>V e)pai/rw  fut ind act 2nd pl	attic epic doric aeolic	contr	ew_fut,airw</NL><NL>V pa/reimi1  pres opt act 2nd pl		prevb_aug	irreg_mi</NL><NL>V pari/hmi  aor opt act 2nd pl		prevb_aug	aor2</NL><NL>V pari/hmi  aor opt act 2nd pl		prevb_aug	irreg_mi</NL>
+e)pebou/leuon
+<NL>V e)pibouleu/w  imperf ind act 3rd pl			w_stem,euw</NL><NL>V e)pibouleu/w  imperf ind act 1st sg			w_stem,euw</NL>
+e)pegei/rasa/
+<NL>P e)pegei/ra_sa,e)pegei/rw  aor part act fem nom/voc sg	attic epic ionic		aor1,eirw</NL>
+e)pequ/moun
+<NL>V e)pequ_/moun,e)piqume/w  imperf ind act 3rd pl	attic epic doric	comp_only contr	ew_pr,ew_denom</NL><NL>V e)pequ_/moun,e)piqume/w  imperf ind act 1st sg	attic epic doric	comp_only contr	ew_pr,ew_denom</NL>
+e)peidh/
+<NL>N e)pei/ 		indeclform	conj</NL>
+e)peiqo/mhn
+<NL>V pei/qw  imperf ind mp 1st sg			w_stem,reg_conj</NL>
+e)pexei/rhsen
+<NL>V e)pixeire/w  aor ind act 3rd sg		comp_only nu_movable	aor1,ew_denom</NL>
+e)pibouleu/ousi
+<NL>P e)pibouleu/w  pres part act masc/neut dat pl	attic epic doric ionic		w_stem,euw</NL><NL>V e)pibouleu/w  pres ind act 3rd pl	attic epic doric ionic		w_stem,euw</NL><NL>P e)pibouleu/w  pres part act masc/neut dat pl	attic epic doric ionic		w_stem,euw</NL><NL>V e)pibouleu/w  pres ind act 3rd pl	attic epic doric ionic		w_stem,euw</NL>
+e)pidei/cw
+<NL>V e)pidei/knumi  aor subj act 1st sg			aor1,reg_conj</NL><NL>V e)pidei/knumi  fut ind act 1st sg			reg_fut,reg_conj</NL><NL>V e)pidei/knumi  aor ind mid 2nd sg	homeric ionic	unaugmented	aor1,reg_conj</NL>
+e)pidei=cai
+<NL>V e)pidei/knumi  aor inf act			aor1,reg_conj</NL>
+e)pidhmou=ntas
+<NL>P e)pidhme/w  pres part act masc acc pl	attic epic doric	contr	ew_pr,ew_denom</NL><NL>P e)pidhme/w  pres part act masc acc pl	attic epic doric	comp_only contr	ew_pr,ew_denom</NL>
+e)pimelei=sqai
+<NL>V e)pimele/omai  pres inf mp	attic epic	contr	ew_pr,ew_denom</NL>
+e)pithdeuo/ntwn
+<NL>P e)pithdeu/w  pres part act masc/neut gen pl			w_stem,euw</NL><NL>V e)pithdeu/w  pres imperat act 3rd pl			w_stem,euw</NL>
+e)pithdei/ois
+<NL>N e)pith/deios  masc/neut dat pl			os_h_on</NL>
+e)pithdei/wn
+<NL>N e)pith/deios  fem gen pl			os_h_on</NL><NL>N e)pith/deios  masc/neut gen pl			os_h_on</NL>
+e)pithdeu/ousin
+<NL>P e)pithdeu/w  pres part act masc/neut dat pl	attic epic doric ionic	nu_movable	w_stem,euw</NL><NL>V e)pithdeu/w  pres ind act 3rd pl	attic epic doric ionic	nu_movable	w_stem,euw</NL>
+e)pithrou=sa
+<NL>P e)pithre/w  pres part act fem nom/voc sg	attic epic doric	contr	ew_pr,ew_denom</NL><NL>P e)pithre/w  pres part act fem nom/voc sg	attic epic doric	contr	ew_pr,ew_denom</NL>
+e)pithrw=n
+<NL>P e)pithre/w  pres part act masc nom sg	attic epic doric	contr	ew_pr,ew_denom</NL><NL>P e)pithre/w  pres part act masc nom sg	attic epic doric	contr	ew_pr,ew_denom</NL>
+e)pith/deios
+<NL>N e)pith/deios  masc nom sg			os_h_on</NL>
+e)poiou/mhn
+<NL>V poie/w  imperf ind mp 1st sg	attic epic doric	contr	ew_pr,ew_denom</NL><NL>V poio/w  imperf ind mp 1st sg		contr	ow_pr,ow_denom</NL>
+e)poih/sw
+<NL>V poie/w  aor ind mid 2nd sg			aor1,ew_denom</NL>
+e)poi/hse
+<NL>V poie/w  aor ind act 3rd sg			aor1,ew_denom</NL>
+e)poi/hsen
+<NL>V poie/w  aor ind act 3rd sg		nu_movable	aor1,ew_denom</NL>
+e)puqo/mhn
+<NL>V e)pu_qo/mhn,pu/qw  imperf ind pass 1st sg			w_stem,reg_conj</NL><NL>V punqa/nomai  aor ind mid 1st sg			aor2,anw</NL>
+e)pe/qhke
+<NL>V e)piti/qhmi  aor ind act 3rd sg			aor1</NL>
+e)pi/
+<NL>N e)pi/ 		indeclform	prep</NL>
+e)pi/steuon
+<NL>V pisteu/w  imperf ind act 3rd pl			w_stem,euw</NL><NL>V pisteu/w  imperf ind act 1st sg			w_stem,euw</NL>
+e)pi/thdes
+<NL>N e)pi/thdes 		indeclform	adverb</NL>
+e)rome/nou
+<NL>P e)/romai  aor part mid masc/neut gen sg			aor2</NL>
+e)siw/pwn
+<NL>V siwpa/w  imperf ind act 3rd pl		contr	aw_pr,aw_denom</NL><NL>V siwpa/w  imperf ind act 1st sg		contr	aw_pr,aw_denom</NL>
+e)some/nwn
+<NL>P ei)mi/  fut part mid fem gen pl			reg_fut</NL><NL>P ei)mi/  fut part mid masc/neut gen pl			reg_fut</NL>
+e)sti
+<NL>V ei)mi/  pres ind act 3rd sg		enclitic	irreg_mi</NL>
+e)sti/
+<NL>V e)sti,ei)mi/  pres ind act 3rd sg		enclitic	irreg_mi</NL>
+e)sti/n
+<NL>V e)stin,ei)mi/  pres ind act 3rd sg		enclitic nu_movable	irreg_mi</NL>
+e)taratto/mhn
+<NL>V tara/ssw  imperf ind mp 1st sg	attic		w_stem,ss</NL>
+e)teleu/thse
+<NL>V teleuta/w  aor ind act 3rd sg	attic ionic		aor1,aw_denom</NL>
+e)timwrei=to
+<NL>V e)ti_mwrei=to,timwre/w  imperf ind mp 3rd sg	attic epic	contr	ew_pr,ew_denom</NL>
+e)ta/cate
+<NL>V e)ta/zw  aor imperat act 2nd pl			aor1,azw</NL><NL>V e)ta/zw  aor ind act 2nd pl	homeric ionic	unaugmented	aor1,azw</NL><NL>V ta/ssw  aor ind act 2nd pl			aor1,ss</NL>
+e)to/lmhsen
+<NL>V tolma/w  aor ind act 3rd sg	attic ionic	nu_movable	aor1,aw_denom</NL>
+e)foi/ta
+<NL>V e)foi/ta_,foita/w  imperf ind act 3rd sg		contr	aw_pr,a_stem</NL>
+e)fe/lketai
+<NL>V e)fe/lkw  pres ind mp 3rd sg			w_stem,reg_conj</NL>
+e)fu/latten
+<NL>V fula/ssw  imperf ind act 3rd sg	attic	nu_movable	w_stem,ss</NL>
+e)fu/latto/n
+<NL>V e)fu/latton,fula/ssw  imperf ind act 3rd pl	attic		w_stem,ss</NL><NL>V e)fu/latton,fula/ssw  imperf ind act 1st sg	attic		w_stem,ss</NL>
+e)xqrou/s
+<NL>N e)xqro/s  masc acc pl			os_h_on</NL>
+e)xqro/s
+<NL>N e)xqro/s  masc nom sg			os_h_on</NL>
+e)yimuqiw=sqai
+<NL>V yimuqio/w  perf inf mp		redupl	perfp_vow,ow_denom</NL>
+e)yo/fei
+<NL>V yofe/w  imperf ind act 3rd sg	attic epic	contr	ew_pr,ew_denom</NL>
+e)a/n
+<NL>N e)a_/n,e)a/n 		indeclform	conj</NL>
+e)a=n
+<NL>P e)a/w  pres part act masc voc sg	doric aeolic	contr	aw_pr,a_stem</NL><NL>P e)a/w  pres part act neut nom/voc/acc sg	doric aeolic	contr	aw_pr,a_stem</NL><NL>P e)a/w  pres part act masc nom sg	doric aeolic	contr	aw_pr,a_stem</NL><NL>V e)a_=n,e)a/w  pres inf act	epic doric	contr	aw_pr,a_stem</NL><NL>V e)a/w  pres inf act	attic doric	contr	aw_pr,a_stem</NL>
+e(autou=
+<NL>N e(autou=  neut gen sg			art_adj</NL><NL>N e(autou=  masc gen sg			art_adj</NL>
+e(autw=n
+<NL>N e(autou=  neut gen pl			art_adj</NL><NL>N e(autou=  fem gen pl			art_adj</NL><NL>N e(autou=  masc gen pl			art_adj</NL>
+e(le/sqai
+<NL>V ai(re/w  aor inf mid			aor2</NL>
+e(sthko/ta
+<NL>P i(/sthmi  perf part act neut nom/voc/acc pl			perf_act</NL><NL>P i(/sthmi  perf part act masc acc sg			perf_act</NL>
+e(sti/an
+<NL>N e(sti/a_n,e(/stios  fem acc sg	attic doric aeolic		os_h_on</NL><NL>N e(sti/a_n,e(sti/a  fem acc sg	attic doric aeolic		h_hs</NL><NL>V e(sti/a_n,e(stia/w  imperf ind act 3rd pl	doric aeolic	syll_augment contr unaugmented poetic	aw_pr,iaw_denom</NL><NL>V e(sti/a_n,e(stia/w  imperf ind act 1st sg	doric aeolic	syll_augment contr unaugmented poetic	aw_pr,iaw_denom</NL>
+e(te/rous
+<NL>N e(/teros  masc acc pl			os_h_on</NL>
+e(te/rwqi
+<NL>N e(te/rwqi 		indeclform	adverb</NL>
+e(wrakui=a
+<NL>P o(ra/w  perf part act fem nom/voc sg			perf_act,a_stem</NL>
+e(wrakw/s
+<NL>P o(ra/w  perf part act masc nom/voc sg			perf_act,a_stem</NL>
+e)/doce
+<NL>V doke/w  aor ind act 3rd sg			aor1,reg_conj</NL>
+e)/doce/
+<NL>V e)/doce,doke/w  aor ind act 3rd sg			aor1,reg_conj</NL>
+e)/labon
+<NL>V lamba/nw  aor ind act 3rd pl			aor2,anw</NL><NL>V lamba/nw  aor ind act 1st sg			aor2,anw</NL>
+e)/legon
+<NL>N e)/legos  masc acc sg			os_ou</NL><NL>V le/gw1  imperf ind act 3rd pl			w_stem,reg_conj</NL><NL>V le/gw1  imperf ind act 1st sg			w_stem,reg_conj</NL><NL>V le/gw2  imperf ind act 3rd pl			w_stem,reg_conj</NL><NL>V le/gw2  imperf ind act 1st sg			w_stem,reg_conj</NL><NL>V le/gw3  imperf ind act 3rd pl			w_stem,reg_conj</NL><NL>V le/gw3  imperf ind act 1st sg			w_stem,reg_conj</NL>
+e)/m'
+<NL>N e)me/,e)gw/  masc/fem acc 1st sg		indeclform	pron1</NL><NL>N e)ma/,e)mo/s  neut nom/voc/acc pl			os_h_on</NL><NL>N e)ma_/,e)mo/s  fem nom/voc/acc dual			os_h_on</NL><NL>N e)ma_/,e)mo/s  fem nom/voc sg	doric aeolic		os_h_on</NL><NL>N e)me/,e)mo/s  masc voc sg			os_h_on</NL><NL>N e)mai/,e)mo/s  fem nom/voc pl		poetic	os_h_on</NL>
+e)/ndon
+<NL>N e)/ndon 		indeclform	adverb</NL><NL>V e)ndi/dwmi  aor ind act 3rd pl	epic	unaugmented poetic	ath_w_aor</NL><NL>V e)ndi/dwmi  aor ind act 3rd pl	epic doric aeolic	unaugmented	omi_aor</NL>
+e)/nioi
+<NL>N e)/nioi  masc nom/voc pl			os_h_on</NL>
+e)/carnos
+<NL>N e)/carnos  masc/fem nom sg			os_on</NL>
+e)/cesti
+<NL>V e)/cesti  pres ind act 3rd sg		enclitic	irreg_mi</NL>
+e)/cestin
+<NL>V e)/cesti  pres ind act 3rd sg		enclitic nu_movable	irreg_mi</NL>
+e)/cw
+<NL>N e)/cw 		indeclform	adverb</NL><NL>V e)/ssomai  aor ind mp 2nd sg	homeric ionic	unaugmented	aor1,ss</NL>
+e)/peita
+<NL>N e)/peita 		indeclform	adverb</NL>
+e)/praca
+<NL>V pra/ssw  aor ind act 1st sg			aor1,ss</NL><NL>V e)/pra_ca,pra/ssw  aor ind act 1st sg			aor1,ss</NL>
+e)/rgon
+<NL>P e)/rgnumi  pres part act masc voc sg	epic		w_stem,reg_conj</NL><NL>P e)/rgnumi  pres part act neut nom/voc/acc sg	epic		w_stem,reg_conj</NL><NL>N e)/rgon  neut nom/voc/acc sg			os_ou</NL>
+e)/rgou
+<NL>V e)/rgnumi  imperf ind mp 2nd sg	attic epic doric	contr unaugmented	w_stem,reg_conj</NL><NL>N e)/rgon  neut gen sg			os_ou</NL>
+e)/rgwn
+<NL>P e)/rgnumi  pres part act masc nom sg	epic		w_stem,reg_conj</NL><NL>N e)/rgon  neut gen pl			os_ou</NL>
+e)/rhmos
+<NL>N e)/rh_mos,e)rh=mos  masc/fem nom sg	attic		os_on</NL>
+e)/stai
+<NL>V ei)mi/  fut ind mid 3rd sg			reg_fut</NL>
+e)/sti
+<NL>V e)sti,ei)mi/  pres ind act 3rd sg		enclitic	irreg_mi</NL>
+e)/ti
+<NL>N e)/ti 		indeclform	adverb</NL>
+e)/tuxen
+<NL>V tugxa/nw  aor ind act 3rd sg		nu_movable	aor2,anw</NL>
+e)/faske
+<NL>V fa/skw  imperf ind act 3rd sg			w_stem,a_stem</NL>
+e)/fh
+<NL>V fhmi/  imperf ind act 3rd sg			ath_primary</NL>
+e)/fhn
+<NL>V fhmi/  imperf ind act 1st sg			ath_primary</NL>
+e)/xei
+<NL>N e)/xis  masc nom/voc/acc dual	attic epic	contr	is_ews</NL><NL>N e)/xei+,e)/xis  masc dat sg	epic		is_ews</NL><NL>N e)/xis  masc dat sg	attic ionic	contr	is_ews</NL><NL>V e)/xw  pres ind mp 2nd sg			w_stem,reg_conj</NL><NL>V e)/xw  pres ind act 3rd sg			w_stem,reg_conj</NL><NL>V xa/w  imperf ind act 3rd sg	attic epic ionic	contr	ew_pr,aw_denom</NL><NL>V xe/w  imperf ind act 3rd sg	attic epic	contr	evw_pr,ev_stem</NL>
+e)/xein
+<NL>V e)/xw  pres inf act	attic epic	contr	w_stem,reg_conj</NL>
+e)/xqra
+<NL>N e)/xqra_,e)/xqra  fem nom/voc/acc dual			h_hs</NL><NL>N e)/xqra_,e)/xqra  fem nom/voc sg	attic doric aeolic		h_hs</NL><NL>N e)/xqra_,e)/xqrh  fem nom/voc/acc dual			h_hs</NL><NL>N e)/xqra_,e)/xqrh  fem nom/voc sg	attic doric ionic aeolic		h_hs</NL>
+e)/xoite
+<NL>V e)/xw  pres opt act 2nd pl			w_stem,reg_conj</NL>
+e)/xon
+<NL>P e)/xw  pres part act masc voc sg			w_stem,reg_conj</NL><NL>P e)/xw  pres part act neut nom/voc/acc sg			w_stem,reg_conj</NL><NL>V e)/xw  imperf ind act 3rd pl	homeric ionic	syll_augment unaugmented	w_stem,reg_conj</NL><NL>V e)/xw  imperf ind act 1st sg	homeric ionic	syll_augment unaugmented	w_stem,reg_conj</NL>
+e)/xontas
+<NL>P e)/xw  pres part act masc acc pl			w_stem,reg_conj</NL>
+e)/xwn
+<NL>P e)/xw  pres part act masc nom sg			w_stem,reg_conj</NL><NL>V xa/w  imperf ind act 3rd pl		contr	aw_pr,aw_denom</NL><NL>V xa/w  imperf ind act 1st sg		contr	aw_pr,aw_denom</NL><NL>V xo/w  imperf ind act 3rd pl	doric aeolic	contr	ow_pr,o_stem</NL><NL>V xo/w  imperf ind act 1st sg	doric aeolic	contr	ow_pr,o_stem</NL>
+e(/neka
+<NL>N e(/neka 		indeclform	prep</NL>
+e(/toimos
+<NL>N e(/toi_mos,e(toi=mos  masc nom sg	attic		os_h_on</NL><NL>N e(/toi_mos,e(toi=mos  masc/fem nom sg	attic		os_on</NL>
+e(/ws
+<NL>N e(/ws 		indeclform	conj</NL><NL>N h)w/s  fem acc pl	attic	contr	ws_oos</NL><NL>N h)w/s  fem nom/voc pl	attic doric aeolic	contr	ws_oos</NL><NL>N h)w/s  fem gen sg	attic doric aeolic	contr	ws_oos</NL><NL>N h)w/s  fem nom sg	attic		ws_oos</NL>
+*)eratosqe/nei
+<NL>N *)eratosqe/nhs  masc nom/voc/acc dual	attic epic	contr	hs_eos</NL><NL>N *)eratosqe/nei+,*)eratosqe/nhs  masc dat sg	epic ionic		hs_eos</NL><NL>N *)eratosqe/nhs  masc dat sg		contr	hs_eos</NL>
+*)eratosqe/nhs
+<NL>N *)eratosqe/nhs  masc acc pl	attic epic doric	contr	hs_eos</NL><NL>N *)eratosqe/nhs  masc nom/voc pl	doric aeolic	contr	hs_eos</NL><NL>N *)eratosqe/nhs  masc nom sg			hs_eos</NL>
+*)eratosqe/nous
+<NL>N *)eratosqe/nhs  masc gen sg	attic epic doric	contr	hs_eos</NL>
+*(ella/di
+<NL>N *(ella/s  fem dat sg			s_dos</NL>
+h)gago/mhn
+<NL>V a)/gw  aor ind mid 1st sg	attic epic ionic	redupl	aor2</NL>
+h)dikhme/nos
+<NL>P a)dike/w  perf part mp masc nom sg	attic epic doric ionic aeolic	redupl	perfp_vow,ew_denom</NL>
+h)di/koun
+<NL>V a)dike/w  imperf ind act 3rd pl	attic epic doric ionic	contr	ew_pr,ew_denom</NL><NL>V a)dike/w  imperf ind act 1st sg	attic epic doric ionic	contr	ew_pr,ew_denom</NL>
+h)liqi/ws
+<NL>N h)li/qios  adverbial			os_h_on</NL><NL>N h)li/qios  masc acc pl	doric		os_h_on</NL><NL>V h)liqio/w  imperf ind act 2nd sg	doric aeolic	contr	ow_pr,ow_denom</NL><NL>V h)liqio/w  imperf ind act 2nd sg	doric aeolic	contr unaugmented poetic	ow_pr,ow_denom</NL>
+h)mfesbh/tei
+<NL>V a)mfi/-a)mfisbhte/w  imperf ind act 3rd sg	attic epic	contr prevb_aug elide_preverb	ew_pr,ew_denom</NL>
+h)mu/nato
+<NL>V h)mu_/nato,a)mu/nw  aor ind mid 3rd sg	attic epic ionic		aor1,unw</NL>
+h)ntebo/lei
+<NL>V a)nti/-a)ntibole/w  imperf ind act 3rd sg	attic epic	contr prevb_aug elide_preverb	ew_pr,ew_denom</NL><NL>V a)nti/-bole/w  imperf ind act 3rd sg	attic epic	contr prevb_aug elide_preverb	ew_pr,ew_denom</NL>
+h)ci/oun
+<NL>V a)cio/w  imperf ind act 3rd pl	attic epic ionic	contr	ow_pr,ow_denom</NL><NL>V a)cio/w  imperf ind act 1st sg	attic epic ionic	contr	ow_pr,ow_denom</NL><NL>V e)cio/w  imperf ind act 3rd pl		contr	ow_pr,ow_denom</NL><NL>V e)cio/w  imperf ind act 1st sg		contr	ow_pr,ow_denom</NL>
+h)ci/wse
+<NL>V a)cio/w  aor ind act 3rd sg	attic epic ionic		aor1,ow_denom</NL><NL>V e)cio/w  aor ind act 3rd sg			aor1,ow_denom</NL>
+h)rw/twn
+<NL>V e)rwta/w  imperf ind act 3rd pl		contr	aw_pr,aw_denom</NL><NL>V e)rwta/w  imperf ind act 1st sg		contr	aw_pr,aw_denom</NL>
+h)se/boun
+<NL>V a)sebe/w  imperf ind act 3rd pl	attic epic doric ionic	contr	ew_pr,ew_denom</NL><NL>V a)sebe/w  imperf ind act 1st sg	attic epic doric ionic	contr	ew_pr,ew_denom</NL>
+h(
+<NL>N o(  fem nom/voc sg		proclitic indeclform	article</NL>
+h(gei=tai
+<NL>V h(ge/omai  pres ind mid 3rd sg	attic epic	contr	ew_pr,ew_denom</NL>
+h(ghsame/nh
+<NL>P h(ge/omai  aor part mid fem nom/voc sg	attic epic ionic		aor1,ew_denom</NL>
+h(ghsa/menoi
+<NL>P h(ge/omai  aor part mid masc nom/voc pl			aor1,ew_denom</NL>
+h(gou/menos
+<NL>P h(ge/omai  pres part mid masc nom sg	attic epic doric	contr	ew_pr,ew_denom</NL>
+h(gou/mhn
+<NL>V a(ge/omai  imperf ind mp 1st sg	attic epic doric ionic	contr	ew_pr,ew_denom</NL><NL>V h(ge/omai  imperf ind mid 1st sg	attic epic doric	contr	ew_pr,ew_denom</NL><NL>V h(_gou/mhn,h(ge/omai  imperf ind mid 1st sg	attic epic doric ionic	contr	ew_pr,ew_denom</NL><NL>V h(ge/omai  imperf ind mid 1st sg	attic epic doric	contr unaugmented	ew_pr,ew_denom</NL>
+h(goi=sqe
+<NL>V h(ge/omai  pres opt mid 2nd pl	attic epic doric	contr	ew_pr,ew_denom</NL>
+h(gou=mai
+<NL>V h(ge/omai  pres ind mid 1st sg	attic epic doric	contr	ew_pr,ew_denom</NL>
+h(gou=ntai
+<NL>V h(ge/omai  pres ind mid 3rd pl	attic epic doric	contr	ew_pr,ew_denom</NL>
+h(gh/sato
+<NL>V a(ge/omai  aor ind mp 3rd sg	attic epic ionic		aor1,ew_denom</NL><NL>V h(ge/omai  aor ind mid 3rd sg			aor1,ew_denom</NL><NL>V h(_gh/sato,h(ge/omai  aor ind mid 3rd sg	attic epic doric ionic		aor1,ew_denom</NL><NL>V h(ge/omai  aor ind mid 3rd sg	homeric ionic	unaugmented	aor1,ew_denom</NL>
+h(donw=n
+<NL>N h(dona/  fem gen pl			h_hs</NL><NL>N h(donh/  fem gen pl			h_hs</NL>
+h(li/ou
+<NL>N h(/lios  masc gen sg			os_ou</NL><NL>V h(lio/w  imperf ind act 3rd sg		contr	ow_pr,ow_denom</NL><NL>V h(lio/w  pres imperat act 2nd sg		contr	ow_pr,ow_denom</NL><NL>V h(lio/w  imperf ind act 3rd sg	homeric ionic	contr unaugmented	ow_pr,ow_denom</NL>
+h(marthme/nwn
+<NL>P a(marta/nw  perf part mp fem gen pl			perfp_vow,anw</NL><NL>P a(marta/nw  perf part mp masc/neut gen pl			perfp_vow,anw</NL><NL>P a(marte/w  perf part mp fem gen pl	attic epic doric ionic aeolic	redupl	perfp_vow,ew_denom</NL><NL>P a(marte/w  perf part mp masc/neut gen pl	attic epic doric ionic aeolic	redupl	perfp_vow,ew_denom</NL>
+h(me/ra
+<NL>N h(me/ra_,h(/meros  fem nom/voc/acc dual			os_h_on</NL><NL>N h(me/ra_,h(/meros  fem nom/voc sg	attic doric aeolic		os_h_on</NL><NL>N h(me/ra_,h(me/ra  fem nom/voc/acc dual	ionic		h_hs</NL><NL>N h(me/ra_,h(me/ra  fem nom/voc sg	attic doric ionic aeolic		h_hs</NL>
+h(me/rai
+<NL>N h(me/ra_|,h(/meros  fem dat sg	attic doric aeolic		os_h_on</NL><NL>N h(me/ra  fem nom/voc pl	ionic		h_hs</NL><NL>N h(me/ra_|,h(me/ra  fem dat sg	attic doric ionic aeolic		h_hs</NL>
+h(me/ran
+<NL>N h(me/ra_n,h(/meros  fem acc sg	attic doric aeolic		os_h_on</NL><NL>N h(me/ra_n,h(me/ra  fem acc sg	attic doric ionic aeolic		h_hs</NL>
+h(me/ras
+<NL>N h(me/ra_s,h(/meros  fem acc pl			os_h_on</NL><NL>N h(me/ra_s,h(/meros  fem gen sg	attic doric aeolic		os_h_on</NL><NL>N h(me/ra_s,h(me/ra  fem acc pl	ionic		h_hs</NL><NL>N h(me/ra_s,h(me/ra  fem gen sg	attic doric ionic aeolic		h_hs</NL>
+h(me/ra|
+<NL>N h(me/ra_|,h(/meros  fem dat sg	attic doric aeolic		os_h_on</NL><NL>N h(me/rai,h(me/ra  fem nom/voc pl	ionic		h_hs</NL><NL>N h(me/ra_|,h(me/ra  fem dat sg	attic doric ionic aeolic		h_hs</NL>
+h(mi=n
+<NL>N e)gw/  masc/fem dat 1st pl		indeclform	pron1</NL>
+h(mw=n
+<NL>N e)gw/  masc/fem gen 1st pl		indeclform	pron1</NL><NL>N h(mo/s  fem gen pl			os_h_on</NL><NL>N h(mo/s  masc/neut gen pl			os_h_on</NL>
+h)/
+<NL>N h)/1 		indeclform	conj</NL><NL>N h)/2 		indeclform	exclam</NL>
+h)/dh
+<NL>N h)/dh 		indeclform	adverb</NL><NL>N h)_/dh,h)=dos  neut nom/voc/acc pl	attic epic doric	contr	hs_eos</NL><NL>N h)_/dh,h)=dos  neut nom/voc/acc dual	doric aeolic	contr	hs_eos</NL>
+h)/qelen
+<NL>V e)qe/lw  imperf ind act 3rd sg		nu_movable	w_stem</NL>
+h)/kouon
+<NL>V a)kou/w  imperf ind act 3rd pl	attic epic ionic		w_stem,reg_conj</NL><NL>V a)kou/w  imperf ind act 1st sg	attic epic ionic		w_stem,reg_conj</NL>
+h)/lpizo/n
+<NL>V h)/lpizon,e)lpi/zw  imperf ind act 3rd pl			w_stem,izw</NL><NL>V h)/lpizon,e)lpi/zw  imperf ind act 1st sg			w_stem,izw</NL>
+h(/konta
+<NL>P h(/kw  pres part act neut nom/voc/acc pl			w_stem,reg_conj</NL><NL>P h(/kw  pres part act masc acc sg			w_stem,reg_conj</NL>
+h(/kwn
+<NL>P h(/kw  pres part act masc nom sg			w_stem,reg_conj</NL>
+h(/n
+<NL>N o(/s  fem acc sg	attic homeric ionic	indeclform	relative</NL>
+h(/nper
+<NL>N h(/n,o(/s  fem acc sg	attic homeric ionic	indeclform	relative</NL>
+h)=
+<NL>V ei)mi/  imperf ind act 1st sg	attic		irreg_mi</NL><NL>N h)= 		indeclform	adverb</NL><NL>V h)mi/  imperf ind act 3rd sg	attic		irreg_mi</NL>
+h)=lqon
+<NL>V e)/rxomai  aor ind act 3rd pl			aor2</NL><NL>V e)/rxomai  aor ind act 1st sg			aor2</NL>
+h)=n
+<NL>V ei)mi/  imperf ind act 1st sg			irreg_mi</NL><NL>V ei)mi/  imperf ind act 3rd pl	epic doric aeolic		irreg_mi</NL><NL>V ei)mi/  imperf ind act 3rd sg			irreg_mi</NL><NL>V h)mi/  imperf ind act 1st sg	attic		irreg_mi</NL>
+h)=san
+<NL>V ei)mi/  imperf ind act 3rd pl			irreg_mi</NL>
+h(=ken
+<NL>V h(/kw  imperf ind act 3rd sg		nu_movable	w_stem,reg_conj</NL><NL>V h(/kw  imperf ind act 3rd sg	homeric ionic	unaugmented nu_movable	w_stem,reg_conj</NL><NL>V i(/hmi  aor ind act 3rd sg		nu_movable	aor1</NL><NL>V i(/hmi  aor ind act 3rd sg	homeric ionic	unaugmented nu_movable	aor1</NL>
+h(=kon
+<NL>V h(/kw  imperf ind act 3rd pl			w_stem,reg_conj</NL><NL>V h(/kw  imperf ind act 1st sg			w_stem,reg_conj</NL><NL>P h(/kw  pres part act masc voc sg			w_stem,reg_conj</NL><NL>P h(/kw  pres part act neut nom/voc/acc sg			w_stem,reg_conj</NL><NL>V h(/kw  imperf ind act 3rd pl	homeric ionic	unaugmented	w_stem,reg_conj</NL><NL>V h(/kw  imperf ind act 1st sg	homeric ionic	unaugmented	w_stem,reg_conj</NL>
+h(=tton
+<NL>N h(/sswn  masc/fem voc comp sg	attic		wn_on_comp</NL><NL>N h(/sswn  neut nom/voc/acc comp sg	attic		wn_on_comp</NL>
+i)di/an
+<NL>N i)di/a_n,i)/dios  fem acc sg	attic doric aeolic		os_h_on</NL>
+i)di/as
+<NL>N i)di/a_s,i)/dios  fem acc pl			os_h_on</NL><NL>N i)di/a_s,i)/dios  fem gen sg	attic doric aeolic		os_h_on</NL>
+i)sxurote/ran
+<NL>N i)sxu_rote/ra_n,i)sxuro/s  fem acc comp sg	attic doric aeolic		os_h_on</NL>
+i)sxurou/s
+<NL>N i)sxu_rou/s,i)sxuro/s  masc acc pl			os_h_on</NL>
+i)o/nti
+<NL>P ei)=mi  pres part act masc/neut dat sg			irreg_mi</NL><NL>P ei)mi/  pres part act masc/neut dat sg	doric		irreg_mi</NL>
+i(ero/n
+<NL>N i(ero/n  neut nom/voc/acc sg			os_ou</NL><NL>N i(ero/s  masc acc sg			os_h_on</NL><NL>N i(ero/s  neut nom/voc/acc sg			os_h_on</NL><NL>N i(ero/s  masc/fem acc sg			os_on</NL><NL>N i(ero/s  neut nom/voc/acc sg			os_on</NL>
+i(ke/teue
+<NL>V i_(ke/teue,i(keteu/w  imperf ind act 3rd sg			w_stem,euw</NL><NL>V i(keteu/w  pres imperat act 2nd sg			w_stem,euw</NL><NL>V i(keteu/w  imperf ind act 3rd sg	homeric ionic	unaugmented	w_stem,euw</NL>
+i(ke/teuen
+<NL>V i_(ke/teuen,i(keteu/w  imperf ind act 3rd sg		nu_movable	w_stem,euw</NL><NL>V i(keteu/w  imperf ind act 3rd sg	homeric ionic	unaugmented nu_movable	w_stem,euw</NL>
+i)/sa
+<NL>N i)/sos  neut nom/voc/acc pl			os_h_on</NL><NL>N i)/sa_,i)/sos  fem nom/voc/acc dual			os_h_on</NL><NL>N i)/sa_,i)/sos  fem nom/voc sg	doric aeolic		os_h_on</NL><NL>N i)_/sa_,i)/sos  fem nom/voc/acc dual	epic		os_h_on</NL><NL>N i)_/sa_,i)/sos  fem nom/voc sg	epic doric aeolic		os_h_on</NL>
+i(/na
+<NL>N i(/na 		indeclform	adverb</NL><NL>N i(/na 		indeclform	conj</NL>
+o)ligarxi/a|
+<NL>N o)ligarxi/ai,o)ligarxi/a  fem nom/voc pl			h_hs</NL><NL>N o)ligarxi/a_|,o)ligarxi/a  fem dat sg	attic doric aeolic		h_hs</NL>
+o)ligw/rws
+<NL>N o)li/gwros  adverbial			os_on</NL><NL>N o)li/gwros  masc/fem acc pl	doric		os_on</NL>
+o)rgizome/nh
+<NL>P o)rgi/zw  pres part mp fem nom/voc sg	attic epic ionic		w_stem,izw</NL>
+o)rga/s
+<NL>N o)rga/s  fem nom sg			s_dos</NL><NL>N o)rga_/s,o)rgh/  fem acc pl			h_hs</NL>
+o)fei/lein
+<NL>V o)fei/lw  pres inf act	attic epic	contr	w_stem,nw</NL>
+o)fqei=sa
+<NL>P o(ra/w  aor part pass fem nom/voc sg			aor_pass,reg_conj</NL>
+o(
+<NL>N o(  masc nom sg		proclitic indeclform	article</NL>
+o(dou=
+<NL>V o(da/w  pres imperat mp 2nd sg	attic epic ionic	contr	ew_pr,aw_denom</NL><NL>N o(do/s1  masc gen sg			os_ou</NL><NL>N o(do/s2  fem gen sg			os_ou</NL><NL>V o(do/w  pres imperat mp 2nd sg		contr	ow_pr,ow_denom</NL><NL>V o(do/w  imperf ind mp 2nd sg	homeric ionic	contr unaugmented	ow_pr,ow_denom</NL>
+o(mologou=si
+<NL>P o(mologe/w  pres part act masc/neut dat pl	attic epic doric	contr	ew_pr,ew_denom</NL><NL>V o(mologe/w  pres ind act 3rd pl	attic epic doric	contr	ew_pr,ew_denom</NL>
+o(moi/ws
+<NL>N o(/moios  adverbial	attic epic ionic		os_h_on</NL><NL>N o(/moios  masc acc pl	attic epic doric ionic		os_h_on</NL><NL>N o(/moios  adverbial			os_on</NL><NL>N o(/moios  masc/fem acc pl	doric		os_on</NL><NL>N o(moi=os  adverbial			os_h_on</NL><NL>N o(moi=os  masc acc pl	doric		os_h_on</NL><NL>V o(moio/w  imperf ind act 2nd sg	doric aeolic	contr unaugmented poetic	ow_pr,ow_denom</NL>
+o(pote/rwn
+<NL>N o(po/teros  fem gen pl			os_h_on</NL><NL>N o(po/teros  masc/neut gen pl			os_h_on</NL>
+o(po/te
+<NL>N o(po/te 		indeclform	adverb</NL>
+o(po/teron
+<NL>N o(po/teros  masc acc sg			os_h_on</NL><NL>N o(po/teros  neut nom/voc/acc sg			os_h_on</NL>
+o(rw=ntes
+<NL>P o(ra/w  pres part act masc nom/voc pl	epic	contr	aw_pr,a_stem</NL>
+o(rw=si
+<NL>P o(ra/w  pres part act masc/neut dat pl	attic epic doric ionic	contr	aw_pr,a_stem</NL><NL>V o(ra/w  pres subj act 3rd pl	attic epic ionic	contr	aw_pr,a_stem</NL><NL>V o(ra/w  pres ind act 3rd pl	attic epic doric ionic	contr	aw_pr,a_stem</NL><NL>V o(ra/w  pres subj act 3rd pl	attic epic doric ionic	contr	ew_pr,a_stem</NL>
+o)/ntas
+<NL>P ei)mi/  pres part act masc acc pl			irreg_mi</NL>
+o)/ntes
+<NL>P ei)mi/  pres part act masc nom/voc pl			irreg_mi</NL>
+o)/ntos
+<NL>P ei)mi/  pres part act masc/neut gen sg			irreg_mi</NL>
+o(/
+<NL>N o(  masc nom sg		proclitic indeclform	article</NL><NL>N o(/s  neut nom/voc/acc sg		indeclform	relative</NL>
+o(/mws
+<NL>N o(/mws 		indeclform	conj</NL><NL>V o(mo/w  imperf ind act 2nd sg	doric aeolic	contr unaugmented poetic	ow_pr,ow_denom</NL>
+o(/n
+<NL>N o(/s  masc acc sg		indeclform	relative</NL><NL>N o(/s  neut acc sg		indeclform	relative</NL>
+o(/ntina
+<NL>N o(/stis  masc acc sg		indeclform	relative</NL>
+o(/per
+<NL>N o(/sper  neut nom/voc/acc sg		indeclform	relative</NL>
+o(/pws
+<NL>N o(/pws 		indeclform	conj</NL>
+o(/s
+<NL>N o(/s  masc nom sg		indeclform	relative</NL>
+o(/stis
+<NL>N o(/stis  masc nom sg		indeclform	relative</NL>
+o(/ti
+<NL>N o(/stis  neut nom/acc sg		indeclform	relative</NL><NL>N o(/ti1 		indeclform	adverb</NL><NL>N o(/ti2 		indeclform	conj</NL>
+*)oh=qen
+<NL>N *)oh=qen 		indeclform	adverb</NL>
+u(bri/zei
+<NL>V u(_bri/zei,u(bri/zw  pres ind mp 2nd sg			w_stem,izw</NL><NL>V u(_bri/zei,u(bri/zw  pres ind act 3rd sg			w_stem,izw</NL>
+u(bri/zwn
+<NL>P u(_bri/zwn,u(bri/zw  pres part act masc nom sg			w_stem,izw</NL>
+u(mete/ran
+<NL>N u(_mete/ra_n,u(me/teros  fem acc sg	attic doric aeolic		os_h_on</NL>
+u(mei=s
+<NL>N su/  nom 2nd pl		indeclform	pron1</NL>
+u(ma=s
+<NL>N su/  acc 2nd pl		indeclform	pron1</NL><NL>N u(_ma=s,u(mo/s  fem gen sg	epic doric aeolic		os_h_on</NL>
+u(mi=n
+<NL>N su/  dat 2nd pl		indeclform	pron1</NL>
+u(mw=n
+<NL>N su/  gen 2nd pl		indeclform	pron1</NL><NL>N u(_mw=n,u(mo/s  fem gen pl	epic doric		os_h_on</NL><NL>N u(_mw=n,u(mo/s  masc/neut gen pl	epic doric		os_h_on</NL>
+u(perw=|on
+<NL>N u(perw=|on  neut nom/voc/acc sg			os_ou</NL><NL>N u(perw=|os  masc acc sg			os_h_on</NL><NL>N u(perw=|os  neut nom/voc/acc sg			os_h_on</NL>
+u(ponow=n
+<NL>P u(ponoe/w  pres part act masc nom sg	attic epic doric	contr	ew_pr,ew_denom</NL><NL>P u(ponoe/w  pres part act masc nom sg	attic epic doric	contr	ew_pr,ew_denom</NL>
+u(popemfqei=sa
+<NL>P u(pope/mpw  aor part pass fem nom/voc sg			aor_pass,reg_conj</NL>
+u(poyi/as
+<NL>N u(poyi/a_s,u(poyi/a  fem acc pl			h_hs</NL><NL>N u(poyi/a_s,u(poyi/a  fem gen sg	attic doric aeolic		h_hs</NL>
+u(pe/r
+<NL>N u(pe/r 		indeclform	prep</NL>
+u(po/
+<NL>N u(po/ 		indeclform	prep</NL>
+u(pw/pteusa
+<NL>V u(popteu/w  aor ind act 1st sg			aor1,euw</NL>
+u(/brin
+<NL>N u(/bris  fem acc sg			is_ews</NL>
+u(/brisen
+<NL>V u_(_/brisen,u(bri/zw  aor ind act 3rd sg		nu_movable	aor1,izw</NL><NL>V u(_/brisen,u(bri/zw  aor ind act 3rd sg	homeric ionic	unaugmented nu_movable	aor1,izw</NL>
+u(/steron
+<NL>N u(/steron  neut nom/voc/acc sg			os_ou</NL><NL>N u(/steros  masc acc sg		irreg_comp	os_h_on</NL><NL>N u(/steros  neut nom/voc/acc sg		irreg_comp	os_h_on</NL>
+w)rgizo/mhn
+<NL>V o)rgi/zw  imperf ind mp 1st sg			w_stem,izw</NL>
+w(mologhme/nwn
+<NL>P o(mologe/w  perf part mp fem gen pl		redupl	perfp_vow,ew_denom</NL><NL>P o(mologe/w  perf part mp masc/neut gen pl		redupl	perfp_vow,ew_denom</NL>
+w(molo/gei
+<NL>V o(mologe/w  imperf ind act 3rd sg	attic epic	contr	ew_pr,ew_denom</NL>
+w(s
+<NL>N w(s 		proclitic indeclform	conj</NL>
+w)/n
+<NL>P ei)mi/  pres part act masc nom sg			irreg_mi</NL>
+w)/santes
+<NL>P w)qe/w  aor part act masc nom/voc pl	epic ionic		aor1,reg_conj</NL>
+w(/sper
+<NL>N w(/sper 		indeclform	adverb</NL>
+w(/ste
+<NL>N w(/ste 		indeclform	adverb</NL>
+w)=
+<NL>V ei)mi/  pres subj act 1st sg	attic epic doric	contr	irreg_mi</NL><NL>N w)= 		indeclform	exclam</NL>
+w(=n
+<NL>N o(/s  fem gen pl		indeclform	relative</NL><NL>N o(/s  masc/neut gen pl		indeclform	relative</NL>
+w(=nper
+<NL>N w(=n,o(/s  fem gen pl		indeclform	relative</NL><NL>N w(=n,o(/s  masc/neut gen pl		indeclform	relative</NL>
+h)|sqo/mhn
+<NL>V h)i+sqo/mhn,a)i/sqw  imperf ind mp 1st sg	attic epic ionic		w_stem</NL><NL>V ai)sqa/nomai  aor ind mid 1st sg			aor2,anw</NL><NL>V ai)sqa/nomai  imperf ind mp 1st sg	attic	later	w_stem</NL>
+h)/|dh
+<NL>V oi)=da  plup ind act 1st sg			perf_act</NL><NL>V oi)=da  plup ind act 3rd sg	doric aeolic	contr	perf_act</NL>
+h)/|sxune
+<NL>V h)/|sxu_ne,ai)sxu/nw  aor ind act 3rd sg			aor1,unw</NL><NL>V h)/|sxu_ne,ai)sxu/nw  imperf ind act 3rd sg			w_stem,unw</NL>
+w)|xo/mhn
+<NL>V oi)/xomai  imperf ind mp 1st sg			w_stem</NL>
+w(|tiniou=n
+<NL>N o(/stis  masc/neut dat sg		indeclform	relative</NL>
+w)/|mhn
+<NL>V oi)/omai  imperf ind mp 1st sg		syncope	w_stem</NL><NL>V oi)ma/w  imperf ind act 3rd pl	epic doric aeolic		ath_primary,aw_denom</NL><NL>V oi)ma/w  imperf ind act 1st sg			ath_primary,aw_denom</NL>
+w)/|xeto
+<NL>V oi)/xomai  imperf ind mp 3rd sg			w_stem</NL>
+w(=|
+<NL>N o(/s  masc/neut dat sg		indeclform	relative</NL>
+r(a|di/ws
+<NL>N r(a/|dios  adverbial			os_h_on</NL><NL>N r(a/|dios  masc acc pl	doric		os_h_on</NL><NL>N r(a/|dios  adverbial	attic		os_on</NL><NL>N r(a/|dios  masc/fem acc pl	attic doric		os_on</NL>

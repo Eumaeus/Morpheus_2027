@@ -1,0 +1,127 @@
+id	surface	restored	first	constraint	dialects	source
+K72035c94a4	Ὦ	Ἄ	ὦ			morpheus:src/anal/checkcrasis.c#PossCras
+K08347668e0	Ὦ	Ἐ	ὦ			morpheus:src/anal/checkcrasis.c#PossCras
+Kf0c3ac11d5	κἀ	Ἀ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K20af3dea20	ἇ	ἄ	ὁ	masc/fem nom sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K8403f2cafa	ἁ	ἀ	ὁ	masc/fem nom sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K1a9c7748d5	ἁ	ἐ	ἅ			morpheus:src/anal/checkcrasis.c#PossCras
+Keed57d4b62	εἱ	εἰ	ἅ			morpheus:src/anal/checkcrasis.c#PossCras
+K732c386fef	αὑ	αὐ	ὁ	masc/fem nom sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+Kd07907f65f	δαὐ	αὐ	δέ			morpheus:src/anal/checkcrasis.c#PossCras
+Kbe3d6b1632	δἠ	ἐ	δή			morpheus:src/anal/checkcrasis.c#PossCras
+Kf128bde672	δἀ	ἀ	δή			morpheus:src/anal/checkcrasis.c#PossCras
+Kf703578df4	ηὑ	εὐ	ἡ			morpheus:src/anal/checkcrasis.c#PossCras
+K3f84caddc0	θατ	ἑτ	τοῦ	masc/neut gen/dat sg		morpheus:src/anal/checkcrasis.c#PossCras
+Kb664672457	θἄ	ἕ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K0f9afe4ee4	θοἰ	ἱ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+Kf1030dfa5e	θαἰ	ἱ	τά	neut nom/acc/voc pl		morpheus:src/anal/checkcrasis.c#PossCras
+K7300d5d775	θοὐ	ὑ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K6e4d77a657	θοὑ	ἑ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K1df1bd83f8	θοὐ	ἑ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+Kbf883997b9	θἠ	ἡ	τῇ			morpheus:src/anal/checkcrasis.c#PossCras
+K17910b1d92	θἠ	ἡ	τοῦ	masc/neut gen/dat sg		morpheus:src/anal/checkcrasis.c#PossCras
+K0bfc1de340	θἠ	ἡ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K74d0630e80	θἀ	ἑ	τῇ			morpheus:src/anal/checkcrasis.c#PossCras
+K35985f3c8b	θἀ	ἁ	τά	neut nom/acc/voc pl		morpheus:src/anal/checkcrasis.c#PossCras
+Kcbf502ad38	θἀ	ἑ	τοῦ	masc/neut gen/dat sg		morpheus:src/anal/checkcrasis.c#PossCras
+Kbafb237a8f	θάτ	ἕτ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K6d77b512ab	καἰ	αἰ	καί		epic doric	morpheus:src/anal/checkcrasis.c#PossCras
+K706f97f74e	κεἰ	εἰ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+Kb7dbc81080	κεὐ	εὐ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K44868c9658	κᾆ	εἶ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K95f6f34917	κᾀ	αἰ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K1ca6fb7f9b	τᾀ	αἰ	τά	neut nom/acc/voc pl		morpheus:src/anal/checkcrasis.c#PossCras
+K0f43b364bc	κἆ	ἄ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+Kc8bf3bcb8e	κἀ	ἀ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K25b8fcdeaa	καττα	τα	κατά		doric	morpheus:src/anal/checkcrasis.c#PossCras
+K303d499b5b	καδδ	δ	κατά		epic	morpheus:src/anal/checkcrasis.c#PossCras
+K1626bb480e	κἀ	ἐ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+Ke2d5fbc45f	κὠ	ὀ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+Ke5bea5c79b	κὠ	ὠ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K18a827e055	κοὐ	οὐ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K7ed8a6eda6	καὐ	αὐ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K55184ce995	κηὐ	ηὐ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K6344011c80	μοἰ	οἰ	μου			morpheus:src/anal/checkcrasis.c#PossCras
+K874d3b40f7	μἀ	ἀ	μή			morpheus:src/anal/checkcrasis.c#PossCras
+K23c89a690f	μἤ	ἐ	μή			morpheus:src/anal/checkcrasis.c#PossCras
+K5980942cce	μοὐ	ἐ	μου			morpheus:src/anal/checkcrasis.c#PossCras
+K33ed61c3ed	οὑ	ἐ	ὅ			morpheus:src/anal/checkcrasis.c#PossCras
+K1a11b85d63	οὑ	ὀ	ὁ	masc/fem nom sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K38160f1c7d	οὑ	ἑ	ὁ	masc/fem nom sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K3ac988f2af	οὑ	ὑ	ὁ	masc/fem nom sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K1fb3175933	θὤ	ὅ	τά	neut nom/acc/voc pl		morpheus:src/anal/checkcrasis.c#PossCras
+Kf46ed0df77	ποττώσ	τώσ	ποτί		doric	morpheus:src/anal/checkcrasis.c#PossCras
+Kc3f53ac0c5	τᾄ	αἴ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K27bb4f9c47	τἆ	ἄ	τά	neut nom/acc/voc pl		morpheus:src/anal/checkcrasis.c#PossCras
+K079d7f60b1	τἀ	ἀ	τά	neut nom/acc/voc pl		morpheus:src/anal/checkcrasis.c#PossCras
+K75d4066f43	τἀ	ἀ	τοῦ	masc/neut gen/dat sg		morpheus:src/anal/checkcrasis.c#PossCras
+K506bc19bca	τἀ	ἀ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+Kc21f72c60c	τἄ	Ἄ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K44d77d1c5c	τἀ	ἐ	τά	neut nom/acc/voc pl		morpheus:src/anal/checkcrasis.c#PossCras
+K6a17eae752	τἠ	ἐ	τῇ			morpheus:src/anal/checkcrasis.c#PossCras
+K4700f1786e	ταὐ	αὐ	τοῦ	masc/neut gen/dat sg		morpheus:src/anal/checkcrasis.c#PossCras
+K6a7db8cba1	ταὐ	αὐ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K1b425381fb	τύχἀγαθῇ	ἀγαθῇ	τύχῃ			morpheus:src/anal/checkcrasis.c#PossCras
+Kf16bab8417	τύχἀγαθῃ	ἀγαθῇ	τύχῃ			morpheus:src/anal/checkcrasis.c#PossCras
+Kc5b7a05adb	τὠ	Ἀ	τοῦ	masc/neut gen/dat sg		morpheus:src/anal/checkcrasis.c#PossCras
+K4daf075a2e	τὠ	ἀ	τοῦ	masc/neut gen/dat sg		morpheus:src/anal/checkcrasis.c#PossCras
+K3182d55fb4	τὦ	ἄ	τοί		doric	morpheus:src/anal/checkcrasis.c#PossCras
+K8ad4db2704	τὠ	ὠ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+Ke531bcf5bd	τὠ	ἡ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+Kf8a851f045	τὠ	ὀ	τῷ			morpheus:src/anal/checkcrasis.c#PossCras
+Kbeb8f90b88	σοὐ	ὁ	σου			morpheus:src/anal/checkcrasis.c#PossCras
+K1e25f5559d	σοὐ	ἑ	σου			morpheus:src/anal/checkcrasis.c#PossCras
+Kf355e6c2a9	σοὐ	ἐ	σου			morpheus:src/anal/checkcrasis.c#PossCras
+K140586976d	τοὐ	ὀ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+Kbedd6a958b	τοὐ	ἐ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+Kb39358b087	τοὐ	ἐ	τοῦ	masc/neut gen/dat sg		morpheus:src/anal/checkcrasis.c#PossCras
+Kd6cfc98d17	τοὖ	ἔ	τοῦ	masc/neut gen/dat sg		morpheus:src/anal/checkcrasis.c#PossCras
+K3f3cca6490	τοὖ	ὄ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K24948248ae	τὠ	ἐ	τῷ			morpheus:src/anal/checkcrasis.c#PossCras
+K4c9d06cf71	τοὐ	οὐ	τοῦ	masc/neut gen/dat sg		morpheus:src/anal/checkcrasis.c#PossCras
+Ka345f39996	τοὐ	ἑ	τό	neut nom/acc/voc sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K88e9cb823c	τὠυ	αὐ	τά	neut nom/acc/voc pl	ionic	morpheus:src/anal/checkcrasis.c#PossCras
+Kc5729d4ac0	τὠυ	αὐ	τό	neut nom/acc/voc sg/pl	ionic	morpheus:src/anal/checkcrasis.c#PossCras
+K8c7ce65f13	τὠυ	αὐ	τοῦ	masc/neut gen/dat sg	ionic	morpheus:src/anal/checkcrasis.c#PossCras
+K5dcb62585f	τωὐ	αὐ	τά	neut nom/acc/voc pl	ionic	morpheus:src/anal/checkcrasis.c#PossCras
+K335f8ee06e	τωὐ	αὐ	τό	neut nom/acc/voc sg/pl	ionic	morpheus:src/anal/checkcrasis.c#PossCras
+K070cd7536b	τωὐ	αὐ	τοῦ	masc/neut gen/dat sg	ionic	morpheus:src/anal/checkcrasis.c#PossCras
+K2a5501f28d	τὠ	ἀ	τό	neut nom/acc/voc sg/pl	ionic	morpheus:src/anal/checkcrasis.c#PossCras
+K0477b331a6	τὠ	ἀ	τοί		doric	morpheus:src/anal/checkcrasis.c#PossCras
+K7224fcf80a	οὑ	ἐ	ὁ	masc/fem nom sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+K1b4668d267	προὐ	προε				morpheus:src/anal/checkcrasis.c#PossCras
+K1ff95b5f6d	συμπρου	συμπροε				morpheus:src/anal/checkcrasis.c#PossCras
+Kd4180075e2	ξυμπρου	ξυμπροε				morpheus:src/anal/checkcrasis.c#PossCras
+Kcd76d8bd52	ἀντιπρου	ἀντιπροε				morpheus:src/anal/checkcrasis.c#PossCras
+Kd5453df331	πρου	προε				morpheus:src/anal/checkcrasis.c#PossCras
+K812e3735af	πρου	προο				morpheus:src/anal/checkcrasis.c#PossCras
+Kb5966f08e9	πρωυ	προαυ				morpheus:src/anal/checkcrasis.c#PossCras
+K207cd63508	ἐγὦι	οἶ	ἐγώ			morpheus:src/anal/checkcrasis.c#PossCras
+K7e37ffe6f3	ἐγᾦ	οἶ	ἐγώ			morpheus:src/anal/checkcrasis.c#PossCras
+Ke2f4fb578c	ἐγῷ	οἶ	ἐγώ			morpheus:src/anal/checkcrasis.c#PossCras
+Kb5cfcd720a	ἐμοὐ	ἐ	ἐμοι			morpheus:src/anal/checkcrasis.c#PossCras
+Kebc410b468	κἠ	ἐ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K0d64c0e2aa	χἠ	ἡ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K43b0be9632	χἡ	ἡ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+Kc9a1ba8dee	χἀ	ἁ	καί		doric	morpheus:src/anal/checkcrasis.c#PossCras
+K813f0a134d	χἀ	ἑ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K804410bfb6	χαἰ	αἱ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K3ecbe6018d	χοἰ	οἱ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+Kd1dfd42f9e	χαὐ	αὑ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+Kedeff405b2	χοὐ	οὑ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+Kd6016f3111	χὐ	ὑ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+Kebc8df887c	χὠ	ὁ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K8087d2c34d	χὡ	ὁ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+Kefae198252	χὠ	ὡ	καί			morpheus:src/anal/checkcrasis.c#PossCras
+K31007e1555	ὡν	ἀν	ὁ	masc/fem nom sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+Kdcf1e8882b	ὥν	ἄν	οἱ			morpheus:src/anal/checkcrasis.c#PossCras
+K3d58418a6f	ὡυ	αὐ	ὁ	masc/fem nom sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+Ke1ad971342	ωὐ	αὐ	ὁ	masc/fem nom sg/pl		morpheus:src/anal/checkcrasis.c#PossCras
+Kef72b25aad	ὡυ	αὐ	οἱ			morpheus:src/anal/checkcrasis.c#PossCras
+K45d7060675	ὦγαθε	ἀγαθέ	ὦ			morpheus:src/anal/checkcrasis.c#PossCras
+Kfe385d1781	ὦ	ἄ	ὦ			morpheus:src/anal/checkcrasis.c#PossCras
+K2adab1fafe	ᾠ	οἰ	ὦ			morpheus:src/anal/checkcrasis.c#PossCras
+K3a39f6642f	ὦ	ὄ	ὦ			morpheus:src/anal/checkcrasis.c#PossCras
+K468bf1fc5f	ὠ	ἀ	ὦ			morpheus:src/anal/checkcrasis.c#PossCras
+Ke627f20852	ὧ	ἄ	οἱ			morpheus:src/anal/checkcrasis.c#PossCras
+K6989f12afb	ὤ	ἄ	ὦ			morpheus:src/anal/checkcrasis.c#PossCras
