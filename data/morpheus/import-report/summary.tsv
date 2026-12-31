@@ -1,0 +1,32 @@
+group	item	count
+imported	augments	61
+imported	classes	88
+imported	compounds	7053
+imported	crasis	126
+imported	derivations	157
+imported	duplicate rows dropped	42
+imported	endings	4921
+imported	forms	7460
+imported	preverbs	18
+imported	roots	19546
+imported	stems	103162
+skipped	compound whose base verb is absent	69
+skipped	compound without a preverb	49
+skipped	derivation root without a pattern	2
+skipped	derivation suffix starting with iota subscript	2
+skipped	malformed entry	3
+skipped	nominal derivation from verb roots	70
+skipped	nominal stem in the verb index	285
+skipped	non-Greek or malformed lemma	58
+skipped	preverb variant not supported	34
+skipped	unknown class	63
+skipped	unreadable crasis rule	1
+skipped	unreadable form	4
+skipped	unsupported preverb in compound	9
+skipped	verb stem in the nominal index	1
+lsj	ambiguous	906
+lsj	exact	78868
+lsj	unaccented	3115
+lsj	unlinked	17348
+deferred	classes	116
+deferred	entries	29420

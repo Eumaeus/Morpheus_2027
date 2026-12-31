@@ -1,0 +1,19 @@
+id	form	variant	variant_flag	variant_dialects	outer_augment	source
+ἀμφι	ἀμφί				1	morpheus:rule_files/raw_preverbs.table
+ἀνα	ἀνά				1	morpheus:rule_files/raw_preverbs.table
+ἀντι	ἀντί				1	morpheus:rule_files/raw_preverbs.table
+ἀπο	ἀπό				1	morpheus:rule_files/raw_preverbs.table
+δια	διά					morpheus:rule_files/raw_preverbs.table
+εἰς	εἰς	ἐς	ἐσ_for_εἰσ			morpheus:rule_files/raw_preverbs.table
+ἐκ	ἐκ					morpheus:rule_files/raw_preverbs.table
+ἐν	ἐν					morpheus:rule_files/raw_preverbs.table
+ἐπι	ἐπί					morpheus:rule_files/raw_preverbs.table
+κατα	κατά					morpheus:rule_files/raw_preverbs.table
+μετα	μετά				1	morpheus:rule_files/raw_preverbs.table
+παρα	παρά				1	morpheus:rule_files/raw_preverbs.table
+περι	περί					morpheus:rule_files/raw_preverbs.table
+προ	πρό					morpheus:rule_files/raw_preverbs.table
+προς	πρός					morpheus:rule_files/raw_preverbs.table
+συν	σύν	ξύν	ξυν_for_συν			morpheus:rule_files/raw_preverbs.table
+ὑπερ	ὑπέρ					morpheus:rule_files/raw_preverbs.table
+ὑπο	ὑπό					morpheus:rule_files/raw_preverbs.table

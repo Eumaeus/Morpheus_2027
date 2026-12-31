@@ -1,0 +1,62 @@
+id	kind	from	to	dialects	exclusive	source
+Abe6c8d5e60	temporal	αἰ	ᾐ			morpheus:src/morphlib/augment.c#TempAugments
+A2ddea78ebf	temporal	αἱ	ᾑ			morpheus:src/morphlib/augment.c#TempAugments
+A2176e09a18	temporal	εἰ	ᾐ			morpheus:src/morphlib/augment.c#TempAugments
+Adcebbfd986	temporal	εἱ	ᾑ			morpheus:src/morphlib/augment.c#TempAugments
+Acbcbf80ad8	temporal	οἰ	ᾠ			morpheus:src/morphlib/augment.c#TempAugments
+A1cebc0b732	temporal	οἱ	ᾡ			morpheus:src/morphlib/augment.c#TempAugments
+A89c02d611e	temporal	αἰ	ἠι			morpheus:src/morphlib/augment.c#TempAugments
+Ac493f1fc31	temporal	αἱ	ἡι			morpheus:src/morphlib/augment.c#TempAugments
+Aaf530af51d	temporal	εἰ	ἠι			morpheus:src/morphlib/augment.c#TempAugments
+A3d31adb0ce	temporal	εἱ	ἡι			morpheus:src/morphlib/augment.c#TempAugments
+A9c64362052	temporal	αὐ	ηὐ			morpheus:src/morphlib/augment.c#TempAugments
+A1322b5deb3	temporal	αὑ	ηὑ			morpheus:src/morphlib/augment.c#TempAugments
+A0b22f1416a	temporal	αὐ	αὐ	doric		morpheus:src/morphlib/augment.c#TempAugments
+A75e43f841a	temporal	αὑ	αὑ	doric		morpheus:src/morphlib/augment.c#TempAugments
+A6f65979528	temporal	εὐ	ηὐ			morpheus:src/morphlib/augment.c#TempAugments
+Adcc7c250be	temporal	εὑ	ηὑ			morpheus:src/morphlib/augment.c#TempAugments
+A45a2bd4699	temporal	ἐε	ἐε	epic	1	morpheus:src/morphlib/augment.c#TempAugments
+Ab3d2d7338d	temporal	ἑε	ἑε	epic	1	morpheus:src/morphlib/augment.c#TempAugments
+Af2a7b93ae6	temporal	ἀ	ἠ	attic epic ionic		morpheus:src/morphlib/augment.c#TempAugments
+Ac96e844014	temporal	ἁ	ἡ	attic epic ionic		morpheus:src/morphlib/augment.c#TempAugments
+A95bc94b364	temporal	ἀ	ᾱ̓	doric aeolic		morpheus:src/morphlib/augment.c#TempAugments
+Ac562efec03	temporal	ἁ	ᾱ̔	doric aeolic		morpheus:src/morphlib/augment.c#TempAugments
+A06d6dd7dcb	temporal	ἐ	ἠ			morpheus:src/morphlib/augment.c#TempAugments
+A2896c386cd	temporal	ἑ	ἡ			morpheus:src/morphlib/augment.c#TempAugments
+A44a37f8c96	temporal	ἡ	ἡ			morpheus:src/morphlib/augment.c#TempAugments
+A7677604fc7	temporal	ἠ	ἠ			morpheus:src/morphlib/augment.c#TempAugments
+Aeec1dcb8ac	temporal	ἱ	ῑ̔			morpheus:src/morphlib/augment.c#TempAugments
+Af4d364aa89	temporal	ἰ	ῑ̓			morpheus:src/morphlib/augment.c#TempAugments
+A16666453f0	temporal	ὀ	ὠ			morpheus:src/morphlib/augment.c#TempAugments
+A5dea870195	temporal	ὁ	ὡ			morpheus:src/morphlib/augment.c#TempAugments
+A73876ebcff	temporal	ὠ	ὠ			morpheus:src/morphlib/augment.c#TempAugments
+Af6c909def4	temporal	ὡ	ὡ			morpheus:src/morphlib/augment.c#TempAugments
+A8b7127cde2	temporal	ὐ	ῡ̓			morpheus:src/morphlib/augment.c#TempAugments
+A4c71197ca3	temporal	ὑ	ῡ̔			morpheus:src/morphlib/augment.c#TempAugments
+A79efae3c07	temporal	οὐ	οὐ			morpheus:src/morphlib/augment.c#TempAugments
+Aeafa2a92e7	temporal	οὑ	οὑ			morpheus:src/morphlib/augment.c#TempAugments
+Aeb06a6bf9f	syllabic	ἰ	εἰ			morpheus:src/morphlib/augment.c#SyllAugments
+A88c95e5d56	syllabic	ἱ	εἱ			morpheus:src/morphlib/augment.c#SyllAugments
+Afab0183931	syllabic	ἰ	ἐι			morpheus:src/morphlib/augment.c#SyllAugments
+A93190c6fa4	syllabic	ἱ	ἑι			morpheus:src/morphlib/augment.c#SyllAugments
+A8093c5074a	syllabic	οἰω	οἰω			morpheus:src/morphlib/augment.c#SyllAugments
+Af9f5781dd6	syllabic	ἐοι	ἐῳ		1	morpheus:src/morphlib/augment.c#SyllAugments
+A2882b5e3a2	syllabic	ἑοι	ἑῳ		1	morpheus:src/morphlib/augment.c#SyllAugments
+A3a46aca933	syllabic	οἰ	ἐῳ			morpheus:src/morphlib/augment.c#SyllAugments
+Ad2c40c1be4	syllabic	οἱ	ἑῳ			morpheus:src/morphlib/augment.c#SyllAugments
+A59cfb75445	syllabic	εἱ	εἱ			morpheus:src/morphlib/augment.c#SyllAugments
+Ade200461a9	syllabic	εἰ	εἰ			morpheus:src/morphlib/augment.c#SyllAugments
+A89dd2f0bfa	syllabic	ἐ	εἰ			morpheus:src/morphlib/augment.c#SyllAugments
+A5945ffe2bd	syllabic	ἑ	εἱ			morpheus:src/morphlib/augment.c#SyllAugments
+A8d9b30efff	syllabic	ἀ	ἐα			morpheus:src/morphlib/augment.c#SyllAugments
+A448e42d258	syllabic	ἁ	ἑα			morpheus:src/morphlib/augment.c#SyllAugments
+A0c67d7b98f	syllabic	ἠ	ἐη			morpheus:src/morphlib/augment.c#SyllAugments
+Ac324250390	syllabic	ἡ	ἑη			morpheus:src/morphlib/augment.c#SyllAugments
+Afbc8a36caa	syllabic	ὠ	ἐω			morpheus:src/morphlib/augment.c#SyllAugments
+A0feee5f2b0	syllabic	ὡ	ἑω			morpheus:src/morphlib/augment.c#SyllAugments
+A8c2d6ed142	syllabic	ὀ	ἐω			morpheus:src/morphlib/augment.c#SyllAugments
+Ada42b7e676	syllabic	ὁ	ἑω			morpheus:src/morphlib/augment.c#SyllAugments
+Af668ce3037	syllabic	εὐ	εὐ			morpheus:src/morphlib/augment.c#SyllAugments
+A9149364644	syllabic	εὑ	εὑ			morpheus:src/morphlib/augment.c#SyllAugments
+A0f95e2f9b5	syllabic	οὐ	ἐου			morpheus:src/morphlib/augment.c#SyllAugments
+A08e7eee6c5	syllabic	οὑ	ἑου			morpheus:src/morphlib/augment.c#SyllAugments

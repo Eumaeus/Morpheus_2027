@@ -1,0 +1,651 @@
+reason	detail	source	record
+preverb variant not supported	uper_to_upeir poetic	morpheus:rule_files/raw_preverbs.table	upeir  u(pe/r  uper_to_upeir poetic 
+preverb variant not supported	aeolic	morpheus:rule_files/raw_preverbs.table	u)pa u)pa/ aeolic
+preverb variant not supported	uper_to_upeir poetic	morpheus:rule_files/raw_preverbs.table	u(peir  u(pe/r    uper_to_upeir poetic
+preverb variant not supported	upo_to_upai raw_preverb poetic	morpheus:rule_files/raw_preverbs.table	u(pai u(po/ upo_to_upai raw_preverb poetic
+preverb variant not supported	apocope poetic	morpheus:rule_files/raw_preverbs.table	u(b  u(po/  apocope poetic
+preverb variant not supported	doric epic pros_to_proti	morpheus:rule_files/raw_preverbs.table	proti  pro/s  doric epic pros_to_proti
+preverb variant not supported	doric epic pros_to_proti	morpheus:rule_files/raw_preverbs.table	prot  pro/s  doric epic pros_to_proti elide_preverb
+preverb variant not supported	doric epic pros_to_poti	morpheus:rule_files/raw_preverbs.table	poti  pro/s  doric epic pros_to_poti
+preverb variant not supported	doric epic pros_to_poti	morpheus:rule_files/raw_preverbs.table	pot  pro/s  doric epic pros_to_poti
+preverb variant not supported	poetic	morpheus:rule_files/raw_preverbs.table	per  peri/  elide_preverb poetic
+preverb variant not supported	doric aeolic meta_to_peda	morpheus:rule_files/raw_preverbs.table	peda meta/ doric aeolic meta_to_peda
+preverb variant not supported	doric aeolic meta_to_peda	morpheus:rule_files/raw_preverbs.table	ped  meta/ doric aeolic meta_to_peda
+preverb variant not supported	para_to_parai poetic	morpheus:rule_files/raw_preverbs.table	parai para/ para_to_parai poetic
+preverb variant not supported	apocope poetic	morpheus:rule_files/raw_preverbs.table	kar kata/ apocope poetic
+preverb variant not supported	apocope poetic	morpheus:rule_files/raw_preverbs.table	kap  kata/  apocope poetic
+preverb variant not supported	apocope poetic	morpheus:rule_files/raw_preverbs.table	kan kata/ apocope poetic
+preverb variant not supported	apocope poetic	morpheus:rule_files/raw_preverbs.table	kal kata/ apocope poetic
+preverb variant not supported	apocope poetic	morpheus:rule_files/raw_preverbs.table	kak kata/ apocope poetic
+preverb variant not supported	apocope poetic	morpheus:rule_files/raw_preverbs.table	kad kata/ apocope poetic
+preverb variant not supported	apocope poetic	morpheus:rule_files/raw_preverbs.table	kab  kata/  apocope poetic
+preverb variant not supported	apocope poetic	morpheus:rule_files/raw_preverbs.table	ka kata/ apocope poetic
+preverb variant not supported	dissimilation	morpheus:rule_files/raw_preverbs.table	h)mpi  a)mfi/  dissimilation prevb_augment 
+preverb variant not supported	dissimilation	morpheus:rule_files/raw_preverbs.table	h)mp  a)mfi/  dissimilation prevb_augment 
+preverb variant not supported	poetic iota_intens	morpheus:rule_files/raw_preverbs.table	eni  e)n  poetic iota_intens
+preverb variant not supported	poetic en_to_eni	morpheus:rule_files/raw_preverbs.table	e)ni  e)n  poetic  en_to_eni
+preverb variant not supported	dissimilation	morpheus:rule_files/raw_preverbs.table	ampi  a)mfi/  dissimilation 
+preverb variant not supported	dissimilation	morpheus:rule_files/raw_preverbs.table	amp  a)mfi/  dissimilation elide_preverb
+preverb variant not supported	apocope poetic	morpheus:rule_files/raw_preverbs.table	am  a)na/  apocope poetic
+preverb variant not supported	apocope poetic	morpheus:rule_files/raw_preverbs.table	ag  a)na/  apocope poetic
+preverb variant not supported	dissimilation	morpheus:rule_files/raw_preverbs.table	a)mpi  a)mfi/  dissimilation
+preverb variant not supported	dissimilation	morpheus:rule_files/raw_preverbs.table	a)mp  a)mfi/  dissimilation elide_preverb
+preverb variant not supported	apocope poetic	morpheus:rule_files/raw_preverbs.table	a)m  a)na/  apocope poetic
+preverb variant not supported	apocope poetic	morpheus:rule_files/raw_preverbs.table	a)l a)na/ apocope poetic
+preverb variant not supported	apocope poetic	morpheus:rule_files/raw_preverbs.table	a)g  a)na/  apocope poetic
+unreadable crasis rule	*E)	morpheus:src/anal/checkcrasis.c#PossCras	"kh)",  "E)", "kai/",  (Dialect)0
+unreadable form	*)	morpheus:steminds/nomind:965	*) :*)/is:is_idos:fem
+non-Greek or malformed lemma	*Alphenus-pl	morpheus:steminds/nomind:1505	*)alfhn :*Alphenus-pl:os_ou:masc:dual:stem_acc:pers_name
+non-Greek or malformed lemma	*Alphenus-pl	morpheus:steminds/nomind:1505	*)alfhn :*Alphenus-pl:os_ou:masc:pl:stem_acc
+non-Greek or malformed lemma	*Alphenus	morpheus:steminds/nomind:1505	*)alfhn :*Alphenus:os_ou:masc:sg:stem_acc:pers_name
+unknown class	masc	morpheus:steminds/nomind:1685	*)ameino :*)ameinokle/os:masc:suff_acc
+unknown class	masc	morpheus:steminds/nomind:1813	*)ampelid :*)ampeli/dhs-pl:masc:dual:pers_name
+unknown class	masc	morpheus:steminds/nomind:1813	*)ampelid :*)ampeli/dhs-pl:masc:pl
+unknown class	masc	morpheus:steminds/nomind:1813	*)ampelid :*)ampeli/dhs:masc:sg:pers_name
+non-Greek or malformed lemma	*)anqe-mou/dios	morpheus:steminds/nomind:1997	*)anqemoudi :*)anqe-mou/dios:os_ou:masc
+non-Greek or malformed lemma	*)antaio-poli/ths	morpheus:steminds/nomind:2023	*)antaiopolit :*)antaio-poli/ths:hs_ou:masc
+non-Greek or malformed lemma	*)eg-ga/dda	morpheus:steminds/nomind:3093	*)eggadd :*)eg-ga/dda:a_hs:fem
+non-Greek or malformed lemma	Mount-Oneum	morpheus:steminds/nomind:4228	*)onei :Mount-Oneum:os_ou:neut
+unknown class	fem	morpheus:steminds/nomind:4283	*)oresqa :*)/oresqas:fem:stem_acc
+non-Greek or malformed lemma	**ition	morpheus:steminds/nomind:4481	**iti :**ition:os_ou:neut
+non-Greek or malformed lemma	*ai*)qlopi/s	morpheus:steminds/nomind:4693	*ai*)qlop :*ai*)qlopi/s:is_idos:fem:suff_acc
+non-Greek or malformed lemma	Da&iuml;thus-pl	morpheus:steminds/nomind:5581	*daiq *dai+q:Da&iuml;thus-pl:os_ou:masc:dual:pers_name
+non-Greek or malformed lemma	Da&iuml;thus-pl	morpheus:steminds/nomind:5581	*daiq *dai+q:Da&iuml;thus-pl:os_ou:masc:pl
+non-Greek or malformed lemma	Da&iuml;thus	morpheus:steminds/nomind:5581	*daiq *dai+q:Da&iuml;thus:os_ou:masc:sg:pers_name
+non-Greek or malformed lemma	Eualas-(Evalas)	morpheus:steminds/nomind:6323	*eu)al :Eualas-(Evalas):hs_ou:masc
+non-Greek or malformed lemma	*eu]kratidi/a	morpheus:steminds/nomind:6599	*eu]kratidi :*eu]kratidi/a:a_hs:fem
+non-Greek or malformed lemma	*flu[eu/s	morpheus:steminds/nomind:7007	*flu[ :*flu[eu/s:eus_ews:masc:suff_acc
+unknown class	masc	morpheus:steminds/nomind:7120	*frun *fru_n:*fru=nis-pl:masc:dual:pers_name
+unknown class	masc	morpheus:steminds/nomind:7120	*frun *fru_n:*fru=nis-pl:masc:pl
+unknown class	masc	morpheus:steminds/nomind:7120	*frun *fru_n:*fru=nis:masc:sg:pers_name
+unknown class	masc	morpheus:steminds/nomind:7445	*glis :*glisa=s:masc:geog_name
+non-Greek or malformed lemma	*kaip/.wnos	morpheus:steminds/nomind:7674	*kaip.wn :*kaip/.wnos:os_ou:masc
+malformed entry	nomind	morpheus:steminds/nomind:8172	*keios *kei=os:*ke/ws
+non-Greek or malformed lemma	*ko-lossaeu/s	morpheus:steminds/nomind:8635	*kolossa :*ko-lossaeu/s:eus_ews:masc:suff_acc
+non-Greek or malformed lemma	*maia-tai	morpheus:steminds/nomind:10073	*maiat :*maia-tai:h_hs:fem:pl
+non-Greek or malformed lemma	*p*r*w*t*y*t*o*c-pl	morpheus:steminds/nomind:11864	*p*r*w*t*y*t*o* :*p*r*w*t*y*t*o*c-pl:c_kos:masc:dual:pers_name:ant_acc
+non-Greek or malformed lemma	*p*r*w*t*y*t*o*c-pl	morpheus:steminds/nomind:11864	*p*r*w*t*y*t*o* :*p*r*w*t*y*t*o*c-pl:c_kos:masc:pl:ant_acc
+non-Greek or malformed lemma	*p*r*w*t*y*t*o*c	morpheus:steminds/nomind:11864	*p*r*w*t*y*t*o* :*p*r*w*t*y*t*o*c:c_kos:masc:sg:pers_name:ant_acc
+unknown class	masc	morpheus:steminds/nomind:12950	*poulx :Pulcher-pl:masc:dual:pers_name
+unknown class	masc	morpheus:steminds/nomind:12950	*poulx :Pulcher-pl:masc:pl
+unknown class	masc	morpheus:steminds/nomind:12950	*poulx :Pulcher:masc:sg:pers_name
+unknown class	masc	morpheus:steminds/nomind:13634	*qumoxar :*qumoxa/rhs-pl:masc:dual:pers_name
+unknown class	masc	morpheus:steminds/nomind:13634	*qumoxar :*qumoxa/rhs-pl:masc:pl
+unknown class	masc	morpheus:steminds/nomind:13634	*qumoxar :*qumoxa/rhs:masc:sg:pers_name
+non-Greek or malformed lemma	*sab&gt;o/koi	morpheus:steminds/nomind:13668	*sab&gt;ok :*sab&gt;o/koi:os_ou:masc:pl
+unknown class	masc	morpheus:steminds/nomind:14068	*seouhr :*seouh=ros-pl:masc:dual:stem_acc:pers_name
+unknown class	masc	morpheus:steminds/nomind:14068	*seouhr :*seouh=ros-pl:masc:pl:stem_acc
+unknown class	masc	morpheus:steminds/nomind:14068	*seouhr :*seouh=ros:masc:sg:stem_acc:pers_name
+unknown class	masc	morpheus:steminds/nomind:14259	*sill :*si/llwn-pl:masc:dual:pers_name
+unknown class	masc	morpheus:steminds/nomind:14259	*sill :*si/llwn-pl:masc:pl
+unknown class	masc	morpheus:steminds/nomind:14259	*sill :*si/llwn:masc:sg:pers_name
+malformed entry	nomind	morpheus:steminds/nomind:14379	*skelmi :*ske/lmios
+non-Greek or malformed lemma	*t*e*x*n*h-pl	morpheus:steminds/nomind:14957	*t*e*x*n* :*t*e*x*n*h-pl:h_hs:fem:dual:pers_name
+non-Greek or malformed lemma	*t*e*x*n*h-pl	morpheus:steminds/nomind:14957	*t*e*x*n* :*t*e*x*n*h-pl:h_hs:fem:pl
+non-Greek or malformed lemma	*t*e*x*n*h	morpheus:steminds/nomind:14957	*t*e*x*n* :*t*e*x*n*h:h_hs:fem:sg:pers_name
+unknown class	masc	morpheus:steminds/nomind:15203	*tell :*te/llis:masc
+unknown class	masc	morpheus:steminds/nomind:15787	*tuf :*tufw=n-pl:masc:dual:pers_name
+unknown class	masc	morpheus:steminds/nomind:15787	*tuf :*tufw=n-pl:masc:pl
+unknown class	masc	morpheus:steminds/nomind:15787	*tuf :*tufw=n:masc:sg:pers_name
+unreadable form	a(pa/nth,|	morpheus:steminds/nomind:16671	a(panth,| a(pa/nth,|:a(pa/nth|:adverb
+non-Greek or malformed lemma	ou)d'e)/ti	morpheus:steminds/nomind:19696	ou)d'e)ti ou)d'e)/ti:ou)d'e)/ti:adverb
+non-Greek or malformed lemma	pote/rwqi;	morpheus:steminds/nomind:20283	poterwqi; pote/rwqi;:pote/rwqi;:adverb
+non-Greek or malformed lemma		morpheus:steminds/nomind:21729	a(lei ::le:a(liei/a:h_hs:fem:stem_acc
+non-Greek or malformed lemma	a)filoka&lt;loka&gt;gaqi/a	morpheus:steminds/nomind:22956	a)filoka&lt;loka&gt;gaqi :a)filoka&lt;loka&gt;gaqi/a:h_hs:fem
+unknown class	masc	morpheus:steminds/nomind:23394	a)glao :a)glao/pais:masc
+non-Greek or malformed lemma	a)gna&lt;m&gt;ptopo/lemos	morpheus:steminds/nomind:23433	a)gna&lt;m&gt;ptopolem :a)gna&lt;m&gt;ptopo/lemos:os_on
+non-Greek or malformed lemma	a)kri&lt;d&gt;w/dhs	morpheus:steminds/nomind:24194	a)kri&lt;d&gt;wd :a)kri&lt;d&gt;w/dhs:hs_es:stem_acc
+unknown class	fem	morpheus:steminds/nomind:24455	a)lalu :a)la/lugc:fem:ant_acc
+unknown class	fem	morpheus:steminds/nomind:24975	a)maru :a)ma/rugc:fem:ant_acc
+unknown class	masc	morpheus:steminds/nomind:26550	a)ndrosfi :a)/ndrosfigc:masc:ant_acc
+non-Greek or malformed lemma	a)r&lt;r&gt;u/sios	morpheus:steminds/nomind:29886	a)r&lt;r&gt;usi :a)r&lt;r&gt;u/sios:os_on
+non-Greek or malformed lemma	a)spi/&lt;n&gt;qion	morpheus:steminds/nomind:30942	a)spi&lt;n&gt;qi :a)spi/&lt;n&gt;qion:os_ou:neut
+unknown class	fem	morpheus:steminds/nomind:31081	a)stli :a)/stligc:fem
+non-Greek or malformed lemma	a)to/ru&lt;nh&gt;tos	morpheus:steminds/nomind:31491	a)toru&lt;nh&gt;t :a)to/ru&lt;nh&gt;tos:os_on
+non-Greek or malformed lemma	ba/fis&lt;s&gt;a	morpheus:steminds/nomind:32833	bafis&lt;s&gt; :ba/fis&lt;s&gt;a:a_hs:fem
+unknown class	masc	morpheus:steminds/nomind:33038	baqusmhri :baqusmh=rigc:masc:ant_acc
+unknown class	masc	morpheus:steminds/nomind:33039	baqusphlu :baqusph=lugc:masc:ant_acc
+unknown class	masc	morpheus:steminds/nomind:33296	bdellolaru :bdellola/rugc:masc:ant_acc
+non-Greek or malformed lemma	doruce&lt;i=&gt;on	morpheus:steminds/nomind:37191	doruce&lt;i&gt; doruce&lt;i_&gt;:doruce&lt;i=&gt;on:os_ou:neut:stem_acc
+non-Greek or malformed lemma	dusdiagnw&lt;s&gt;tiko/s	morpheus:steminds/nomind:37678	dusdiagnw&lt;s&gt;tik :dusdiagnw&lt;s&gt;tiko/s:os_h_on:suff_acc
+non-Greek or malformed lemma	dwdekamn&lt;a&gt;iai=os	morpheus:steminds/nomind:38473	dwdekamn&lt;a&gt;iai :dwdekamn&lt;a&gt;iai=os:os_h_on
+non-Greek or malformed lemma	e)nn&lt;e&gt;a/steros	morpheus:steminds/nomind:41758	e)nn&lt;e&gt;aster :e)nn&lt;e&gt;a/steros:os_on
+non-Greek or malformed lemma	e)pe/ne&lt;g&gt;cis	morpheus:steminds/nomind:42463	e)pene&lt;g&gt;c :e)pe/ne&lt;g&gt;cis:is_ews:fem
+verb stem in the nominal index	w_stem	morpheus:steminds/nomind:44213	e)rinu :e)rinu/w:w_stem
+unknown class	masc	morpheus:steminds/nomind:44246	e)risalpi :e)risa/lpigc:masc:ant_acc
+unknown class	masc	morpheus:steminds/nomind:44540	e)usmhri :e)usmh=rigc:masc:ant_acc
+non-Greek or malformed lemma	eu)stei/l&lt;e&gt;os	morpheus:steminds/nomind:46524	eu)steil&lt;e&gt; :eu)stei/l&lt;e&gt;os:os_on
+unknown class	masc	morpheus:steminds/nomind:46793	eusews eus_ews:eu/s:masc:suff_acc
+unknown class	fem	morpheus:steminds/nomind:47053	fausi :fau=sigc:fem
+unknown class	masc	morpheus:steminds/nomind:47406	filobou :filobou/pais:masc
+unknown class	fem	morpheus:steminds/nomind:48755	fwti :fw=tigc:fem
+unknown class	masc	morpheus:steminds/nomind:49912	h(dufaru :h(dufa/rugc:masc:ant_acc
+non-Greek or malformed lemma	h(mipe/&lt;pe&gt;iros	morpheus:steminds/nomind:50277	h(mipe&lt;pe&gt;ir :h(mipe/&lt;pe&gt;iros:os_on
+unknown class	fem	morpheus:steminds/nomind:51355	i)li :i)=ligc:fem
+unknown class	fem	morpheus:steminds/nomind:51888	isews is_ews:ne:fem
+non-Greek or malformed lemma	kaqarourg&lt;e&gt;i=on	morpheus:steminds/nomind:52836	kaqarourg&lt;e&gt;i kaqarourg&lt;e&gt;i_:kaqarourg&lt;e&gt;i=on:os_ou:neut:stem_acc
+non-Greek or malformed lemma	kras&lt;e&gt;i/dion	morpheus:steminds/nomind:56262	kras&lt;e&gt;idi :kras&lt;e&gt;i/dion:os_ou:neut
+non-Greek or malformed lemma	kratist&lt;e&gt;i/a	morpheus:steminds/nomind:56308	kratist&lt;e&gt;i :kratist&lt;e&gt;i/a:h_hs:fem
+non-Greek or malformed lemma	kre/m&lt;m&gt;uon	morpheus:steminds/nomind:56347	krem&lt;m&gt;u :kre/m&lt;m&gt;uon:os_ou:neut
+unknown class	fem	morpheus:steminds/nomind:57196	kusti :ku/stigc:fem
+non-Greek or malformed lemma	leuko&lt;i/&gt;kion	morpheus:steminds/nomind:58136	leuko&lt;i&gt;ki :leuko&lt;i/&gt;kion:os_ou:neut
+unknown class	masc	morpheus:steminds/nomind:60335	melirraqami :melirraqa/migc:masc:ant_acc
+unknown class	masc	morpheus:steminds/nomind:60421	mello :mello/pais:masc
+unknown class	fem	morpheus:steminds/nomind:61168	mhni :mh=nigc:fem
+unknown class	fem	morpheus:steminds/nomind:61193	mhri :mh=rigc:fem
+unknown class	masc	morpheus:steminds/nomind:64550	o)brimo :o)brimo/pais:masc
+unknown class	fem	morpheus:steminds/nomind:66059	o)stli :o)/stligc:fem
+unknown class	suff_acc	morpheus:steminds/nomind:66602	oson os_on:o/s:suff_acc
+unknown class	masc	morpheus:steminds/nomind:66603	osou os_ou:o/n:masc:suff_acc
+unknown class	masc	morpheus:steminds/nomind:66603	osou os_ou:o/s:masc:suff_acc
+non-Greek or malformed lemma	pagk&lt;l&gt;a/dia	morpheus:steminds/nomind:66795	pagk&lt;l&gt;adi :pagk&lt;l&gt;a/dia:os_ou:neut:pl
+unknown class	masc	morpheus:steminds/nomind:67629	pantofaru :pantofa/rugc:masc:ant_acc
+non-Greek or malformed lemma	parelku&lt;s&gt;th/s	morpheus:steminds/nomind:68439	parelku&lt;s&gt;t :parelku&lt;s&gt;th/s:hs_ou:masc:suff_acc
+non-Greek or malformed lemma	patakt&lt;r&gt;ora/fos	morpheus:steminds/nomind:68753	patakt&lt;r&gt;oraf :patakt&lt;r&gt;ora/fos:os_ou:masc:stem_acc
+unreadable form	plhstigc,	morpheus:steminds/nomind:70936	plhstigc, :pla/stigc:c_gos:fem:pl:ionic
+non-Greek or malformed lemma	polu&lt;po&gt;sfa/kths	morpheus:steminds/nomind:71369	polu&lt;po&gt;sfakt :polu&lt;po&gt;sfa/kths:hs_ou:masc:stem_acc
+unknown class	masc	morpheus:steminds/nomind:72033	polurraqami :polurraqa/migc:masc:ant_acc
+unknown class	masc	morpheus:steminds/nomind:72121	polustrofali :polustro/faligc:masc:ant_acc
+non-Greek or malformed lemma	prospoih&lt;si/&gt;sofos	morpheus:steminds/nomind:73830	prospoih&lt;si&gt;sof :prospoih&lt;si/&gt;sofos:os_on
+unknown class	fem	morpheus:steminds/nomind:74534	puli :pu/ligc:fem
+non-Greek or malformed lemma	qesmofulaki&lt;k&gt;o/s	morpheus:steminds/nomind:75486	qesmofulaki&lt;k&gt; :qesmofulaki&lt;k&gt;o/s:os_h_on:suff_acc
+non-Greek or malformed lemma	qua/&lt;r&gt;pac	morpheus:steminds/nomind:75944	qua&lt;r&gt;pa :qua/&lt;r&gt;pac:c_gos:masc:ant_acc
+unknown class	fem	morpheus:steminds/nomind:78487	smhri :smh=rigc:fem
+unknown class	fem	morpheus:steminds/nomind:78755	sphlu :sph=lugc:fem
+non-Greek or malformed lemma	summ&lt;e&gt;ikte/on	morpheus:steminds/nomind:80124	summ&lt;e&gt;ikt :summ&lt;e&gt;ikte/on:verb_adj2:suff_acc
+non-Greek or malformed lemma	sunaqroist&lt;ik&gt;o/s	morpheus:steminds/nomind:80421	sunaqroist&lt;ik&gt; :sunaqroist&lt;ik&gt;o/s:os_h_on:suff_acc
+unknown class	fem	morpheus:steminds/nomind:81720	taxustrofali :taxustrofa/ligc:fem:ant_acc
+unknown class	masc	morpheus:steminds/nomind:87255	xqono :xqonopais:masc
+unknown class	fem	morpheus:steminds/nomind:87793	yafi ya_fi:ya=figc:fem
+unknown class	fem	morpheus:steminds/nomind:87827	yalti :ya/ltigc:fem
+unreadable form	(	morpheus:steminds/vbind:1297	( :a(/llomai:allw:mid
+derivation root without a pattern	os_on	morpheus:steminds/vbind:3922	au)g :au)ga/zw:os_on:ew_denom:comp_only
+non-Greek or malformed lemma	e)n&lt;a&gt;qroi/zomai	morpheus:steminds/vbind:6517	e)n&lt;a&gt;qro :e)n&lt;a&gt;qroi/zomai:izw:mp
+malformed entry	vbind	morpheus:steminds/vbind:8163	ewdenom ew_denom:e/w
+derivation root without a pattern	mp	morpheus:steminds/vbind:8884	izw :i/zomai:mp
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:18157	a(lwt :a(li/skomai:os_on:o_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:18166	a(martht :a(marta/nw:os_on:anw
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:18201	a) :a)/hmi:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:18205	a)at a)a_t:a)a/w:os_on:a_stem:doric:aeolic
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:18350	a)g :a)/gw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:18350	a)g a)_g:a)/gnumi:hs_es:numi:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:18521	a)koust :a)kou/w:os_on:reg_conj
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:18579	a)ld :a)ldai/nw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:18595	a)leipt :a)lei/fw:os_on:reg_conj
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:18673	a)lq :a)/lqomai:hs_es:reg_conj:mp:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:18676	a)lt :a)/lqomai:os_on:reg_conj:mp
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:18721	a)melkt :a)me/lgw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:18855	a)mplakht :a)mplakei=n:os_on:anw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:19878	a)nust :a)nu/w:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:19879	a)nut :a)nu/w:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:20773	a)rest :a)re/skw:os_on:e_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:20809	a)rkt :a)/rxw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:20867	a)rut :a)ru/w:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21087	ai(ret :ai(re/w:os_on:e_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21139	ai)sqht :ai)sqa/nomai:os_on:anw:mid
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:21242	bak :ba/zw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21303	baskant :baskai/nw:os_on:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21306	bat :bai/nw:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21377	biot :bio/w:os_on:o_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21398	blept :ble/pw:os_on:reg_conj
+nominal stem in the verb index	s_tos	morpheus:steminds/vbind:21400	blh :ba/llw:s_tos:e_stem:masc/fem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21404	blht :ba/llw:os_on:e_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21444	boskht :bo/skw:os_on:e_stem
+nominal stem in the verb index	oos_oon	morpheus:steminds/vbind:21576	c :ce/w:oos_oon:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21583	cant :cai/nw:os_on:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21606	cest :ce/w:os_on:e_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21649	daht :da/w:os_on:e_stem:intrans
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21677	dakrut dakru_t:dakru/w:os_on:reg_conj
+nominal stem in the verb index	as_asa_an	morpheus:steminds/vbind:21681	dam :da/mnhmi:as_asa_an:nhmi:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21683	damat :dama/zw:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21701	dast :date/omai:os_on:reg_conj:mid
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21782	deikt :dei/knumi:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21791	deimant :deimai/nw:os_on:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21814	dekt :de/xomai:os_on:reg_conj:mp
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:21834	derk :de/rkomai:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21836	derkt :de/rkomai:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21848	det :de/w1:os_on:e_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21866	deyht :de/yw:os_on:e_suppl
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21869	dhkt :da/knw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21895	dhrit dhri_t:dhria/omai:os_on:reg_conj:mp:epic
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:21897	dht :de/w1:os_on:e_stem:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:22165	diant :diai/nw:os_on:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:22452	didakt :dida/skw:os_on:skw:pres_redupl
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:22725	dmht :dama/zw:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:22767	dot :di/dwmi:os_on:o_stem
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:22784	drak :de/rkomai:hs_es:reg_conj:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:22791	dran :drai/nw:hs_es:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:22800	drast dra_st:didra/skw:os_on:a_stem:doric:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:22805	drhst :didra/skw:os_on:a_stem:ionic:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:22920	dut :du/w2:os_on:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:22969	e(kt :e)/xw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:24287	e)lat :e)lau/nw:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:24299	e)legkt :e)le/gxw:os_on:reg_conj
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:24331	e)lp :e)/lpw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:24335	e)lpt :e)/lpw:os_on:reg_conj
+nominal stem in the verb index	verb_adj1	morpheus:steminds/vbind:24416	e)mmenet :e)mmenete/os:verb_adj1
+non-Greek or malformed lemma	e)n&lt;a&gt;qroi/zomai	morpheus:steminds/vbind:24508	e)n&lt;a&kt;qroiz e)n&lt;a&kt;qroi+z:e)n&lt;a&gt;qroi/zomai:w_stem:izw:mp
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:25925	e)qelht :e)qe/lw:os_on:e_suppl
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:26204	ei)k :ei)/kw:hs_es:reg_conj:syll_augment:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:26358	eu(ret :eu(ri/skw:os_on:e_stem
+unknown class	ew_denom	morpheus:steminds/vbind:26597	ewpr ew_pr:e/w:ew_denom
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:26619	fan :fai/nw:hs_es:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:26624	fant :fai/nw:os_on:ainw
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:26663	feid :fei/domai:hs_es:reg_conj:mp:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:26675	fert :fe/rw:os_on:reg_conj
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:26697	fil :file/w:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:26798	flekt :fle/gw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:26831	foibant :foiba/w:os_on:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:26872	fqart :fqei/rw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:26878	fqegkt :fqe/ggomai:os_on:reg_conj:mp
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:26902	frad :fra/zw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:26948	fu fu_:fu/w:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:26959	fukt :feu/gw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:27127	genht :gi/gnomai:os_on:e_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:27135	gerast :gerai/rw:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:27143	geust :geu/w:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:27157	ghrant :ghra/skw:os_on:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:27160	ghrat :ghra/skw:os_on:a_stem
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:27196	gluf :glu/fw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:27206	glupt :glu/fw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:27217	gnaf :kna/ptw:os_on
+nominal stem in the verb index	a_hs	morpheus:steminds/vbind:27222	gnoi :gignw/skw:a_hs:o_stem:fem
+nominal stem in the verb index	s_tos	morpheus:steminds/vbind:27224	gnw :gignw/skw:s_tos:o_stem
+nominal stem in the verb index	h_hs	morpheus:steminds/vbind:27225	gnwm :gignw/skw:h_hs:o_stem:fem
+nominal stem in the verb index	wn_on	morpheus:steminds/vbind:27225	gnwm :gignw/skw:wn_on:o_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:27237	gnwst :gignw/skw:os_on:o_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:27239	gnwt :gignw/skw:os_on:o_stem
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:27263	graf :gra/fw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:27263	graf :gra/fw:os_on:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:27468	i(drut i(dru_t:i(dru/w:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:27472	i(drwt i(_drwt:i(dro/w:os_on:o_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:27601	i)diocen :i)dio/cenos:os_on
+nominal stem in the verb index	as_asa_an	morpheus:steminds/vbind:27849	kam :ka/mnw:as_asa_an:a_stem
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:27858	kamp :ka/mptw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:27971	kar :kei/rw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:28869	keat :kea/zw:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:28989	kerast :kera/nnumi:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29047	khdest :khde/w:os_on:e_stem:comp_only:poetic
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29062	khrat :kera/nnumi:os_on:a_stem:poetic
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29118	kixht :kixa/nw:os_on:a_stem:pres_redupl
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29151	klaust :klai/w:os_on:av_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29182	klht :kale/w:os_on:e_stem
+nominal stem in the verb index	os_h_on	morpheus:steminds/vbind:29210	kmat :ka/mnw:os_h_on:a_stem:syncope
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29210	kmat kma_t:ka/mnw:os_on:a_stem:doric:aeolic:syncope
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29211	kmht :ka/mnw:os_on:a_stem:syncope
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29335	konit koni_t:koni/w:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29366	korest :kore/nnumi:os_on:e_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29367	koret :kore/nnumi:os_on:e_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29418	kraant kra_ant:krai/nw:os_on:ainw:doric
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:29424	krag :kra/zw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29438	krant :krai/nw:os_on:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29443	krat kra_t:kera/nnumi:os_on:a_stem:doric:aeolic:syncope
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29461	krekt :kre/kw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29492	krht :kera/nnumi:os_on:a_stem:syncope
+nominal stem in the verb index	wn_on	morpheus:steminds/vbind:29537	ktam kta_m:kta/omai:wn_on:a_stem:mp:doric:aeolic
+nominal stem in the verb index	wn_on	morpheus:steminds/vbind:29547	kthm :kta/omai:wn_on:a_stem:mp
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29556	ktit :kti/zw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29604	kumant ku_mant:kumai/nw:os_on:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29671	kwlut kwlu_t:kwlu/w:os_on:reg_conj
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:29692	lab :lamba/nw:hs_es:reg_conj:ionic:comp_only
+nominal stem in the verb index	verb_adj1	morpheus:steminds/vbind:29693	labht :lamba/nw:verb_adj1:anw
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:29751	lamp :la/mpw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29790	last :lanqa/nw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29790	last la_st:lanqa/nw:os_on:reg_conj:doric
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29838	leipt :lei/pw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29847	lekt :le/gw2:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29847	lekt :le/gw3:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29925	lhkt :lh/gw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29933	lhpt :lamba/nw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29941	lhst :lanqa/nw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:29941	lhst :lanqa/nw:os_on:reg_conj:ionic
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30068	lout :lou/w:os_on:reg_conj
+nominal stem in the verb index	os_ou	morpheus:steminds/vbind:30071	loutri :lou/trion:os_ou:neut
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30107	lut lu_t:lu/w:os_on:reg_conj
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:30204	maq :manqa/nw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30207	maqht :manqa/nw:os_on:anw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30267	maxet :ma/xomai:os_on:e_stem:mp:ionic
+nominal stem in the verb index	verb_adj1	morpheus:steminds/vbind:30269	maxht :ma/xomai:verb_adj1:e_stem:mp:ionic
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30293	megart :megai/rw:os_on:airw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30341	mellht :me/llw:os_on:e_suppl
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:30374	memf :me/mfomai:hs_es:reg_conj:mp:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30392	mempt :me/mfomai:os_on:reg_conj:mp
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30419	mequst :mequ/w:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30643	mhnit mhni_t:mhni/w:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30657	mhrut mhru_t:mhru/omai:os_on:reg_conj:mp
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30676	miant :miai/nw:os_on:ainw
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:30679	mig :mi/gnumi:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30691	mikt :mi/gnumi:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30733	mnast mna_st:mimnh/skw:os_on:a_stem:doric:aeolic
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30744	mnhst :mimnh/skw:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30744	mnhst :mna/omai:os_on:a_stem:mp
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30768	momfht :me/mfomai:os_on:e_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:30985	nemht :ne/mw:os_on:e_suppl
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:31408	o)nat o)na_t:o)ni/nhmi:os_on:a_stem:doric:aeolic
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:31422	o)nht :o)ni/nhmi:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:31455	o)pt :o(ra/w:os_on:reg_conj
+nominal stem in the verb index	wn_on	morpheus:steminds/vbind:31666	oi)ktirm :oi)ktei/rw:wn_on:eirw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:31672	oi)mwkt :oi)mw/zw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:31700	oi)st :fe/rw:os_on
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:31740	ou)tat :ou)ta/w:os_on:a_stem
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:31750	pag pa_g:ph/gnumi:hs_es:numi:doric:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:31786	palaist :palai/w:os_on:reg_conj
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:31845	paq :pa/sxw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:32361	patt :pate/omai:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:32367	paust :pau/w:os_on:reg_conj
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:32402	peiq :pei/qw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:32412	peist :pei/qw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:32461	pepant :pepai/nw:os_on:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:32532	perant :perai/nw:os_on:ainw
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:32929	pet :pe/tomai:hs_es:reg_conj:mp:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:32929	pet :pi/ptw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:32948	peuq :punqa/nomai:hs_es:reg_conj:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:32962	phg :ph/gnumi:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:32967	phkt :ph/gnumi:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:32978	phmant :phmai/nw:os_on:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33081	plast :pla/ssw:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33086	plat pla_t:pela/zw:os_on:a_stem:doric:aeolic
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33106	plekt :ple/kw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33113	plet :pi/mplhmi:os_on:e_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33118	pleust :ple/w:os_on:ev_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33140	plhst :pi/mplhmi:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33142	plht :pela/zw:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33142	plht :pi/mplhmi:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33152	plo :ple/w:os_on:o_stem:epic:ionic:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33164	plut :plu/nw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33169	plwt :ple/w:os_on:o_stem:epic:ionic
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33179	pneust :pne/w:os_on:ev_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33185	pno :pne/w:os_on:o_stem:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33214	poimant :poimai/nw:os_on:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33381	prat pra_t:pipra/skw:os_on:a_stem:doric:aeolic
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:33389	prep :pre/pw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:33405	prhst :prh/qw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:34904	ptaist :ptai/w:os_on:reg_conj
+nominal stem in the verb index	s_tos	morpheus:steminds/vbind:34941	ptw :pi/ptw:s_tos:o_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35010	pust :punqa/nomai:os_on:reg_conj
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:35029	qal qa_l:qhle/w:hs_es:reg_conj:doric:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:35061	qan :qnh/skw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35099	qelht :e)qe/lw:os_on:e_suppl
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35100	qelkt :qe/lgw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35136	qermant :qermai/nw:os_on:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35154	qet :ti/qhmi:os_on:e_stem
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:35163	qhg :qh/gw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	wn_on	morpheus:steminds/vbind:35175	qhm :ti/qhmi:wn_on:e_stem
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:35200	qig :qigga/nw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35202	qikt :qigga/nw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35212	qnhsim :qnh/skw:os_on:a_stem:syncope
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35237	qraust :qrau/w:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35318	qut :qu/w1:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35343	r(af :r(a/ptw:os_on:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35382	r(ekt :r(e/zw:os_on:reg_conj
+nominal stem in the verb index	h_hs	morpheus:steminds/vbind:35481	r(wm :r(w/nnumi:h_hs:o_stem:fem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35490	r(wst :r(w/nnumi:os_on:o_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35527	sant :sai/nw:os_on:ainw
+nominal stem in the verb index	os_h_on	morpheus:steminds/vbind:35565	sbest :sbe/nnumi:os_h_on:e_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35565	sbest :sbe/nnumi:os_on:e_stem
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:35568	seb :se/bw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35596	sept :se/bw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35656	shmant :shmai/nw:os_on:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35944	spart :spei/rw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35948	spast :spa/w:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:35955	speist :spe/ndw:os_on:reg_conj
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:36014	stal :ste/llw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:36027	stat :i(/sthmi:os_on:a_stem
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:36067	stemf :ste/mbw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:36080	stept :ste/fw:os_on:reg_conj
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:36090	sterg :ste/rgw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:36144	stol :ste/llw:os_on:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:36172	strab :stre/fw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:36174	straf :stre/fw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:36197	strept :stre/fw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:36222	strwt :sto/rennumi:os_on:o_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:37611	swt :sw/zw:os_on:o_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:37622	sxet :e)/xw:os_on:e_stem
+nominal stem in the verb index	wn_on	morpheus:steminds/vbind:37624	sxhm :e)/xw:wn_on:e_stem
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:37653	tak :th/kw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:37724	tegkt :te/ggw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:37740	tekmart :tekmai/romai:os_on:airw:mp
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:37775	telest :tele/w:os_on:e_stem
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:37786	ten :tei/nw:hs_es:einw:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:37837	terp :te/rpw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:37913	teukt :tugxa/nw:os_on:reg_conj
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:37918	teux :tugxa/nw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:37919	teuxht :teteuxh=sqai:os_on:e_stem:perf:pass:epic
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:37931	thkt :th/kw:os_on:reg_conj
+nominal stem in the verb index	wn_on	morpheus:steminds/vbind:37977	tlam tla_m:tla/w:wn_on:a_stem:doric:aeolic
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:37979	tlat tla_t:tla/w:os_on:a_stem:doric:aeolic
+nominal stem in the verb index	wn_on	morpheus:steminds/vbind:37980	tlhm :tla/w:wn_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:37983	tlht :tla/w:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:37989	tmht :te/mnw:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:38008	tom :te/mnw:os_on:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:38010	ton :tei/nw:os_on:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:38034	traf :tre/fw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:38065	tref :tre/fw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:38067	trem :tre/mw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:38068	trep :tre/pw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:38069	trept :tre/pw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:38072	trest :tre/w:os_on:e_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:38077	trht :tetrai/nw:os_on:a_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:38108	tript tri_pt:tri/bw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:38135	trom :tre/mw:os_on:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:38137	trop :tre/pw:os_on:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:38169	trut tru_t:tru/w:os_on:reg_conj
+nominal stem in the verb index	s_tos	morpheus:steminds/vbind:38173	trw :titrw/skw:s_tos:o_stem
+nominal stem in the verb index	h_hs	morpheus:steminds/vbind:38179	trwm :titrw/skw:h_hs:o_stem:fem:doric
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:38184	trwt :titrw/skw:os_on:o_stem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:38196	tukt :teu/xw:os_on:reg_conj
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:39069	w)d :o)/zw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:39174	xan :xa/skw:hs_es:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:39187	xarit :xari/zomai:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:39213	xeimant :xeimai/nw:os_on:ainw
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:39343	xra :xrai/nw:hs_es:comp_only:suff_acc
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:39350	xrant :xrai/nw:os_on:ainw
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:39380	xrhst :xra/omai:os_on:a_stem:mp
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:39419	xrwzt :xrw/zw:os_on:reg_conj
+nominal stem in the verb index	ma_matos	morpheus:steminds/vbind:39435	xw :xo/w:ma_matos:o_stem:neut
+nominal stem in the verb index	is_ews	morpheus:steminds/vbind:39451	xws :xo/w:is_ews:o_stem:fem
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:39467	yaust :yau/w:os_on:reg_conj
+nominal stem in the verb index	hs_es	morpheus:steminds/vbind:39470	yeg :ye/gw:hs_es:reg_conj:comp_only
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:39472	yekt :ye/gw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:39495	yeust :yeu/dw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:39531	yukt yu_kt:yu/xw:os_on:reg_conj
+nominal stem in the verb index	os_on	morpheus:steminds/vbind:39631	zwst :zw/nnumi:os_on:o_stem
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/allw.asc:12	a^l   os_on allw comp_only
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/aw_denom.asc:23	a_t   os_on aw_denom attic r_e_i_alpha
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/aw_denom.asc:24	ht   os_on aw_denom attic ionic
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/aw_denom.asc:25	a_t   os_on aw_denom doric aeolic
+nominal derivation from verb roots	is_ews	morpheus:derivs/ascii/aw_denom.asc:26	a_s   is_ews aw_denom fem attic r_e_i_alpha
+nominal derivation from verb roots	is_ews	morpheus:derivs/ascii/aw_denom.asc:27	hs   is_ews aw_denom fem attic ionic
+nominal derivation from verb roots	is_ews	morpheus:derivs/ascii/aw_denom.asc:28	a_s   is_ews aw_denom fem doric aeolic
+nominal derivation from verb roots	os_ou	morpheus:derivs/ascii/aw_denom.asc:29	a_thri   os_ou aw_denom neut attic r_e_i_alpha
+nominal derivation from verb roots	os_ou	morpheus:derivs/ascii/aw_denom.asc:30	hthri   os_ou aw_denom neut
+nominal derivation from verb roots	os_h_on	morpheus:derivs/ascii/aw_denom.asc:31	a_thri   os_h_on aw_denom attic r_e_i_alpha
+nominal derivation from verb roots	os_h_on	morpheus:derivs/ascii/aw_denom.asc:32	hthri   os_h_on aw_denom
+nominal derivation from verb roots	a_hs	morpheus:derivs/ascii/aw_denom.asc:33	a_teir   a_hs aw_denom fem attic r_e_i_alpha
+nominal derivation from verb roots	a_hs	morpheus:derivs/ascii/aw_denom.asc:34	hteir   a_hs aw_denom fem
+nominal derivation from verb roots	os_h_on	morpheus:derivs/ascii/aw_denom.asc:35	a_tik   os_h_on aw_denom attic suff_acc r_e_i_alpha
+nominal derivation from verb roots	os_h_on	morpheus:derivs/ascii/aw_denom.asc:36	htik   os_h_on aw_denom suff_acc
+nominal derivation from verb roots	h_hs	morpheus:derivs/ascii/aw_denom.asc:37	a_sin   h_hs aw_denom fem attic r_e_i_alpha nu_movable
+nominal derivation from verb roots	h_hs	morpheus:derivs/ascii/aw_denom.asc:38	a_si   h_hs aw_denom fem attic r_e_i_alpha
+nominal derivation from verb roots	h_hs	morpheus:derivs/ascii/aw_denom.asc:39	a_sin   h_hs aw_denom fem attic r_e_i_alpha nu_movable
+nominal derivation from verb roots	h_hs	morpheus:derivs/ascii/aw_denom.asc:40	hsin   h_hs aw_denom fem nu_movable
+nominal derivation from verb roots	h_hs	morpheus:derivs/ascii/aw_denom.asc:41	hsi   h_hs aw_denom fem
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/azw.asc:16	ast   os_on azw
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/azw.asc:17	akt   os_on azw
+nominal derivation from verb roots	wn_on	morpheus:derivs/ascii/azw.asc:18	asm   wn_on azw
+nominal derivation from verb roots	wn_on	morpheus:derivs/ascii/azw.asc:19	adm   wn_on azw doric ionic
+nominal derivation from verb roots	wn_on	morpheus:derivs/ascii/azw.asc:20	asm   wn_on azw
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/euw.asc:10	eut   os_on euw
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/ew_denom.asc:14	a_t   os_on ew_denom attic r_e_i_alpha
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/ew_denom.asc:15	ht   os_on ew_denom
+nominal derivation from verb roots	ma_matos	morpheus:derivs/ascii/ew_denom.asc:16	a_   ma_matos ew_denom neut attic r_e_i_alpha
+nominal derivation from verb roots	ma_matos	morpheus:derivs/ascii/ew_denom.asc:17	h   ma_matos ew_denom neut
+nominal derivation from verb roots	verb_adj2	morpheus:derivs/ascii/ew_denom.asc:18	a_t   verb_adj2 ew_denom attic r_e_i_alpha
+nominal derivation from verb roots	verb_adj2	morpheus:derivs/ascii/ew_denom.asc:19	ht   verb_adj2 ew_denom
+nominal derivation from verb roots	is_ews	morpheus:derivs/ascii/ew_denom.asc:20	a_s   is_ews ew_denom fem attic r_e_i_alpha
+nominal derivation from verb roots	is_ews	morpheus:derivs/ascii/ew_denom.asc:21	hs   is_ews ew_denom fem
+nominal derivation from verb roots	os_ou	morpheus:derivs/ascii/ew_denom.asc:22	a_thri   os_ou ew_denom neut attic r_e_i_alpha
+nominal derivation from verb roots	os_ou	morpheus:derivs/ascii/ew_denom.asc:23	hthri   os_ou ew_denom neut
+nominal derivation from verb roots	os_h_on	morpheus:derivs/ascii/ew_denom.asc:24	a_thri   os_h_on ew_denom attic r_e_i_alpha
+nominal derivation from verb roots	os_h_on	morpheus:derivs/ascii/ew_denom.asc:25	hthri   os_h_on ew_denom
+nominal derivation from verb roots	a_hs	morpheus:derivs/ascii/ew_denom.asc:26	a_teir   a_hs ew_denom fem attic r_e_i_alpha
+nominal derivation from verb roots	a_hs	morpheus:derivs/ascii/ew_denom.asc:27	hteir   a_hs ew_denom fem
+nominal derivation from verb roots	os_h_on	morpheus:derivs/ascii/ew_denom.asc:28	a_tik   os_h_on ew_denom attic suff_acc r_e_i_alpha
+nominal derivation from verb roots	os_h_on	morpheus:derivs/ascii/ew_denom.asc:29	htik   os_h_on ew_denom suff_acc
+nominal derivation from verb roots	h_hs	morpheus:derivs/ascii/ew_denom.asc:30	a_sin   h_hs ew_denom fem attic r_e_i_alpha nu_movable
+nominal derivation from verb roots	h_hs	morpheus:derivs/ascii/ew_denom.asc:31	a_si   h_hs ew_denom fem attic r_e_i_alpha
+nominal derivation from verb roots	h_hs	morpheus:derivs/ascii/ew_denom.asc:32	a_sin   h_hs ew_denom fem attic r_e_i_alpha nu_movable
+nominal derivation from verb roots	h_hs	morpheus:derivs/ascii/ew_denom.asc:33	hsin   h_hs ew_denom fem nu_movable
+nominal derivation from verb roots	h_hs	morpheus:derivs/ascii/ew_denom.asc:34	hsi   h_hs ew_denom fem
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/inw.asc:9	i^t   os_on inw
+nominal derivation from verb roots	hs_es	morpheus:derivs/ascii/inw.asc:10	i^n   hs_es inw comp_only
+derivation suffix starting with iota subscript	izw	morpheus:derivs/ascii/izw.asc:9	|c   reg_fut izw doric
+derivation suffix starting with iota subscript	izw	morpheus:derivs/ascii/izw.asc:14	|c   aor1 izw doric
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/izw.asc:21	ist   os_on izw
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/izw.asc:22	ikt   os_on izw
+nominal derivation from verb roots	is_ews	morpheus:derivs/ascii/izw.asc:23	is   is_ews izw fem
+nominal derivation from verb roots	is_ews	morpheus:derivs/ascii/izw.asc:24	ic   is_ews izw fem
+nominal derivation from verb roots	os_ou	morpheus:derivs/ascii/izw.asc:25	ism   os_ou izw masc suff_acc
+nominal derivation from verb roots	os_ou	morpheus:derivs/ascii/izw.asc:26	igm   os_ou izw masc suff_acc
+nominal derivation from verb roots	ma_matos	morpheus:derivs/ascii/izw.asc:27	is   ma_matos izw neut
+nominal derivation from verb roots	ma_matos	morpheus:derivs/ascii/izw.asc:28	ig   ma_matos izw neut
+nominal derivation from verb roots	os_h_on	morpheus:derivs/ascii/izw.asc:29	istik   os_h_on izw suff_acc
+nominal derivation from verb roots	verb_adj1	morpheus:derivs/ascii/izw.asc:30	ist   verb_adj1 izw
+nominal derivation from verb roots	hs_ou	morpheus:derivs/ascii/izw.asc:31	ist   hs_ou izw masc
+nominal derivation from verb roots	hs_ou	morpheus:derivs/ascii/izw.asc:32	ikt   hs_ou izw masc
+nominal derivation from verb roots	hs_es	morpheus:derivs/ascii/izw.asc:33	i^d   hs_es izw comp_only
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/ow_denom.asc:8	wt   os_on ow_denom
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/ozw.asc:13	ost   os_on ozw
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/ptw.asc:11	pt   os_on ptw
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/ss.asc:11	kt   os_on ss
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/unw.asc:9	unt   os_on unw
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/uzw.asc:13	ukt   os_on uzw
+nominal derivation from verb roots	os_on	morpheus:derivs/ascii/uzw.asc:14	ust   os_on uzw
+nominal derivation from verb roots	os_h_on	morpheus:derivs/ascii/uzw.asc:15	ust   os_h_on uzw
+compound whose base verb is absent	bakxeu/w	morpheus:stemsrc/vbs.cmp.ml:111	a)na/-bakxeu/w a)nabakxeu/w
+compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:330	a)na/-qrw/skw a)naqrw/skw
+compound without a preverb	a)ntauge/w	morpheus:stemsrc/vbs.cmp.ml:409	a)ntauge/w a)ntauge/w
+compound without a preverb	a)ntibole/w	morpheus:stemsrc/vbs.cmp.ml:719	a)ntibole/w a)ntibole/w
+compound without a preverb	a)nticoe/w	morpheus:stemsrc/vbs.cmp.ml:720	a)nticoe/w a)nticoe/w
+compound without a preverb	a)ntiferi/zw	morpheus:stemsrc/vbs.cmp.ml:721	a)ntiferi/zw a)ntiferi/zw
+compound without a preverb	a)ntignwmone/w	morpheus:stemsrc/vbs.cmp.ml:722	a)ntignwmone/w a)ntignwmone/w
+compound without a preverb	a)ntofqalme/w	morpheus:stemsrc/vbs.cmp.ml:723	a)ntofqalme/w a)ntofqalme/w
+compound without a preverb	a)pagxoni/zw	morpheus:stemsrc/vbs.cmp.ml:724	a)pagxoni/zw a)pagxoni/zw
+compound without a preverb	a)paigeiro/omai	morpheus:stemsrc/vbs.cmp.ml:725	a)paigeiro/omai a)paigeiro/omai
+compound whose base verb is absent	a)ma/w	morpheus:stemsrc/vbs.cmp.ml:773	a)po/-a)ma/w a)pama/w
+compound whose base verb is absent	ai)/numai	morpheus:stemsrc/vbs.cmp.ml:809	a)po/-ai)/numai a)pai/numai
+compound whose base verb is absent	e)ika/sdw	morpheus:stemsrc/vbs.cmp.ml:886	a)po/-e)ika/sdw a)peika/zw
+compound whose base verb is absent	pri/amai	morpheus:stemsrc/vbs.cmp.ml:1144	a)po/-pri/amai a)popri/asqai
+compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:1164	a)po/-qrw/skw a)poqrw/skw
+compound whose base verb is absent	ski/dnhmi	morpheus:stemsrc/vbs.cmp.ml:1204	a)po/-ski/dnhmi a)poski/dnamai
+compound whose base verb is absent	xra/w3	morpheus:stemsrc/vbs.cmp.ml:1290	a)po/-xra/w3 a)poxra/w
+compound without a preverb	di/zw	morpheus:stemsrc/vbs.cmp.ml:1304	di/zw di/zw
+compound whose base verb is absent	*yai/rw	morpheus:stemsrc/vbs.cmp.ml:1333	dia/-*yai/rw diayai/rw
+compound whose base verb is absent	a)ma/w	morpheus:stemsrc/vbs.cmp.ml:1359	dia/-a)ma/w diama/w
+compound whose base verb is absent	fagei=n	morpheus:stemsrc/vbs.cmp.ml:1453	dia/-fagei=n diafagei=n
+compound whose base verb is absent	kara-doke/w	morpheus:stemsrc/vbs.cmp.ml:1502	dia/-kara-doke/w diakaradoke/w
+compound whose base verb is absent	ski/dnhmi	morpheus:stemsrc/vbs.cmp.ml:1712	dia/-ski/dnhmi diaski/dnhmi
+compound without a preverb	diaita/w	morpheus:stemsrc/vbs.cmp.ml:1792	diaita/w diaita/w
+compound without a preverb	difrhlate/w	morpheus:stemsrc/vbs.cmp.ml:1793	difrhlate/w difrhlate/w
+compound without a preverb	dikorrafe/w	morpheus:stemsrc/vbs.cmp.ml:1794	dikorrafe/w dikorrafe/w
+compound without a preverb	dipla/zw	morpheus:stemsrc/vbs.cmp.ml:1795	dipla/zw dipla/zw
+compound without a preverb	diplasia/zw	morpheus:stemsrc/vbs.cmp.ml:1796	diplasia/zw diplasia/zw
+compound without a preverb	diplasio/omai	morpheus:stemsrc/vbs.cmp.ml:1797	diplasio/omai diplasio/omai
+compound without a preverb	diske/w	morpheus:stemsrc/vbs.cmp.ml:1798	diske/w diske/w
+compound without a preverb	diskeu/w	morpheus:stemsrc/vbs.cmp.ml:1799	diskeu/w diskeu/w
+compound without a preverb	e)cousia/zw	morpheus:stemsrc/vbs.cmp.ml:1800	e)cousia/zw e)cousia/zw
+unsupported preverb in compound	e)g	morpheus:stemsrc/vbs.cmp.ml:1801	e)g-glwtto-tupe/w e)gglwttotupe/w
+compound whose base verb is absent	ai)/numai	morpheus:stemsrc/vbs.cmp.ml:1939	e)k-ai)/numai e)cai/numai
+compound whose base verb is absent	bakxeu/w	morpheus:stemsrc/vbs.cmp.ml:1953	e)k-bakxeu/w e)kbakxeu/w
+compound whose base verb is absent	e)k-fullo-fore/w	morpheus:stemsrc/vbs.cmp.ml:2000	e)k-e)k-fullo-fore/w e)kfullofore/w
+compound whose base verb is absent	e)re/w1	morpheus:stemsrc/vbs.cmp.ml:2011	e)k-e)re/w1 e)cere/w2
+compound whose base verb is absent	i)xno-skope/w	morpheus:stemsrc/vbs.cmp.ml:2095	e)k-i)xno-skope/w e)cixnoskope/w
+compound whose base verb is absent	krh/mnhmi	morpheus:stemsrc/vbs.cmp.ml:2139	e)k-krh/mnhmi e)kkrh/mnamai
+compound whose base verb is absent	pai-fa/ssw	morpheus:stemsrc/vbs.cmp.ml:2261	e)k-pai-fa/ssw e)kpaifa/ssw
+compound whose base verb is absent	pri/amai	morpheus:stemsrc/vbs.cmp.ml:2307	e)k-pri/amai e)kpri/asqai
+compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:2330	e)k-qrw/skw e)kqrw/skw
+compound whose base verb is absent	xra/w3	morpheus:stemsrc/vbs.cmp.ml:2404	e)k-xra/w3 e)kxra/w
+compound without a preverb	e)kpagle/omai	morpheus:stemsrc/vbs.cmp.ml:2411	e)kpagle/omai e)kpagle/omai
+compound without a preverb	e)ktefro/w	morpheus:stemsrc/vbs.cmp.ml:2412	e)ktefro/w e)ktefro/w
+unsupported preverb in compound	e)mped	morpheus:stemsrc/vbs.cmp.ml:2413	e)mped-orke/w e)mpedorke/w
+compound whose base verb is absent	di/emai	morpheus:stemsrc/vbs.cmp.ml:2527	e)n-di/emai e)ndi/hmi
+compound whose base verb is absent	e)pi/-xeire/w	morpheus:stemsrc/vbs.cmp.ml:2545	e)n-e)pi/-xeire/w e)nepixeire/w
+compound whose base verb is absent	fagei=n	morpheus:stemsrc/vbs.cmp.ml:2561	e)n-fagei=n e)mfagei=n
+compound whose base verb is absent	kall-wpi/zw	morpheus:stemsrc/vbs.cmp.ml:2599	e)n-kall-wpi/zw e)gkallwpi/zomai
+compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:2712	e)n-qrw/skw e)nqrw/skw
+compound without a preverb	e)ni/ssw	morpheus:stemsrc/vbs.cmp.ml:2780	e)ni/ssw e)ni/ssw
+compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:2867	e)pi/,e)n-qrw/skw e)penqrw/skw
+compound whose base verb is absent	a)ma/w	morpheus:stemsrc/vbs.cmp.ml:2961	e)pi/-a)ma/w e)pama/omai
+compound whose base verb is absent	da/mnhmi	morpheus:stemsrc/vbs.cmp.ml:3029	e)pi/-da/mnhmi e)pida/mnamai
+compound whose base verb is absent	e)p-illi/zw	morpheus:stemsrc/vbs.cmp.ml:3077	e)pi/-e)p-illi/zw e)pilli/zw
+compound whose base verb is absent	gnwriz-w	morpheus:stemsrc/vbs.cmp.ml:3129	e)pi/-gnwriz-w e)pignwri/zw
+compound whose base verb is absent	ki/dnhmi	morpheus:stemsrc/vbs.cmp.ml:3180	e)pi/-ki/dnhmi e)piki/dnhmi
+compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:3380	e)pi/-qrw/skw e)piqrw/skw
+compound whose base verb is absent	r(u/zw	morpheus:stemsrc/vbs.cmp.ml:3406	e)pi/-r(u/zw e)pirru/zw
+compound whose base verb is absent	strw/nnumi	morpheus:stemsrc/vbs.cmp.ml:3459	e)pi/-strw/nnumi e)pistore/nnumi
+compound whose base verb is absent	xra/w3	morpheus:stemsrc/vbs.cmp.ml:3525	e)pi/-xra/w3 e)pixra/w2
+compound without a preverb	e)xefrone/w	morpheus:stemsrc/vbs.cmp.ml:3545	e)xefrone/w e)xefrone/w
+compound without a preverb	e)xemuqe/w	morpheus:stemsrc/vbs.cmp.ml:3546	e)xemuqe/w e)xemuqe/w
+compound without a preverb	e)xqodope/w	morpheus:stemsrc/vbs.cmp.ml:3547	e)xqodope/w e)xqodope/w
+compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:3634	ei)s-qrw/skw ei)sqrw/skw
+compound without a preverb	kaqareu/w	morpheus:stemsrc/vbs.cmp.ml:3642	kaqareu/w kaqareu/w
+compound without a preverb	kaqari/zw	morpheus:stemsrc/vbs.cmp.ml:3643	kaqari/zw kaqari/zw
+unsupported preverb in compound	kata/,	morpheus:stemsrc/vbs.cmp.ml:3644	kata/,-pe/rdomai katape/rdw
+compound whose base verb is absent	a)ma/w	morpheus:stemsrc/vbs.cmp.ml:3695	kata/-a)ma/w katama/w
+compound whose base verb is absent	da/mnhmi	morpheus:stemsrc/vbs.cmp.ml:3772	kata/-da/mnhmi katada/mnamai
+compound whose base verb is absent	dus-wpe/w	morpheus:stemsrc/vbs.cmp.ml:3804	kata/-dus-wpe/w kataduswpe/w
+compound whose base verb is absent	ei(/rgnumi	morpheus:stemsrc/vbs.cmp.ml:3838	kata/-ei(/rgnumi kaqei/rgnumi
+compound whose base verb is absent	ei(/rgnumi	morpheus:stemsrc/vbs.cmp.ml:3839	kata/-ei(/rgnumi katei/rgnumi
+compound whose base verb is absent	eu)-wxe/w	morpheus:stemsrc/vbs.cmp.ml:3850	kata/-eu)-wxe/w kateuwxe/omai
+compound whose base verb is absent	fagei=n	morpheus:stemsrc/vbs.cmp.ml:3861	kata/-fagei=n katafagei=n
+compound whose base verb is absent	klhro-dote/w	morpheus:stemsrc/vbs.cmp.ml:3954	kata/-klhro-dote/w kataklhrodote/w
+compound whose base verb is absent	krh/mnhmi	morpheus:stemsrc/vbs.cmp.ml:3975	kata/-krh/mnhmi katakrh/mnamai
+compound whose base verb is absent	mono-maxe/w	morpheus:stemsrc/vbs.cmp.ml:4034	kata/-mono-maxe/w katamonomaxe/w
+compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:4153	kata/-qrw/skw kataqrw/skw
+compound whose base verb is absent	strw/nnumi	morpheus:stemsrc/vbs.cmp.ml:4216	kata/-strw/nnumi katastrw/nnumi
+compound whose base verb is absent	strw/nnumi	morpheus:stemsrc/vbs.cmp.ml:4215	kata/-strw/nnumi katastore/nnumi
+compound whose base verb is absent	xra/w3	morpheus:stemsrc/vbs.cmp.ml:4263	kata/-xra/w3 kataxra/w
+unsupported preverb in compound	kathf	morpheus:stemsrc/vbs.cmp.ml:4282	kathf-kathfe/w kathfe/w
+compound without a preverb	kathfe/w	morpheus:stemsrc/vbs.cmp.ml:4283	kathfe/w kathfe/w
+unsupported preverb in compound	kathfi	morpheus:stemsrc/vbs.cmp.ml:4284	kathfi-kathfia/w kathfia/w
+compound without a preverb	kathfia/w	morpheus:stemsrc/vbs.cmp.ml:4285	kathfia/w kathfia/w
+compound whose base verb is absent	*yai/rw	morpheus:stemsrc/vbs.cmp.ml:4299	meta/-*yai/rw metayai/rw
+compound without a preverb	metalla/w	morpheus:stemsrc/vbs.cmp.ml:4417	metalla/w metalla/w
+compound without a preverb	metalleu/w	morpheus:stemsrc/vbs.cmp.ml:4418	metalleu/w metalleu/w
+compound without a preverb	metarsio/omai	morpheus:stemsrc/vbs.cmp.ml:4419	metarsio/omai metarsio/omai
+compound without a preverb	metewri/zw	morpheus:stemsrc/vbs.cmp.ml:4420	metewri/zw metewri/zw
+unsupported preverb in compound	metewro	morpheus:stemsrc/vbs.cmp.ml:4421	metewro-kope/w metewrokope/w
+compound without a preverb	metewrologe/w	morpheus:stemsrc/vbs.cmp.ml:4422	metewrologe/w metewrologe/w
+compound whose base verb is absent	par-eukhle/w	morpheus:stemsrc/vbs.cmp.ml:4677	para/-par-eukhle/w pareukhle/w
+compound whose base verb is absent	strw/nnumi	morpheus:stemsrc/vbs.cmp.ml:4730	para/-strw/nnumi parastore/nnumi
+compound without a preverb	paraboleu/omai	morpheus:stemsrc/vbs.cmp.ml:4767	paraboleu/omai paraboleu/omai
+compound without a preverb	paradocologe/w	morpheus:stemsrc/vbs.cmp.ml:4768	paradocologe/w paradocologe/w
+compound without a preverb	parakoite/w	morpheus:stemsrc/vbs.cmp.ml:4769	parakoite/w parakoite/w
+compound without a preverb	parqeneu/w	morpheus:stemsrc/vbs.cmp.ml:4770	parqeneu/w parqeneu/w
+compound without a preverb	perisqene/w	morpheus:stemsrc/vbs.cmp.ml:5009	perisqene/w perisqene/w
+compound without a preverb	perisseu/w	morpheus:stemsrc/vbs.cmp.ml:5010	perisseu/w perisseu/w
+compound without a preverb	perpereu/omai	morpheus:stemsrc/vbs.cmp.ml:5011	perpereu/omai perpereu/omai
+compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:5358	pro/-qrw/skw proqrw/skw
+compound without a preverb	procene/w	morpheus:stemsrc/vbs.cmp.ml:5839	procene/w procene/w
+compound without a preverb	prooimia/zomai	morpheus:stemsrc/vbs.cmp.ml:5840	prooimia/zomai prooimia/zomai
+compound without a preverb	proswpolhpte/w	morpheus:stemsrc/vbs.cmp.ml:5841	proswpolhpte/w proswpolhpte/w
+compound without a preverb	protenqeu/w	morpheus:stemsrc/vbs.cmp.ml:5842	protenqeu/w protenqeu/w
+compound without a preverb	proti/qhmi	morpheus:stemsrc/vbs.cmp.ml:5843	proti/qhmi pro/-ti/qhmi
+compound whose base verb is absent	ai)/numai	morpheus:stemsrc/vbs.cmp.ml:6259	su/n-ai)/numai sunai/numai
+compound whose base verb is absent	bakxeu/w	morpheus:stemsrc/vbs.cmp.ml:6274	su/n-bakxeu/w sumbakxeu/w
+compound whose base verb is absent	ei(/rgnumi	morpheus:stemsrc/vbs.cmp.ml:6335	su/n-ei(/rgnumi sunei/rgnumi
+compound whose base verb is absent	eu)-doke/w	morpheus:stemsrc/vbs.cmp.ml:6342	su/n-eu)-doke/w suneudoke/w
+compound whose base verb is absent	eu)-wxe/w	morpheus:stemsrc/vbs.cmp.ml:6343	su/n-eu)-wxe/w suneuwxe/omai
+compound whose base verb is absent	o(re/w	morpheus:stemsrc/vbs.cmp.ml:6510	su/n-o(re/w sunore/w
+compound whose base verb is absent	pri/amai	morpheus:stemsrc/vbs.cmp.ml:6579	su/n-pri/amai sumpri/asqai
+compound whose base verb is absent	zwo-poie/w2	morpheus:stemsrc/vbs.cmp.ml:6707	su/n-zwo-poie/w2 suzwopoie/w
+compound without a preverb	tu/nw	morpheus:stemsrc/vbs.cmp.ml:6708	tu/nw e)ntu/nw
+compound without a preverb	u(pateu/w	morpheus:stemsrc/vbs.cmp.ml:6709	u(pateu/w u(pateu/w
+compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:6834	u(pe/r-qrw/skw u(perqrw/skw
+unsupported preverb in compound	u(per	morpheus:stemsrc/vbs.cmp.ml:6847	u(per-hfane/w u(perhfane/w
+unsupported preverb in compound	u(pno	morpheus:stemsrc/vbs.cmp.ml:6848	u(pno-maxe/w u(pnomaxe/w
+compound whose base verb is absent	pri/amai	morpheus:stemsrc/vbs.cmp.ml:7095	u(po/-pri/amai u(popri/asqai
+compound whose base verb is absent	strw/nnumi	morpheus:stemsrc/vbs.cmp.ml:7138	u(po/-strw/nnumi u(postore/nnumi
+compound without a preverb	u(ptia/zw	morpheus:stemsrc/vbs.cmp.ml:7178	u(ptia/zw u(ptia/zw
+compound without a preverb	u(pwpia/zw	morpheus:stemsrc/vbs.cmp.ml:7179	u(pwpia/zw u(pwpia/zw
+unsupported preverb in compound	u(y	morpheus:stemsrc/vbs.cmp.ml:7180	u(y-auxeni/zw u(yauxeni/zw

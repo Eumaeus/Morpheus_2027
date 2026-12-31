@@ -1,0 +1,21 @@
+name = "Morpheus2027"
+uuid = "6f1c2a7e-3b9d-4e58-a0c4-2027d5e8b913"
+authors = ["Eumaeus and contributors"]
+version = "0.1.0"
+
+[deps]
+SHA = "ea8e919c-243c-51af-8825-aaa63cd721ce"
+TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
+Unicode = "4ec0a83e-493e-50e2-b9ac-8f72acf5a8f5"
+
+[compat]
+SHA = "0.7, 1"
+TOML = "1"
+Unicode = "1"
+julia = "1.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
