@@ -19,12 +19,24 @@ struct Analysis
     source::String
     attested::Bool
     aliases::Vector{String} # other external keys for the same lexeme
+    verbs::Vector{String}   # verb keys a verbal adjective is formed from
+    short_meanings::Vector{String} # LSJ short entry for each URN, or ""
 end
 
 function Base.show(io::IO, a::Analysis)
     print(io, a.form, " < ", a.lemma, " ", a.pos, " ", feature_string(a.features), " [", a.class, "]")
     a.dialects != 0 && print(io, " {", dialect_string(a.dialects), "}")
     isempty(a.trace) || print(io, " via ", join(a.trace, ","))
+    gloss = first_short_meaning(a)
+    isempty(gloss) || print(io, " — ", gloss)
+end
+
+"""The first non-empty LSJ short meaning attached to an analysis."""
+function first_short_meaning(a::Analysis)
+    for g in a.short_meanings
+        isempty(g) || return g
+    end
+    return ""
 end
 
 """A candidate that was considered and rejected, recorded in debug mode."""

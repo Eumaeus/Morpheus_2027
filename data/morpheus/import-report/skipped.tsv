@@ -533,18 +533,14 @@ compound without a preverb	a)ntofqalme/w	morpheus:stemsrc/vbs.cmp.ml:723	a)ntofq
 compound without a preverb	a)pagxoni/zw	morpheus:stemsrc/vbs.cmp.ml:724	a)pagxoni/zw a)pagxoni/zw
 compound without a preverb	a)paigeiro/omai	morpheus:stemsrc/vbs.cmp.ml:725	a)paigeiro/omai a)paigeiro/omai
 compound whose base verb is absent	a)ma/w	morpheus:stemsrc/vbs.cmp.ml:773	a)po/-a)ma/w a)pama/w
-compound whose base verb is absent	ai)/numai	morpheus:stemsrc/vbs.cmp.ml:809	a)po/-ai)/numai a)pai/numai
 compound whose base verb is absent	e)ika/sdw	morpheus:stemsrc/vbs.cmp.ml:886	a)po/-e)ika/sdw a)peika/zw
-compound whose base verb is absent	pri/amai	morpheus:stemsrc/vbs.cmp.ml:1144	a)po/-pri/amai a)popri/asqai
 compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:1164	a)po/-qrw/skw a)poqrw/skw
-compound whose base verb is absent	ski/dnhmi	morpheus:stemsrc/vbs.cmp.ml:1204	a)po/-ski/dnhmi a)poski/dnamai
 compound whose base verb is absent	xra/w3	morpheus:stemsrc/vbs.cmp.ml:1290	a)po/-xra/w3 a)poxra/w
 compound without a preverb	di/zw	morpheus:stemsrc/vbs.cmp.ml:1304	di/zw di/zw
 compound whose base verb is absent	*yai/rw	morpheus:stemsrc/vbs.cmp.ml:1333	dia/-*yai/rw diayai/rw
 compound whose base verb is absent	a)ma/w	morpheus:stemsrc/vbs.cmp.ml:1359	dia/-a)ma/w diama/w
 compound whose base verb is absent	fagei=n	morpheus:stemsrc/vbs.cmp.ml:1453	dia/-fagei=n diafagei=n
 compound whose base verb is absent	kara-doke/w	morpheus:stemsrc/vbs.cmp.ml:1502	dia/-kara-doke/w diakaradoke/w
-compound whose base verb is absent	ski/dnhmi	morpheus:stemsrc/vbs.cmp.ml:1712	dia/-ski/dnhmi diaski/dnhmi
 compound without a preverb	diaita/w	morpheus:stemsrc/vbs.cmp.ml:1792	diaita/w diaita/w
 compound without a preverb	difrhlate/w	morpheus:stemsrc/vbs.cmp.ml:1793	difrhlate/w difrhlate/w
 compound without a preverb	dikorrafe/w	morpheus:stemsrc/vbs.cmp.ml:1794	dikorrafe/w dikorrafe/w
@@ -555,20 +551,16 @@ compound without a preverb	diske/w	morpheus:stemsrc/vbs.cmp.ml:1798	diske/w disk
 compound without a preverb	diskeu/w	morpheus:stemsrc/vbs.cmp.ml:1799	diskeu/w diskeu/w
 compound without a preverb	e)cousia/zw	morpheus:stemsrc/vbs.cmp.ml:1800	e)cousia/zw e)cousia/zw
 unsupported preverb in compound	e)g	morpheus:stemsrc/vbs.cmp.ml:1801	e)g-glwtto-tupe/w e)gglwttotupe/w
-compound whose base verb is absent	ai)/numai	morpheus:stemsrc/vbs.cmp.ml:1939	e)k-ai)/numai e)cai/numai
 compound whose base verb is absent	bakxeu/w	morpheus:stemsrc/vbs.cmp.ml:1953	e)k-bakxeu/w e)kbakxeu/w
 compound whose base verb is absent	e)k-fullo-fore/w	morpheus:stemsrc/vbs.cmp.ml:2000	e)k-e)k-fullo-fore/w e)kfullofore/w
 compound whose base verb is absent	e)re/w1	morpheus:stemsrc/vbs.cmp.ml:2011	e)k-e)re/w1 e)cere/w2
 compound whose base verb is absent	i)xno-skope/w	morpheus:stemsrc/vbs.cmp.ml:2095	e)k-i)xno-skope/w e)cixnoskope/w
-compound whose base verb is absent	krh/mnhmi	morpheus:stemsrc/vbs.cmp.ml:2139	e)k-krh/mnhmi e)kkrh/mnamai
 compound whose base verb is absent	pai-fa/ssw	morpheus:stemsrc/vbs.cmp.ml:2261	e)k-pai-fa/ssw e)kpaifa/ssw
-compound whose base verb is absent	pri/amai	morpheus:stemsrc/vbs.cmp.ml:2307	e)k-pri/amai e)kpri/asqai
 compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:2330	e)k-qrw/skw e)kqrw/skw
 compound whose base verb is absent	xra/w3	morpheus:stemsrc/vbs.cmp.ml:2404	e)k-xra/w3 e)kxra/w
 compound without a preverb	e)kpagle/omai	morpheus:stemsrc/vbs.cmp.ml:2411	e)kpagle/omai e)kpagle/omai
 compound without a preverb	e)ktefro/w	morpheus:stemsrc/vbs.cmp.ml:2412	e)ktefro/w e)ktefro/w
 unsupported preverb in compound	e)mped	morpheus:stemsrc/vbs.cmp.ml:2413	e)mped-orke/w e)mpedorke/w
-compound whose base verb is absent	di/emai	morpheus:stemsrc/vbs.cmp.ml:2527	e)n-di/emai e)ndi/hmi
 compound whose base verb is absent	e)pi/-xeire/w	morpheus:stemsrc/vbs.cmp.ml:2545	e)n-e)pi/-xeire/w e)nepixeire/w
 compound whose base verb is absent	fagei=n	morpheus:stemsrc/vbs.cmp.ml:2561	e)n-fagei=n e)mfagei=n
 compound whose base verb is absent	kall-wpi/zw	morpheus:stemsrc/vbs.cmp.ml:2599	e)n-kall-wpi/zw e)gkallwpi/zomai
@@ -576,10 +568,8 @@ compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:2712	e)n-
 compound without a preverb	e)ni/ssw	morpheus:stemsrc/vbs.cmp.ml:2780	e)ni/ssw e)ni/ssw
 compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:2867	e)pi/,e)n-qrw/skw e)penqrw/skw
 compound whose base verb is absent	a)ma/w	morpheus:stemsrc/vbs.cmp.ml:2961	e)pi/-a)ma/w e)pama/omai
-compound whose base verb is absent	da/mnhmi	morpheus:stemsrc/vbs.cmp.ml:3029	e)pi/-da/mnhmi e)pida/mnamai
 compound whose base verb is absent	e)p-illi/zw	morpheus:stemsrc/vbs.cmp.ml:3077	e)pi/-e)p-illi/zw e)pilli/zw
 compound whose base verb is absent	gnwriz-w	morpheus:stemsrc/vbs.cmp.ml:3129	e)pi/-gnwriz-w e)pignwri/zw
-compound whose base verb is absent	ki/dnhmi	morpheus:stemsrc/vbs.cmp.ml:3180	e)pi/-ki/dnhmi e)piki/dnhmi
 compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:3380	e)pi/-qrw/skw e)piqrw/skw
 compound whose base verb is absent	r(u/zw	morpheus:stemsrc/vbs.cmp.ml:3406	e)pi/-r(u/zw e)pirru/zw
 compound whose base verb is absent	strw/nnumi	morpheus:stemsrc/vbs.cmp.ml:3459	e)pi/-strw/nnumi e)pistore/nnumi
@@ -592,14 +582,10 @@ compound without a preverb	kaqareu/w	morpheus:stemsrc/vbs.cmp.ml:3642	kaqareu/w 
 compound without a preverb	kaqari/zw	morpheus:stemsrc/vbs.cmp.ml:3643	kaqari/zw kaqari/zw
 unsupported preverb in compound	kata/,	morpheus:stemsrc/vbs.cmp.ml:3644	kata/,-pe/rdomai katape/rdw
 compound whose base verb is absent	a)ma/w	morpheus:stemsrc/vbs.cmp.ml:3695	kata/-a)ma/w katama/w
-compound whose base verb is absent	da/mnhmi	morpheus:stemsrc/vbs.cmp.ml:3772	kata/-da/mnhmi katada/mnamai
 compound whose base verb is absent	dus-wpe/w	morpheus:stemsrc/vbs.cmp.ml:3804	kata/-dus-wpe/w kataduswpe/w
-compound whose base verb is absent	ei(/rgnumi	morpheus:stemsrc/vbs.cmp.ml:3838	kata/-ei(/rgnumi kaqei/rgnumi
-compound whose base verb is absent	ei(/rgnumi	morpheus:stemsrc/vbs.cmp.ml:3839	kata/-ei(/rgnumi katei/rgnumi
 compound whose base verb is absent	eu)-wxe/w	morpheus:stemsrc/vbs.cmp.ml:3850	kata/-eu)-wxe/w kateuwxe/omai
 compound whose base verb is absent	fagei=n	morpheus:stemsrc/vbs.cmp.ml:3861	kata/-fagei=n katafagei=n
 compound whose base verb is absent	klhro-dote/w	morpheus:stemsrc/vbs.cmp.ml:3954	kata/-klhro-dote/w kataklhrodote/w
-compound whose base verb is absent	krh/mnhmi	morpheus:stemsrc/vbs.cmp.ml:3975	kata/-krh/mnhmi katakrh/mnamai
 compound whose base verb is absent	mono-maxe/w	morpheus:stemsrc/vbs.cmp.ml:4034	kata/-mono-maxe/w katamonomaxe/w
 compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:4153	kata/-qrw/skw kataqrw/skw
 compound whose base verb is absent	strw/nnumi	morpheus:stemsrc/vbs.cmp.ml:4216	kata/-strw/nnumi katastrw/nnumi
@@ -631,20 +617,16 @@ compound without a preverb	prooimia/zomai	morpheus:stemsrc/vbs.cmp.ml:5840	prooi
 compound without a preverb	proswpolhpte/w	morpheus:stemsrc/vbs.cmp.ml:5841	proswpolhpte/w proswpolhpte/w
 compound without a preverb	protenqeu/w	morpheus:stemsrc/vbs.cmp.ml:5842	protenqeu/w protenqeu/w
 compound without a preverb	proti/qhmi	morpheus:stemsrc/vbs.cmp.ml:5843	proti/qhmi pro/-ti/qhmi
-compound whose base verb is absent	ai)/numai	morpheus:stemsrc/vbs.cmp.ml:6259	su/n-ai)/numai sunai/numai
 compound whose base verb is absent	bakxeu/w	morpheus:stemsrc/vbs.cmp.ml:6274	su/n-bakxeu/w sumbakxeu/w
-compound whose base verb is absent	ei(/rgnumi	morpheus:stemsrc/vbs.cmp.ml:6335	su/n-ei(/rgnumi sunei/rgnumi
 compound whose base verb is absent	eu)-doke/w	morpheus:stemsrc/vbs.cmp.ml:6342	su/n-eu)-doke/w suneudoke/w
 compound whose base verb is absent	eu)-wxe/w	morpheus:stemsrc/vbs.cmp.ml:6343	su/n-eu)-wxe/w suneuwxe/omai
 compound whose base verb is absent	o(re/w	morpheus:stemsrc/vbs.cmp.ml:6510	su/n-o(re/w sunore/w
-compound whose base verb is absent	pri/amai	morpheus:stemsrc/vbs.cmp.ml:6579	su/n-pri/amai sumpri/asqai
 compound whose base verb is absent	zwo-poie/w2	morpheus:stemsrc/vbs.cmp.ml:6707	su/n-zwo-poie/w2 suzwopoie/w
 compound without a preverb	tu/nw	morpheus:stemsrc/vbs.cmp.ml:6708	tu/nw e)ntu/nw
 compound without a preverb	u(pateu/w	morpheus:stemsrc/vbs.cmp.ml:6709	u(pateu/w u(pateu/w
 compound whose base verb is absent	qrw/skw	morpheus:stemsrc/vbs.cmp.ml:6834	u(pe/r-qrw/skw u(perqrw/skw
 unsupported preverb in compound	u(per	morpheus:stemsrc/vbs.cmp.ml:6847	u(per-hfane/w u(perhfane/w
 unsupported preverb in compound	u(pno	morpheus:stemsrc/vbs.cmp.ml:6848	u(pno-maxe/w u(pnomaxe/w
-compound whose base verb is absent	pri/amai	morpheus:stemsrc/vbs.cmp.ml:7095	u(po/-pri/amai u(popri/asqai
 compound whose base verb is absent	strw/nnumi	morpheus:stemsrc/vbs.cmp.ml:7138	u(po/-strw/nnumi u(postore/nnumi
 compound without a preverb	u(ptia/zw	morpheus:stemsrc/vbs.cmp.ml:7178	u(ptia/zw u(ptia/zw
 compound without a preverb	u(pwpia/zw	morpheus:stemsrc/vbs.cmp.ml:7179	u(pwpia/zw u(pwpia/zw

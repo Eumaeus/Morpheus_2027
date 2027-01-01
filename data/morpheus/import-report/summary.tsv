@@ -1,16 +1,16 @@
 group	item	count
 imported	augments	61
-imported	classes	88
-imported	compounds	7053
+imported	classes	161
+imported	compounds	7071
 imported	crasis	126
-imported	derivations	157
-imported	duplicate rows dropped	42
-imported	endings	4921
+imported	derivations	203
+imported	duplicate rows dropped	178
+imported	endings	14498
 imported	forms	7460
 imported	preverbs	18
 imported	roots	19546
-imported	stems	103162
-skipped	compound whose base verb is absent	69
+imported	stems	132520
+skipped	compound whose base verb is absent	51
 skipped	compound without a preverb	49
 skipped	derivation root without a pattern	2
 skipped	derivation suffix starting with iota subscript	2
@@ -24,9 +24,16 @@ skipped	unreadable crasis rule	1
 skipped	unreadable form	4
 skipped	unsupported preverb in compound	9
 skipped	verb stem in the nominal index	1
-lsj	ambiguous	906
-lsj	exact	78868
-lsj	unaccented	3115
-lsj	unlinked	17348
-deferred	classes	116
-deferred	entries	29420
+lsj	ambiguous	853
+lsj	compound lemmas preferred	6
+lsj	exact	95609
+lsj	homograph	230
+lsj	homograph_last	2
+lsj	homograph_unmarked	1
+lsj	lsj comparison forms	100
+lsj	neuter_headword	372
+lsj	unaccented	3979
+lsj	unlinked	23686
+lsj	verb links	8423
+deferred	classes	2
+deferred	entries	16

@@ -1,6 +1,6 @@
 # Nine-character tags and exporters.
 
-const POS_TAG = Dict(:verb => 'v', :noun => 'n', :adjective => 'a', :adverb => 'd', :article => 'l',
+const POS_TAG = Dict(:verb => 'v', :noun => 'n', :adjective => 'a', :verbal_adjective => 'a', :adverb => 'd', :article => 'l',
     :particle => 'g', :conjunction => 'c', :preposition => 'r', :pronoun => 'p', :numeral => 'm',
     :interjection => 'i', :other => 'x')
 
@@ -97,8 +97,8 @@ function write_dramaturg(path::AbstractString, A::Analyzer, tokens::AbstractVect
 end
 
 const FULL_HEADER = ["token", "form", "lexeme_id", "morpheus_lemma", "lemma", "pos", "features",
-    "postag", "lsj_urn", "beta_form", "dramaturg_lemma", "beta_lemma", "class", "dialects", "flags",
-    "attested", "stem_id", "rule_id", "rules", "source", "alias_lemmata"]
+    "postag", "lsj_urn", "short_meaning", "beta_form", "dramaturg_lemma", "beta_lemma", "class", "dialects", "flags",
+    "attested", "stem_id", "rule_id", "rules", "source", "alias_lemmata", "verb_lemmata"]
 
 """
     write_full(io, analyses; header=true)
@@ -110,7 +110,8 @@ lexeme independently of the displayed lemma and tag. Together with `token`,
 `beta_form`, `dramaturg_lemma`, `beta_lemma`, `lsj_urn` and `postag`, each
 row also reconstructs the corresponding six-column Dramaturg row, so
 editorial choices recorded against either format can be joined to it.
-`alias_lemmata` lists other Morpheus lemmata for the same lexeme or stem.
+`short_meaning` is the concise LSJ entry for that URN. `alias_lemmata` lists
+other Morpheus lemmata for the same lexeme or stem.
 """
 function write_full(io::IO, as::AbstractVector{Analysis}; header::Bool=true)
     header && println(io, join(FULL_HEADER, '\t'))
@@ -119,11 +120,13 @@ function write_full(io::IO, as::AbstractVector{Analysis}; header::Bool=true)
         lu, lb = lemma_forms(a.lemma)
         for f in expand(a.features)
             t = postag(a.pos, f)
-            for u in (isempty(a.urns) ? [""] : a.urns)
+            urns = isempty(a.urns) ? [""] : a.urns
+            for (i, u) in enumerate(urns)
+                gloss = i <= length(a.short_meanings) ? a.short_meanings[i] : ""
                 println(io, join((a.token, a.form, a.lexeme_id, a.key, a.lemma, a.pos,
-                    feature_string(f), t, u, bc, lu, lb, a.class, dialect_string(a.dialects),
+                    feature_string(f), t, u, gloss, bc, lu, lb, a.class, dialect_string(a.dialects),
                     flag_string(a.flags), a.attested ? "1" : "0", a.stem_id, a.rule_id,
-                    join(a.trace, ","), a.source, join(a.aliases, " ")), '\t'))
+                    join(a.trace, ","), a.source, join(a.aliases, " "), join(a.verbs, " ")), '\t'))
             end
         end
     end

@@ -1,5 +1,6 @@
 id	pattern	suffix	class	accent	features	dialects	flags	notes	source
 D0a1c323bc6	allw	αλλ	w_stem						morpheus:derivs/ascii/allw.asc:1
+D72fe556515	allw	αλ	ew_fut						morpheus:derivs/ascii/allw.asc:2
 D3ca7e3d5b5	allw	ᾱλ	aor1			attic	alpha_after_eir		morpheus:derivs/ascii/allw.asc:3
 Da68104ab7e	allw	ηλ	aor1						morpheus:derivs/ascii/allw.asc:4
 D53cb913690	allw	ᾱλ	aor1			doric			morpheus:derivs/ascii/allw.asc:5
@@ -7,6 +8,7 @@ D1a41d9859c	allw	αλ	aor2						morpheus:derivs/ascii/allw.asc:6
 Dd3e3fc8168	allw	αλκ	perf_act						morpheus:derivs/ascii/allw.asc:7
 D2db4f86a37	allw	ᾱλκ	perf_act			attic	alpha_after_eir		morpheus:derivs/ascii/allw.asc:8
 D6ee083382a	allw	ηλκ	perf_act						morpheus:derivs/ascii/allw.asc:9
+D90fdfc664c	allw	α	perfp_l						morpheus:derivs/ascii/allw.asc:10
 Df2c57f68d3	allw	αλθ	aor_pass						morpheus:derivs/ascii/allw.asc:11
 Dfb5da5c396	aw_denom		aw_pr						morpheus:derivs/ascii/aw_denom.asc:1
 D7f0ef2a360	aw_denom		ew_pr			epic ionic			morpheus:derivs/ascii/aw_denom.asc:2
@@ -27,31 +29,42 @@ Defecfc75da	aw_denom	ᾱ	perfp_vow			doric aeolic			morpheus:derivs/ascii/aw_den
 D7f149b8141	aw_denom	ᾱθ	aor_pass			attic	alpha_after_eir		morpheus:derivs/ascii/aw_denom.asc:17
 Da76ab1c46a	aw_denom	ηθ	aor_pass			attic ionic			morpheus:derivs/ascii/aw_denom.asc:18
 Ddd49ba398d	aw_denom	ᾱθ	aor_pass			doric aeolic			morpheus:derivs/ascii/aw_denom.asc:19
+De7ef4be73a	aw_denom	ᾱσ	fut_perf			attic	alpha_after_eir		morpheus:derivs/ascii/aw_denom.asc:20
+Dd28b502685	aw_denom	ησ	fut_perf			attic ionic			morpheus:derivs/ascii/aw_denom.asc:21
+D085bdbd79c	aw_denom	ᾱσ	fut_perf			doric aeolic			morpheus:derivs/ascii/aw_denom.asc:22
 Dc3b6b1951a	azw	αζ	w_stem						morpheus:derivs/ascii/azw.asc:1
 Dc33f08e26a	azw	ασδ	w_stem			doric aeolic			morpheus:derivs/ascii/azw.asc:2
 Da21d3bb9d9	azw	ασ	reg_fut						morpheus:derivs/ascii/azw.asc:3
 D25c6e4a5aa	azw	αξ	reg_fut						morpheus:derivs/ascii/azw.asc:4
+Dbab8cf8357	azw	αξ	ew_fut			doric			morpheus:derivs/ascii/azw.asc:5
 D506ed996da	azw	ασσ	reg_fut			epic			morpheus:derivs/ascii/azw.asc:6
+Def42b183a2	azw		aw_fut						morpheus:derivs/ascii/azw.asc:7
 D9a27063a56	azw	ασ	aor1						morpheus:derivs/ascii/azw.asc:8
 Dc6ca3590ad	azw	αξ	aor1						morpheus:derivs/ascii/azw.asc:9
 Dccb47f24d8	azw	ασσ	aor1						morpheus:derivs/ascii/azw.asc:10
 D2d7c665ab1	azw	ακ	perf_act						morpheus:derivs/ascii/azw.asc:11
+D3ed21d5933	azw	α	perfp_d						morpheus:derivs/ascii/azw.asc:12
+Dd43b8592b3	azw	α	perfp_g						morpheus:derivs/ascii/azw.asc:13
 D492d516157	azw	ασθ	aor_pass						morpheus:derivs/ascii/azw.asc:14
 D859deb2a7f	azw	αχθ	aor_pass						morpheus:derivs/ascii/azw.asc:15
 Dc535df7a2d	ellw	ελλ	w_stem						morpheus:derivs/ascii/ellw.asc:1
+D90bc032c55	ellw	ελ	ew_fut						morpheus:derivs/ascii/ellw.asc:2
 Db7e0a7535a	ellw	ελσ	reg_fut			epic			morpheus:derivs/ascii/ellw.asc:3
 D5df4e10990	ellw	ειλ	aor1						morpheus:derivs/ascii/ellw.asc:4
 Da6954454a7	ellw	ελλ	aor2						morpheus:derivs/ascii/ellw.asc:5
 Da4d75847a0	ellw	ελσ	aor1			epic			morpheus:derivs/ascii/ellw.asc:6
 Dcfcec85828	ellw	ελκ	perf_act						morpheus:derivs/ascii/ellw.asc:7
+Df49b60e458	ellw	ε	perfp_l						morpheus:derivs/ascii/ellw.asc:8
 D201964b5b9	ellw	ελθ	aor_pass						morpheus:derivs/ascii/ellw.asc:9
 Da29ac4d873	euw	ευ	w_stem						morpheus:derivs/ascii/euw.asc:1
 D6f158e6b2c	euw	ευσ	reg_fut						morpheus:derivs/ascii/euw.asc:2
 Da0fcf63ad3	euw	ευσ	aor1						morpheus:derivs/ascii/euw.asc:3
 Df2bfc54f60	euw	ευκ	perf_act						morpheus:derivs/ascii/euw.asc:4
 D78d70dd076	euw	ευ	perfp_vow						morpheus:derivs/ascii/euw.asc:5
+Dded1e4e6d3	euw	ευ	perfp_s						morpheus:derivs/ascii/euw.asc:6
 D928a1f01ae	euw	ευθ	aor_pass						morpheus:derivs/ascii/euw.asc:7
 D3632926d15	euw	ευσθ	aor_pass						morpheus:derivs/ascii/euw.asc:8
+D8077827853	euw	ευσ	fut_perf						morpheus:derivs/ascii/euw.asc:9
 D6653d45e66	ew_denom		ew_pr						morpheus:derivs/ascii/ew_denom.asc:1
 Dec78309e28	ew_denom	ᾱσ	reg_fut			attic	alpha_after_eir		morpheus:derivs/ascii/ew_denom.asc:2
 Dfc143a9458	ew_denom	ησ	reg_fut						morpheus:derivs/ascii/ew_denom.asc:3
@@ -63,6 +76,8 @@ Dd744c5e3b3	ew_denom	ᾱ	perfp_vow			attic	alpha_after_eir		morpheus:derivs/asci
 Dd26989a380	ew_denom	η	perfp_vow						morpheus:derivs/ascii/ew_denom.asc:9
 Dd4604d8b11	ew_denom	ᾱθ	aor_pass			attic	alpha_after_eir		morpheus:derivs/ascii/ew_denom.asc:10
 D8b03ea4066	ew_denom	ηθ	aor_pass						morpheus:derivs/ascii/ew_denom.asc:11
+D39f0ab73af	ew_denom	ᾱσ	fut_perf			attic	alpha_after_eir		morpheus:derivs/ascii/ew_denom.asc:12
+D9240710ccb	ew_denom	ησ	fut_perf						morpheus:derivs/ascii/ew_denom.asc:13
 Dfece63180d	iaw_denom	ι	aw_pr						morpheus:derivs/ascii/iaw_denom.asc:1
 D8b09f4abf5	iaw_denom	ιᾱσ	reg_fut			attic			morpheus:derivs/ascii/iaw_denom.asc:2
 D9645fc02e8	iaw_denom	ιᾱσ	reg_fut			doric			morpheus:derivs/ascii/iaw_denom.asc:3
@@ -79,20 +94,28 @@ Dd0e2291aa3	iaw_denom	ιη	perfp_vow			epic ionic			morpheus:derivs/ascii/iaw_de
 Da44fac0197	iaw_denom	ιᾱθ	aor_pass			attic			morpheus:derivs/ascii/iaw_denom.asc:14
 Dd1c08e9dff	iaw_denom	ιᾱθ	aor_pass			doric			morpheus:derivs/ascii/iaw_denom.asc:15
 D0057939750	iaw_denom	ιηθ	aor_pass			epic ionic			morpheus:derivs/ascii/iaw_denom.asc:16
+D1f92a30ae9	iaw_denom	ιᾱσ	fut_perf			attic			morpheus:derivs/ascii/iaw_denom.asc:17
+D6820b62499	iaw_denom	ιᾱσ	fut_perf			doric			morpheus:derivs/ascii/iaw_denom.asc:18
+D98cd856678	iaw_denom	ιησ	fut_perf			epic ionic			morpheus:derivs/ascii/iaw_denom.asc:19
 D3a9baae445	illw	ιλλ	w_stem						morpheus:derivs/ascii/illw.asc:1
+D41edadf25d	illw	ιλ	ew_fut						morpheus:derivs/ascii/illw.asc:2
 D1db4515e66	illw	ῑλ	aor1						morpheus:derivs/ascii/illw.asc:3
 D2f5b55eca0	illw	ιλκ	perf_act						morpheus:derivs/ascii/illw.asc:4
+De399b65134	illw	ι	perfp_l						morpheus:derivs/ascii/illw.asc:5
 D2476c2ffda	illw	ιλθ	aor_pass						morpheus:derivs/ascii/illw.asc:6
 D135024483e	inw	ῑν	w_stem						morpheus:derivs/ascii/inw.asc:1
+D5dc0873178	inw	ῐν	ew_fut						morpheus:derivs/ascii/inw.asc:2
 D07ba517fcf	inw	ῑν	aor1						morpheus:derivs/ascii/inw.asc:3
 Ddfdc344051	inw	ικ	perf_act						morpheus:derivs/ascii/inw.asc:4
 D91dc9033db	inw	ι	perfp_vow						morpheus:derivs/ascii/inw.asc:5
 D7c59e1eb13	inw	ινθ	aor_pass						morpheus:derivs/ascii/inw.asc:6
 D5491863907	inw	ῐθ	aor_pass						morpheus:derivs/ascii/inw.asc:7
+Dd976cec986	inw	ῐν	aor2_pass						morpheus:derivs/ascii/inw.asc:8
 D9925e513e0	izw	ιζ	w_stem						morpheus:derivs/ascii/izw.asc:1
 Da1f4ddeb36	izw	ισδ	w_stem			doric			morpheus:derivs/ascii/izw.asc:2
 Db4ab9087d4	izw	ιδδ	w_stem					boeotia	morpheus:derivs/ascii/izw.asc:3
 Dae8b939ff4	izw	ϊζ	w_stem						morpheus:derivs/ascii/izw.asc:4
+Dddc9df7d91	izw	ι	ew_fut						morpheus:derivs/ascii/izw.asc:5
 D503b52883a	izw	ισ	reg_fut						morpheus:derivs/ascii/izw.asc:6
 De224f91125	izw	ιξ	reg_fut						morpheus:derivs/ascii/izw.asc:7
 D3f76a8a53a	izw	ισσ	reg_fut			epic			morpheus:derivs/ascii/izw.asc:8
@@ -102,6 +125,8 @@ De53741a752	izw	ϊσ	aor1				poetic		morpheus:derivs/ascii/izw.asc:12
 D298d0081e6	izw	ιξ	aor1						morpheus:derivs/ascii/izw.asc:13
 Dedc3d727f9	izw	ικ	perf_act						morpheus:derivs/ascii/izw.asc:15
 Dd6b44e1d48	izw	ιχ	perf_act						morpheus:derivs/ascii/izw.asc:16
+Da22826d581	izw	ι	perfp_d						morpheus:derivs/ascii/izw.asc:17
+Dc941c68fa3	izw	ι	perfp_g						morpheus:derivs/ascii/izw.asc:18
 D64a5409e57	izw	ισθ	aor_pass						morpheus:derivs/ascii/izw.asc:19
 D519e73d4b2	izw	ιχθ	aor_pass						morpheus:derivs/ascii/izw.asc:20
 D5070efe064	ow_denom		ow_pr						morpheus:derivs/ascii/ow_denom.asc:1
@@ -110,6 +135,7 @@ Dcdc71ab627	ow_denom	ωσ	aor1						morpheus:derivs/ascii/ow_denom.asc:3
 D33ec48dc06	ow_denom	ωκ	perf_act						morpheus:derivs/ascii/ow_denom.asc:4
 D2f61de9f19	ow_denom	ω	perfp_vow						morpheus:derivs/ascii/ow_denom.asc:5
 D319fb8720e	ow_denom	ωθ	aor_pass						morpheus:derivs/ascii/ow_denom.asc:6
+D3085e9cee4	ow_denom	ωσ	fut_perf						morpheus:derivs/ascii/ow_denom.asc:7
 Da89af537a7	ozw	οζ	w_stem						morpheus:derivs/ascii/ozw.asc:1
 D93ab613e94	ozw	οσδ	w_stem			doric			morpheus:derivs/ascii/ozw.asc:2
 Da215719eac	ozw	οσ	reg_fut						morpheus:derivs/ascii/ozw.asc:3
@@ -118,34 +144,52 @@ Dc45d8888d4	ozw	οσ	aor1						morpheus:derivs/ascii/ozw.asc:5
 Da0b3b10bc9	ozw	οξ	aor1						morpheus:derivs/ascii/ozw.asc:6
 D2a8a0b44ac	ozw	οσσ	aor1						morpheus:derivs/ascii/ozw.asc:7
 D34e65fc332	ozw	οκ	perf_act						morpheus:derivs/ascii/ozw.asc:8
+D1f086a391b	ozw	ο	perfp_d						morpheus:derivs/ascii/ozw.asc:9
+D4d3eb6cc20	ozw	ο	perfp_g			doric			morpheus:derivs/ascii/ozw.asc:10
 D748f31f08d	ozw	οσθ	aor_pass						morpheus:derivs/ascii/ozw.asc:11
 D26ea6e7977	ozw	οχθ	aor_pass			doric			morpheus:derivs/ascii/ozw.asc:12
 Da74ecb47c2	ptw	πτ	w_stem						morpheus:derivs/ascii/ptw.asc:1
 D1f8534457d	ptw	ψ	reg_fut						morpheus:derivs/ascii/ptw.asc:2
 Df6ba958357	ptw	ψ	aor1						morpheus:derivs/ascii/ptw.asc:3
 D29ed382e45	ptw	φ	perf_act						morpheus:derivs/ascii/ptw.asc:4
+D167a7be2e9	ptw		perfp_p						morpheus:derivs/ascii/ptw.asc:5
 D46d539943c	ptw	φθ	aor_pass						morpheus:derivs/ascii/ptw.asc:6
+D5b309957f9	ptw	φ	aor2_pass						morpheus:derivs/ascii/ptw.asc:7
+Dbd4ef2b27e	ptw	β	aor2_pass						morpheus:derivs/ascii/ptw.asc:8
+D010d7d2766	ptw	π	aor2_pass						morpheus:derivs/ascii/ptw.asc:9
+D30c0904885	ptw	ψ	fut_perf						morpheus:derivs/ascii/ptw.asc:10
 D823249e7a9	ss	σσ	w_stem						morpheus:derivs/ascii/ss.asc:1
 D3d457809ac	ss	σδ	w_stem			doric			morpheus:derivs/ascii/ss.asc:2
 D78251d58fc	ss	ττ	w_stem			attic			morpheus:derivs/ascii/ss.asc:3
 D6b831875cb	ss	ξ	reg_fut						morpheus:derivs/ascii/ss.asc:4
 Daa39961988	ss	ξ	aor1						morpheus:derivs/ascii/ss.asc:5
 D241d874eb1	ss	χ	perf_act						morpheus:derivs/ascii/ss.asc:6
+D86c69a5c8a	ss		perfp_g						morpheus:derivs/ascii/ss.asc:7
 D1bb39459a2	ss	χθ	aor_pass						morpheus:derivs/ascii/ss.asc:8
 D0d0545e737	ss	γ	aor_pass						morpheus:derivs/ascii/ss.asc:9
+D6767e81065	ss	ξ	fut_perf						morpheus:derivs/ascii/ss.asc:10
 Db474dd3fb7	ullw	υλλ	w_stem						morpheus:derivs/ascii/ullw.asc:1
+D20f4b49f96	ullw	ῠλ	ew_fut						morpheus:derivs/ascii/ullw.asc:2
 D4ef1173346	ullw	ῡλ	aor1						morpheus:derivs/ascii/ullw.asc:3
+De0212b5dd5	ullw	υ	perfp_l						morpheus:derivs/ascii/ullw.asc:5
 D4a83973f0b	ullw	υλθ	aor_pass						morpheus:derivs/ascii/ullw.asc:6
 D4b6ed567aa	unw	ῡν	w_stem						morpheus:derivs/ascii/unw.asc:1
+Df006248471	unw	υν	ew_fut						morpheus:derivs/ascii/unw.asc:2
 De5536422d2	unw	ῡν	aor1						morpheus:derivs/ascii/unw.asc:3
 D45c9f8b48b	unw	ῡκ	perf_act						morpheus:derivs/ascii/unw.asc:4
 D1263692a76	unw	υγκ	perf_act						morpheus:derivs/ascii/unw.asc:5
+Df1ca518c7c	unw	υ	perfp_n						morpheus:derivs/ascii/unw.asc:6
+Daabb9e35ac	unw		perfp_un						morpheus:derivs/ascii/unw.asc:7
 Da282aeb75f	unw	υνθ	aor_pass						morpheus:derivs/ascii/unw.asc:8
 Daeb5b5f893	urw	ῡρ	w_stem						morpheus:derivs/ascii/urw.asc:1
+Daaecfb3e3a	urw	ῠρ	ew_fut						morpheus:derivs/ascii/urw.asc:2
 Dbd5c5c1fca	urw	ῡρ	aor1						morpheus:derivs/ascii/urw.asc:3
 D1fc3716b5f	urw	υρσ	aor1			epic			morpheus:derivs/ascii/urw.asc:4
 Dec08dfbb06	urw	υρκ	perf_act						morpheus:derivs/ascii/urw.asc:5
+D4c11e49a67	urw	υ	perfp_r						morpheus:derivs/ascii/urw.asc:6
 D172a1fd63a	urw	υρθ	aor_pass						morpheus:derivs/ascii/urw.asc:7
+D5ec1726be0	urw	υρ	aor2_pass						morpheus:derivs/ascii/urw.asc:8
+Dd0ff1a17d4	urw	υρσ	fut_perf						morpheus:derivs/ascii/urw.asc:9
 D7e394ec319	uzw	υζ	w_stem						morpheus:derivs/ascii/uzw.asc:1
 Db4227392ba	uzw	υσδ	w_stem			doric			morpheus:derivs/ascii/uzw.asc:2
 Db464a1a237	uzw	υσ	reg_fut						morpheus:derivs/ascii/uzw.asc:3
@@ -154,5 +198,7 @@ D4e028c9e10	uzw	υσ	aor1						morpheus:derivs/ascii/uzw.asc:5
 D5c67eafc6d	uzw	υξ	aor1						morpheus:derivs/ascii/uzw.asc:6
 D053e443dfa	uzw	υσσ	aor1						morpheus:derivs/ascii/uzw.asc:7
 Dfb8f39d1d3	uzw	υκ	perf_act						morpheus:derivs/ascii/uzw.asc:8
+D793b4c597d	uzw	υ	perfp_d						morpheus:derivs/ascii/uzw.asc:9
+D615f64736e	uzw	υ	perfp_g			doric			morpheus:derivs/ascii/uzw.asc:10
 Df603970bbe	uzw	υσθ	aor_pass						morpheus:derivs/ascii/uzw.asc:11
 D9ecc388b5a	uzw	υχθ	aor_pass						morpheus:derivs/ascii/uzw.asc:12
