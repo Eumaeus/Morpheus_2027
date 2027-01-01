@@ -1,6 +1,84 @@
 kind	form	lemma	features	class	detail
-extra	a(pa/ntwn	a)panta/w	impf ind act 1 sg	aw_pr	ἀπάντων doric aeolic contracted crasis:ὁ,augment:A95bc94b364
-extra	a(pa/ntwn	a)panta/w	impf ind act 3 pl	aw_pr	ἀπάντων doric aeolic contracted crasis:ὁ,augment:A95bc94b364
+extra	dihgh/sato	dia/-a(ge/omai	aor ind mp 3 sg	aor1	διηγήσατο attic epic ionic  augment:Ac96e844014
+extra	dihgh/sato	dia/-a)ga/w	aor ind mid 3 sg	aor1	διηγήσατο attic ionic  augment:Af2a7b93ae6
+extra	e)poi/hse	e)pi/-oi)a/w	aor ind act 3 sg	aor1	ἐποίησε attic ionic unaugmented
+extra	e)poi/hsen	e)pi/-oi)a/w	aor ind act 3 sg	aor1	ἐποίησεν attic ionic movable_nu unaugmented
+extra	e)poih/sw	e)pi/-oi)a/w	aor ind mid 2 sg	aor1	ἐποιήσω attic ionic unaugmented
+extra	e)poih/sw	e)pi/-oi)a/w	aor subj act 1 sg	aor1	ἐποιήσω attic ionic
+extra	perie/streya	peri/,ei)s-tre/pw	aor ind act 1 sg	aor1	περιέστρεψα homeric ionic unaugmented ἐσ_for_εἰσ
+extra	a)peklh/|sqhn	a)po/-klh/|zw1	aor ind pass 1 sg	aor_pass	ἀπεκλῄσθην ionic  augment:syllabic
+extra	a)peklh/|sqhn	a)po/-klh/|zw1	aor ind pass 3 pl	aor_pass	ἀπεκλῄσθην ionic dialect_conflict augment:syllabic
+extra	e)cepla/gh	e)k-pla/ssw	aor ind pass 3 sg	aor_pass	ἐξεπλάγη   augment:syllabic
+extra	ei)sarpasqei/s	ei)s-a(rpa/zw	aor ptcp pass masc nom sg	aor_pass	εἰσαρπασθείς
+extra	ei)sarpasqei/s	ei)s-a(rpa/zw	aor ptcp pass masc voc sg	aor_pass	εἰσαρπασθείς
+extra	kataleifqh=nai	kata/-a)lei/fw	aor inf pass	aor_pass	καταλειφθῆναι
+extra	a)na/bhte	a)na/-a)ba/w	impf ind act 2 pl	ath_primary	ἀνάβητε homeric ionic doric aeolic  augment:A95bc94b364
+extra	a)na/bhte	a)na/-a)ba/w	pres imp act 2 pl	ath_primary	ἀνάβητε
+extra	a)na/bhte	a)na/-a)ba/w	pres ind act 2 pl	ath_primary	ἀνάβητε
+extra	a)nasta=sa	a)na/-sta/zw	fut ptcp act fem nom sg	aw_fut	ἀναστᾶσα doric
+extra	a)nasta=sa	a)na/-sta/zw	fut ptcp act fem voc sg	aw_fut	ἀναστᾶσα doric
+extra	a)panth/sas	a)po/,a)nti/-a)sa/w	impf ind act 2 sg	aw_pr	ἀπαντήσας attic epic ionic contracted augment:Af2a7b93ae6
+extra	u(poyi/as	u(po/-yia/w	impf ind act 2 sg	aw_pr	ὑποψίας homeric ionic contracted unaugmented
+extra	diakei=sqai	dia/-a)ke/omai	fut inf mid	ew_fut	διακεῖσθαι attic contracted
+extra	e)parei=te	e)pi/-a)ei/rw	fut ind act 2 pl	ew_fut	ἐπαρεῖτε attic epic ionic contracted
+extra	a)piou=sa	a)po/-i(e/w	pres ptcp act fem nom sg	ew_pr	ἀπιοῦσα attic epic ionic doric contracted dialect_conflict unaspirated_preverb
+extra	a)piou=sa	a)po/-i(e/w	pres ptcp act fem voc sg	ew_pr	ἀπιοῦσα attic epic ionic doric contracted dialect_conflict unaspirated_preverb
+extra	diakei=sqai	dia/-a)ke/omai	pres inf mp	ew_pr	διακεῖσθαι attic epic contracted
+extra	diakei=sqai	dia/-a)ke/w	pres inf mp	ew_pr	διακεῖσθαι attic epic contracted
+extra	diakei=sqai	dia/-ke/w	pres inf mp	ew_pr	διακεῖσθαι attic epic contracted
+extra	diakonou=san	dia/-a)kona/w	pres ptcp act fem acc sg	ew_pr	διακονοῦσαν epic contracted
+extra	diakonou=san	dia/-kone/w	pres ptcp act fem acc sg	ew_pr	διακονοῦσαν attic epic doric contracted
+extra	e)poiou/mhn	e)pi/-oi)a/w	impf ind mp 1 sg	ew_pr	ἐποιούμην epic ionic contracted unaugmented
 extra	o(dou=	o(da/w	impf ind mp 2 sg	ew_pr	ὁδοῦ attic epic ionic contracted unaugmented dialect_conflict
+extra	prosi/oi	pro/-se/w	pres opt act 3 sg	ew_pr	προσίοι doric
+extra	prosi/oito	pro/-se/w	pres opt mp 3 sg	ew_pr	προσίοιτο doric
+extra	e)camarth/sontai	e)k-a(marte/w	futperf ind mp 3 pl	fut_perf	ἐξαμαρτήσονται doric aeolic reduplicated
+extra	a)sme/nh	a)/smenos	fem acc du	hs_es	ἀσμένη doric aeolic contracted
+extra	a)sme/nh	a)/smenos	fem acc sg	hs_es	ἀσμένη attic epic doric contracted
+extra	a)sme/nh	a)/smenos	fem nom du	hs_es	ἀσμένη doric aeolic contracted
+extra	a)sme/nh	a)/smenos	fem voc du	hs_es	ἀσμένη doric aeolic contracted
+extra	a)sme/nh	a)/smenos	masc acc du	hs_es	ἀσμένη doric aeolic contracted
+extra	a)sme/nh	a)/smenos	masc acc sg	hs_es	ἀσμένη attic epic doric contracted
+extra	a)sme/nh	a)/smenos	masc nom du	hs_es	ἀσμένη doric aeolic contracted
+extra	a)sme/nh	a)/smenos	masc voc du	hs_es	ἀσμένη doric aeolic contracted
+extra	a)sme/nh	a)/smenos	neut acc du	hs_es	ἀσμένη doric aeolic contracted
+extra	a)sme/nh	a)/smenos	neut acc pl	hs_es	ἀσμένη attic epic doric contracted
+extra	a)sme/nh	a)/smenos	neut nom du	hs_es	ἀσμένη doric aeolic contracted
+extra	a)sme/nh	a)/smenos	neut nom pl	hs_es	ἀσμένη attic epic doric contracted
+extra	a)sme/nh	a)/smenos	neut voc du	hs_es	ἀσμένη doric aeolic contracted
+extra	a)sme/nh	a)/smenos	neut voc pl	hs_es	ἀσμένη attic epic doric contracted
+extra	ei)sio/ntes	ei)s-ei)mi/	pres ptcp act masc nom pl	irreg_mi	εἰσιόντες doric
+extra	ei)sio/ntes	ei)s-ei)mi/	pres ptcp act masc voc pl	irreg_mi	εἰσιόντες doric
+extra	ei)siw/n	ei)s-ei)mi/	pres ptcp act masc nom sg	irreg_mi	εἰσιών doric
+extra	*)arei/ou	a)rei/wn	masc gen sg	os_h_on	ἀρείου
+extra	*)arei/ou	a)rei/wn	neut gen sg	os_h_on	ἀρείου
+extra	mei/zw	me/gas	masc acc du	os_h_on	μείζω
+extra	mei/zw	me/gas	masc gen sg	os_h_on	μείζω doric aeolic
+extra	mei/zw	me/gas	masc nom du	os_h_on	μείζω
+extra	mei/zw	me/gas	masc voc du	os_h_on	μείζω
+extra	mei/zw	me/gas	neut acc du	os_h_on	μείζω
+extra	mei/zw	me/gas	neut gen sg	os_h_on	μείζω doric aeolic
+extra	mei/zw	me/gas	neut nom du	os_h_on	μείζω
+extra	mei/zw	me/gas	neut voc du	os_h_on	μείζω
+extra	*qesmofori/ois	*qesmofo/ria-pl	neut dat pl	os_ou	Θεσμοφορίοις
+extra	a)piou=sa	a)po/-i)o/w	pres ptcp act fem nom sg	ow_pr	ἀπιοῦσα attic ionic contracted
+extra	a)piou=sa	a)po/-i)o/w	pres ptcp act fem voc sg	ow_pr	ἀπιοῦσα attic ionic contracted
+extra	e)nqumou/menos	e)n-qumo/w	pres ptcp mp masc nom sg	ow_pr	ἐνθυμούμενος  contracted
+extra	e)pequ/moun	e)pi/-qumo/w	impf ind act 1 sg	ow_pr	ἐπεθύμουν  contracted augment:syllabic
+extra	e)pequ/moun	e)pi/-qumo/w	impf ind act 3 pl	ow_pr	ἐπεθύμουν  contracted augment:syllabic
+extra	e)poiou/mhn	e)pi/-oi)o/omai	impf ind mp 1 sg	ow_pr	ἐποιούμην homeric ionic contracted unaugmented
+extra	ei)so/dous	ei)s-o(do/w	impf ind act 2 sg	ow_pr	εἰσόδους homeric ionic contracted unaugmented
+extra	prospoioume/nh	pro/s-poio/w	pres ptcp mp fem nom sg	ow_pr	προσποιουμένη attic epic ionic contracted
+extra	prospoioume/nh	pro/s-poio/w	pres ptcp mp fem voc sg	ow_pr	προσποιουμένη attic epic ionic contracted
+extra	u(ponow=n	u(po/-noo/w	pres inf act	ow_pr	ὑπονοῶν doric contracted
+extra	u(ponow=n	u(po/-noo/w	pres ptcp act masc nom sg	ow_pr	ὑπονοῶν  contracted
+extra	u(ponow=n	u(po/-noo/w	pres ptcp act masc voc sg	ow_pr	ὑπονοῶν doric aeolic contracted
+extra	u(ponow=n	u(po/-noo/w	pres ptcp act neut acc sg	ow_pr	ὑπονοῶν doric aeolic contracted
+extra	u(ponow=n	u(po/-noo/w	pres ptcp act neut nom sg	ow_pr	ὑπονοῶν doric aeolic contracted
+extra	u(ponow=n	u(po/-noo/w	pres ptcp act neut voc sg	ow_pr	ὑπονοῶν doric aeolic contracted
 extra	e)c	e)c		prep	ἐξ  free_accent
-extra	a(/pantes	a)pa/ntomai	impf ind act 2 sg	w_stem	ἄπαντες doric aeolic  crasis:ὁ,augment:A95bc94b364,outer_augment
+extra	e)camarth/sontai	e)k-a(marte/w	fut ind mid 3 pl	reg_fut	ἐξαμαρτήσονται
+extra	e)poih/sw	e)pi/-oi)a/w	fut ind act 1 sg	reg_fut	ἐποιήσω attic ionic
+extra	mequ/wn	meta/-u(/w	pres ptcp act masc nom sg	w_stem	μεθύων
+missing	a)porw=men	a)porrai/nw	fut ind act 1 pl	aw_fut	epic contr poetic raw_preverb azw
+missing	da=|das	dai/s1	fem acc pl	s_dos	

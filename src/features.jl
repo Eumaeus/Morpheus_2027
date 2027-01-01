@@ -216,7 +216,13 @@ function restrict(stem::Features, ending::Features)
         end
     end
     if s[8] != 0
-        s[8] & e[8] == 0 && return nothing
+        if e[8] == 0
+            out = Base.setindex(out, s[8], 8)
+        else
+            v = s[8] & e[8]
+            v == 0 && return nothing
+            out = Base.setindex(out, v, 8)
+        end
     end
     return Features(out)
 end

@@ -25,27 +25,34 @@ repository's code.
 | `preverbs.tsv` | `rule_files/raw_preverbs.table` |
 | `augments.tsv` | tables in `src/morphlib/augment.c` |
 | `crasis.tsv` | tables in `src/anal/checkcrasis.c` and `src/anal/docrasis.c` |
+| `verb_links.tsv` | verbal adjectives linked to verbs, from `steminds/vbind`, derivation suffixes, and LSJ |
 
 Changes made: Beta Code was converted to Unicode, labels were renamed,
 duplicate rows were dropped, ids were added, and part of speech was assigned
-from the inflection class. `import-report/` lists what was left out.
+from the inflection class. Irregular comparison stems carry degree. A few
+pronominal lemmata are classed as adjectives. `import-report/` lists what
+was left out.
 
 ## Terms
 
-The source repository is released under the Mozilla Public License 2.0
-(copy in `LICENSE-MPL-2.0`) and states no separate terms for the data. These
-tables are distributed under the same license.
+Published terms, unchanged by this note:
 
-The upstream Perseus release states that, unless otherwise indicated, its
-contents are under CC BY-SA 3.0 US and that modifications should be offered
-to Perseus. Which terms govern the stem library has not been confirmed with
-Perseus.
+- The source repository [perseids-tools/morpheus](https://github.com/perseids-tools/morpheus) is released under the Mozilla Public License 2.0 (copy in `LICENSE-MPL-2.0`) and states no separate terms for the data.
+- The upstream Perseus release states that, unless otherwise indicated, its contents are under CC BY-SA 3.0 US and that modifications should be offered to Perseus.
+
+The repository owner reports a conversation with Gregory Crane and Neel Smith
+and is confident that the Perseus stem library can be used under the most
+generous license. That conversation is the basis for treating the library
+that way. The published notices above are kept so the original terms stay
+visible.
 
 ## Regenerating
 
 ```
 julia --project=. bin/import.jl /path/to/morpheus \
-  --lsj /path/to/Dramaturg.jl/source-data/dictionaries/lsj_index_beta.tsv
+  --lsj /path/to/Dramaturg.jl/source-data/dictionaries/lsj_index_beta.tsv \
+  --lsj-cex /path/to/Dramaturg.jl/source-data/dictionaries/lsj_chicago.cex \
+  --classes all
 ```
 
 Do not edit these files by hand. Put additions in `data/editorial/`.

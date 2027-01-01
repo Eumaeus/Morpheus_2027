@@ -6,7 +6,7 @@
 - `dialects`: accepted dialects (0 accepts all).
 - `mode`: `:filter` drops other dialects; `:rank` keeps them after accepted ones.
 - `unaugmented`: allow unaugmented past tenses.
-- `open_compounds`: `:fallback` (only when nothing attested matches), `:always`, or `:never`.
+- `open_compounds`: `:always` (keep guesses, marked unattested), `:fallback` (only when nothing attested matches), or `:never`.
 - `variants`: enabled surface rewrites.
 - `exclude`: flags to drop, such as `:poetic`.
 - `crasis_agreement`: require the second word of a crasis to agree with the article.
@@ -14,9 +14,9 @@
 Base.@kwdef struct Profile
     name::String = "all"
     dialects::Dialects = 0x00
-    mode::Symbol = :filter
+    mode::Symbol = :rank
     unaugmented::Bool = true
-    open_compounds::Symbol = :fallback
+    open_compounds::Symbol = :always
     variants::Vector{Symbol} = [:lowercase, :elision, :prodelision, :spelling, :crasis, :enclitic_suffix]
     exclude::Flags = 0x00000000
     crasis_agreement::Bool = false
@@ -27,13 +27,13 @@ const ALL_DIALECTS = Profile()
 
 const PROFILES = Dict{String,Profile}(
     "all" => ALL_DIALECTS,
-    "attic" => Profile(name="attic", dialects=D_ATTIC | D_PROSE, unaugmented=false,
+    "attic" => Profile(name="attic", dialects=D_ATTIC | D_PROSE, mode=:rank, unaugmented=false,
         exclude=FL_POETIC | FL_DIALECT_CONFLICT, crasis_agreement=true),
     "attic-ranked" => Profile(name="attic-ranked", dialects=D_ATTIC | D_PROSE, mode=:rank,
         exclude=FL_DIALECT_CONFLICT),
-    "ionic" => Profile(name="ionic", dialects=D_IONIC | D_PROSE),
-    "epic" => Profile(name="epic", dialects=D_EPIC | D_IONIC | D_AEOLIC),
-    "doric" => Profile(name="doric", dialects=D_DORIC),
+    "ionic" => Profile(name="ionic", dialects=D_IONIC | D_PROSE, mode=:rank),
+    "epic" => Profile(name="epic", dialects=D_EPIC | D_IONIC | D_AEOLIC, mode=:rank),
+    "doric" => Profile(name="doric", dialects=D_DORIC, mode=:rank),
 )
 
 function profile(name::AbstractString)

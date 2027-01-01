@@ -17,6 +17,7 @@ length is written with a combining macron or breve. Column lists are in
 | `compounds` | attested compound verb (preverbs + base lexeme) |
 | `preverbs`, `augments`, `crasis` | sound and surface rules |
 | `links` | link from a lexeme to a lexicon URN |
+| `verb_links` | verbal adjective linked back to its verb |
 
 Ids are hashes of the source content, so reimporting the same data gives the
 same ids. A lexeme id depends only on its Morpheus lemma.
@@ -61,6 +62,7 @@ One row per analysis, feature combination and LSJ link.
 | `rules` | Sound rules and surface rewrites applied |
 | `source` | Where the stem came from |
 | `alias_lemmata` | Other Morpheus lemmata for the same lexeme or stem |
+| `verb_lemmata` | Morpheus keys of the verbs a verbal adjective is formed from |
 
 The six Dramaturg columns are `token`, `beta_form`, `dramaturg_lemma`,
 `beta_lemma`, `lsj_urn` and `postag`.

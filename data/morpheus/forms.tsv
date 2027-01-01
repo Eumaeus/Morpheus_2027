@@ -495,8 +495,8 @@ W329366f503	L3838070ce4	ἀγχιστίνδην	adverb		fixed							morpheus:ste
 W906f434e56	Le1b4c42c1e	ἀγχόθεν	adverb		fixed							morpheus:steminds/nomind:16761
 W97adb6e55f	L5e4bc657f9	ἀγχόθι	adverb		fixed							morpheus:steminds/nomind:16762
 W73f8d83dda	Lcac66f930b	ἀγχόσε	adverb		fixed							morpheus:steminds/nomind:16763
-Wd03dbd77d2	L3ab0164184	ἀγχότατα	adverb		fixed							morpheus:steminds/nomind:16764
-W13d0132d93	L3ab0164184	ἀγχοτάτω	adverb		fixed							morpheus:steminds/nomind:16765
+Wd03dbd77d2	L3ab0164184	ἀγχότατα	adverb		fixed	superl						morpheus:steminds/nomind:16764
+W13d0132d93	L3ab0164184	ἀγχοτάτω	adverb		fixed	superl						morpheus:steminds/nomind:16765
 W15a488a993	L25cd47fb8e	ἀγχοῦ	adverb		fixed							morpheus:steminds/nomind:16766
 Wd80e8bf377	L307b224f5c	ἀηδοῖ	irreg_decl3		fixed	fem voc sg					*ar.	morpheus:steminds/nomind:16767
 W6bf1e9d461	L307b224f5c	ἀηδους	irreg_decl3		recessive	fem gen sg					*soph.	morpheus:steminds/nomind:16768
@@ -800,8 +800,8 @@ Wa048c16c8a	Lfc9764c33e	ἀνωμοτίς	adverb		fixed						a_priv	morpheus:ste
 W2a1b200d17	Le4e98cc4e7	ἄνωθε	adverb		fixed							morpheus:steminds/nomind:17052
 W7ed4244e78	Le4e98cc4e7	ἄνωθεν	adverb		fixed							morpheus:steminds/nomind:17053
 W570c75d0f0	L28c950f5c0	ἀνωστικῶς	adverb		fixed							morpheus:steminds/nomind:17054
-W7552eb6ecf	Ldecc7824d5	ἀνωτάτω	adverb		fixed			no_comparison			irregular_superlative	morpheus:steminds/nomind:17055
-Wcac6744e70	Ldecc7824d5	ἀνωτέρω	adverb		fixed			no_comparison			irregular_comparative	morpheus:steminds/nomind:17056
+W7552eb6ecf	Ldecc7824d5	ἀνωτάτω	adverb		fixed	superl		no_comparison			irregular_superlative	morpheus:steminds/nomind:17055
+Wcac6744e70	Ldecc7824d5	ἀνωτέρω	adverb		fixed	comp		no_comparison			irregular_comparative	morpheus:steminds/nomind:17056
 We9b131dd19	L2192fe06f0	ἀνωτέρωθεν	adverb		fixed							morpheus:steminds/nomind:17057
 W662e0ad73a	L7769bddbca	ἀολλήδην	adverb		fixed							morpheus:steminds/nomind:17058
 W006a4093fb	Lc2c4ec8ad0	ἀπαξαπλῶς	adverb		fixed							morpheus:steminds/nomind:17059
@@ -977,7 +977,7 @@ W751670d2dd	L9a29c20171	ἀσπουδεί	adverb		fixed							morpheus:steminds/
 W87228a9c22	L9a29c20171	ἀσπουδῑ́	adverb		fixed							morpheus:steminds/nomind:17220
 We49451f8d4	L1232389008	ἄσσα	indef		enclitic	neut acc pl	epic	enclitic				morpheus:steminds/nomind:17221
 W910334ce10	Lb6ffb58fcb	ἆσσον	adverb		fixed	comp						morpheus:steminds/nomind:17222
-W21656c6f01	Lb6ffb58fcb	ἀσσοτάτω	adverb		fixed	superl						morpheus:steminds/nomind:17223
+W21656c6f01	Lb6ffb58fcb	ἀσσοτάτω	adverb		fixed	superl comp						morpheus:steminds/nomind:17223
 W3f78307383	Lb6ffb58fcb	ἀσσοτέρω	adverb		fixed	comp						morpheus:steminds/nomind:17224
 W6fe641deeb	L47a15e16b3	ἀστακτί	adverb		fixed							morpheus:steminds/nomind:17225
 W13a58225d2	L7d4cdba15e	ἀστενακτί	adverb		fixed							morpheus:steminds/nomind:17226
@@ -1459,7 +1459,7 @@ Wd05525f5f5	L7e6cb4146b	δυσκλέα	hs_es		fixed	neut acc pl						morpheus:st
 W2c65861700	L89f403a9bd	δυσκυλίστως	adverb		fixed							morpheus:steminds/nomind:17661
 W898491d34e	Lc001bc6d76	δύσμητερ	hr_eros		fixed	fem nom/voc sg						morpheus:steminds/nomind:17662
 Wdb06ebe470	L864ca21792	δυσσῴστως	adverb		fixed							morpheus:steminds/nomind:17663
-Wcb6e419088	L07aeebb5e4	δυστᾱνωτάτως	adverb		fixed		doric	no_comparison			irregular_superlative	morpheus:steminds/nomind:17664
+Wcb6e419088	L07aeebb5e4	δυστᾱνωτάτως	adverb		fixed	superl	doric	no_comparison			irregular_superlative	morpheus:steminds/nomind:17664
 W61fe589c3b	L97fbb3897d	δυσυπνήτως	adverb		fixed							morpheus:steminds/nomind:17665
 W658fbef6ac	Lffd5de02ba	δυσχεραινόντως	adverb		fixed							morpheus:steminds/nomind:17666
 W156740631c	Labeb96c0f4	δύω	numeral		fixed		epic					morpheus:steminds/nomind:17667
@@ -1629,8 +1629,8 @@ W3e7bb1668f	L361b24e51e	ἔξοχα	adverb		fixed							morpheus:steminds/nomind
 W154941b47c	L82c94bfcae	ἐξύπερθε	adverb		fixed							morpheus:steminds/nomind:17819
 W4e4dab2b1a	L61ba4392a2	ἔξω	adverb		fixed							morpheus:steminds/nomind:17820
 W6ce0270f3a	L2c8ea9ee30	ἔξωθεν	adverb		fixed							morpheus:steminds/nomind:17821
-W6011a825ab	L1f107e0358	ἐξωτάτω	adverb		fixed			no_comparison			irregular_superlative	morpheus:steminds/nomind:17822
-Wcf9a33dcc3	L1f94c6a817	ἐξωτέρω	adverb		fixed			no_comparison			irregular_comparative	morpheus:steminds/nomind:17823
+W6011a825ab	L1f107e0358	ἐξωτάτω	adverb		fixed	superl		no_comparison			irregular_superlative	morpheus:steminds/nomind:17822
+Wcf9a33dcc3	L1f94c6a817	ἐξωτέρω	adverb		fixed	comp		no_comparison			irregular_comparative	morpheus:steminds/nomind:17823
 W5e8dfee402	Lb31ebb407a	ἐείκοσι	numeral		fixed		epic					morpheus:steminds/nomind:17824
 Weac52ac4e9	Lb31ebb407a	ἐείκοσιν	numeral		fixed		epic					morpheus:steminds/nomind:17825
 Wfcad61fa27	Lb31ebb407a	ἐείκοσιν	numeral		fixed		epic	movable_nu				morpheus:steminds/nomind:17825
@@ -1647,9 +1647,9 @@ Wa27a04abad	L4a76d808a1	ἐγερτί	adverb		fixed							morpheus:steminds/nomi
 Wef9fd2e28b	L18a5a601d0	ἐγγύθεν	adverb		fixed							morpheus:steminds/nomind:17836
 W601ff67ab7	L84f65ba60e	ἐγγύθι	adverb		fixed							morpheus:steminds/nomind:17837
 W27b9c8ca45	L4ade08232d	ἐγγύς	adverb		fixed							morpheus:steminds/nomind:17838
-W1f8cdb2a03	L4ade08232d	ἐγγύτατα	adverb		fixed			no_comparison			irregular_superlative	morpheus:steminds/nomind:17839
-W9a1b532a07	L4ade08232d	ἐγγυτάτω	adverb		fixed			no_comparison			irregular_superlative	morpheus:steminds/nomind:17840
-W60027e79c7	L4ade08232d	ἐγγυτέρω	adverb		fixed			no_comparison			irregular_comparative	morpheus:steminds/nomind:17841
+W1f8cdb2a03	L4ade08232d	ἐγγύτατα	adverb		fixed	superl		no_comparison			irregular_superlative	morpheus:steminds/nomind:17839
+W9a1b532a07	L4ade08232d	ἐγγυτάτω	adverb		fixed	superl		no_comparison			irregular_superlative	morpheus:steminds/nomind:17840
+W60027e79c7	L4ade08232d	ἐγγυτέρω	adverb		fixed	comp		no_comparison			irregular_comparative	morpheus:steminds/nomind:17841
 W1e77cd75c8	Le39df84fc7	ἐγκάς	adverb		fixed							morpheus:steminds/nomind:17842
 W0517adc776	L2d3319b08d	ἐγκαταμεμιγμένως	adverb		fixed							morpheus:steminds/nomind:17843
 W4aa46ea38a	L9a36881599	ἐγκεκλιμένως	adverb		fixed							morpheus:steminds/nomind:17844
@@ -1718,7 +1718,7 @@ W002f900063	Lca8e8cd741	ἐλελελεῦ	exclam		fixed							morpheus:steminds
 W681c9ff830	Le79f4699e7	ἐλελεῦ	exclam		fixed							morpheus:steminds/nomind:17904
 W50679563a2	Lf6ea877fba	ἐλεόν	adverb		fixed							morpheus:steminds/nomind:17905
 W415ab9231e	L33d48d9ae7	ἐλλειπόντως	adverb		fixed							morpheus:steminds/nomind:17906
-W248acd6542	Lba398e0da3	ἐλλοξοτέρως	adverb		fixed							morpheus:steminds/nomind:17907
+W248acd6542	Lba398e0da3	ἐλλοξοτέρως	adverb		fixed	comp						morpheus:steminds/nomind:17907
 W879444cdad	L084c45d06b	ἐμ	prep		none		epic	proclitic				morpheus:steminds/nomind:17908
 Web18415451	L084c45d06b	ἔμ	prep		none		epic	proclitic				morpheus:steminds/nomind:17908
 Wd64b0a6916	L77949ca06d	ἐμαυτά	pron1		fixed	neut acc pl						morpheus:steminds/nomind:17909
@@ -1842,7 +1842,7 @@ W52247a8c62	Lf19c4e2348	ἔνδον	adverb		fixed							morpheus:steminds/nomind
 W82c9210423	L6093e27184	ἔνδοθεν	adverb		fixed							morpheus:steminds/nomind:18011
 Wc6bff0d2c4	L9e314d6bcc	ἔνδοθι	adverb		fixed							morpheus:steminds/nomind:18012
 Wf36a072485	Ledbbfd3413	ἐνδοτάτω	adverb		fixed							morpheus:steminds/nomind:18013
-W6d09e1c191	Lc640b82dac	ἐνδοτέρω	adverb		fixed							morpheus:steminds/nomind:18014
+W6d09e1c191	Lc640b82dac	ἐνδοτέρω	adverb		fixed	comp						morpheus:steminds/nomind:18014
 We7e2e5d1ca	L82960dd2f2	ἐνδυκέως	adverb		fixed							morpheus:steminds/nomind:18015
 Wbe494b0d66	L0a7eb64d84	ἐνενήκοντα	numeral		fixed							morpheus:steminds/nomind:18016
 W1c6ceac0e9	L1fed2af009	ἔνερθε	prep		fixed							morpheus:steminds/nomind:18017
@@ -2512,7 +2512,7 @@ Wbad984346f	L9a701418ef	ἰού	exclam		fixed							morpheus:steminds/nomind:186
 W64cd952be5	L9a701418ef	ἰοῦ	exclam		fixed							morpheus:steminds/nomind:18623
 W7209f48197	L8bfe826a99	ἰθύ	adverb		fixed							morpheus:steminds/nomind:18624
 W6f8b5b6cc5	L2cc8cd22dd	ἰθύν	us_ews		fixed	fem acc sg						morpheus:steminds/nomind:18625
-W424fe98cc8	L32bffd4315	ἰθύντατα	adverb		fixed							morpheus:steminds/nomind:18626
+W424fe98cc8	L32bffd4315	ἰθύντατα	adverb		fixed	superl						morpheus:steminds/nomind:18626
 W9cb26c8fc9	L8bfe826a99	ἰθύς	adverb		fixed							morpheus:steminds/nomind:18627
 Wf2420e1656	Lc46cbf1e10	ἰσάκις	adverb		fixed							morpheus:steminds/nomind:18628
 W0eee141a44	L28aa8adcf1	ἰσθμοῖ	adverb		fixed						geog_name	morpheus:steminds/nomind:18629
@@ -2538,7 +2538,7 @@ W9d88211505	L8878d596e5	καίτοι	particle		fixed							morpheus:steminds/nom
 Wb3d7724cbf	L8878d596e5	καίτοιγε	particle		fixed							morpheus:steminds/nomind:18649
 We542934a73	L23298b0371	κάκ	prep		fixed			poetic				morpheus:steminds/nomind:18650
 Wab8f94e96b	L6f84f2a8fc	κακοήθως	adverb		fixed							morpheus:steminds/nomind:18651
-Wc7b763a081	Ld5328503f2	κακοπιστοτέρως	adverb		fixed							morpheus:steminds/nomind:18652
+Wc7b763a081	Ld5328503f2	κακοπιστοτέρως	adverb		fixed	comp						morpheus:steminds/nomind:18652
 W6fcf6a6840	L4de4ed8c11	κακχύδην	adverb		fixed							morpheus:steminds/nomind:18653
 W913ae23648	L23298b0371	κάλ	prep		fixed			poetic				morpheus:steminds/nomind:18654
 W109af7ab39	L97518c01b0	καλαμηδόν	adverb		fixed							morpheus:steminds/nomind:18655
@@ -2933,11 +2933,11 @@ Wf9713d82df	L8706813a7a	μακροπεριοδεύτως	adverb		fixed							mor
 Wb2e90924b1	L1f16663be6	μάκροθεν	adverb		fixed							morpheus:steminds/nomind:19018
 Wcc5dbb710d	L074480f8a6	μακρόθεν	adverb		fixed							morpheus:steminds/nomind:19018
 Wb44a3525cb	Le994cf4196	μάκροθι	adverb		fixed							morpheus:steminds/nomind:19019
-W6033d998eb	Le1ab5b866b	μακροτάτω	adverb		fixed							morpheus:steminds/nomind:19020
-Wde1c81314a	L24db5d36f4	μακροτέρως	adverb		fixed							morpheus:steminds/nomind:19021
+W6033d998eb	Le1ab5b866b	μακροτάτω	adverb		fixed	superl						morpheus:steminds/nomind:19020
+Wde1c81314a	L24db5d36f4	μακροτέρως	adverb		fixed	comp						morpheus:steminds/nomind:19021
 W88beaa702a	L52e2f7a0d6	μάλα	adverb		fixed							morpheus:steminds/nomind:19022
 W4ff2437ac5	Le3995e0e34	μάλιστα	adverb		fixed							morpheus:steminds/nomind:19023
-W4bfa2ff3a6	L2cecba6dc1	μᾶλλον	adverb		fixed							morpheus:steminds/nomind:19024
+W4bfa2ff3a6	L2cecba6dc1	μᾶλλον	adverb		fixed	comp						morpheus:steminds/nomind:19024
 W390da2b987	L62b52a368e	μαμμᾶν	eh_ehs		fixed	fem acc sg						morpheus:steminds/nomind:19025
 Wccf510147a	Lc84894d9fe	μαμμωνυμικῶς	adverb		fixed							morpheus:steminds/nomind:19026
 Wc5e8057155	L50b7d4d3db	μᾱ́ν	particle		fixed		epic doric aeolic					morpheus:steminds/nomind:19027
@@ -4224,7 +4224,7 @@ W4c837e4c50	L6c2c1c537a	πλατέως	adverb		fixed							morpheus:steminds/nom
 Wca9d2a4c81	L5fbc5e453d	πλᾱ́τιον	adverb		fixed		doric					morpheus:steminds/nomind:20156
 W7f29ea7e40	L5fbc5e453d	πλᾱτίον	adverb		fixed		doric					morpheus:steminds/nomind:20156
 Wa6e9263a8f	L2a00544c6a	πλέγδην	adverb		fixed							morpheus:steminds/nomind:20157
-W96ace48c2c	L2e18df08c7	πλεῖν	wn_on_comp		fixed	neut nom/acc/voc sg	attic					morpheus:steminds/nomind:20158
+W96ace48c2c	L2e18df08c7	πλεῖν	wn_on_comp		fixed	neut nom/acc/voc sg comp	attic					morpheus:steminds/nomind:20158
 We198c1041f	L4dedd674c7	πλειστάκις	adverb		fixed							morpheus:steminds/nomind:20159
 W980e241b2f	Lcfe1853783	πλεισταχόθεν	adverb		fixed							morpheus:steminds/nomind:20160
 W36f70f4516	Lec0b5246a5	πλειστολόγως	adverb		fixed							morpheus:steminds/nomind:20161
@@ -4235,26 +4235,26 @@ W99f1b2d081	L46b17fd22f	πλεοναχῇ	adverb		fixed							morpheus:steminds/
 W4e80ba2866	L05a2ffa723	πλεοναχόθεν	adverb		fixed							morpheus:steminds/nomind:20166
 W520b1c56d4	L2a332118e9	πλεοναχῶς	adverb		fixed							morpheus:steminds/nomind:20167
 Wbc3726c0f1	L1b0f98f477	πλεοναζόντως	adverb		fixed							morpheus:steminds/nomind:20168
-W3e682d5e9d	L2e18df08c7	πλεόνως	adverb		fixed							morpheus:steminds/nomind:20169
-W0155ab761b	L2e18df08c7	πλεῦν	wn_on_comp		fixed	neut nom/acc/voc sg	ionic doric					morpheus:steminds/nomind:20170
-We898f27fd4	L2e18df08c7	πλεῦνα	wn_on_comp		fixed	masc/fem acc sg	ionic doric					morpheus:steminds/nomind:20171
-Wa5a4fd0ab3	L2e18df08c7	πλεῦνα	wn_on_comp		fixed	neut nom/acc/voc pl	ionic doric					morpheus:steminds/nomind:20171
-W274ec00385	L2e18df08c7	πλεῦνας	wn_on_comp		fixed	masc/fem acc pl	ionic doric					morpheus:steminds/nomind:20172
-W127888d007	L2e18df08c7	πλεῦνε	wn_on_comp		fixed	nom/acc/voc du	ionic doric					morpheus:steminds/nomind:20173
-W4b3b27d18e	L2e18df08c7	πλεῦνες	wn_on_comp		fixed	masc/fem nom/voc pl	ionic doric					morpheus:steminds/nomind:20174
-W98c272c301	L2e18df08c7	πλεῦνες	wn_on_comp		fixed	masc/fem nom pl	ionic doric					morpheus:steminds/nomind:20174
-W7e2ed702d8	L2e18df08c7	πλεύνεσι	wn_on_comp		fixed	dat pl	ionic doric	poetic				morpheus:steminds/nomind:20175
-Wafb0eaf4be	L2e18df08c7	πλεύνεσιν	wn_on_comp		fixed	dat pl	ionic doric	movable_nu poetic				morpheus:steminds/nomind:20176
-We86d3663f8	L2e18df08c7	πλεῦνι	wn_on_comp		fixed	dat sg	ionic doric					morpheus:steminds/nomind:20177
-Wcb63288c4a	L2e18df08c7	πλεύνοιν	wn_on_comp		fixed	gen/dat du	ionic doric					morpheus:steminds/nomind:20178
-Wbcb29fca48	L2e18df08c7	πλεῦνος	wn_on_comp		fixed	gen sg	ionic doric					morpheus:steminds/nomind:20179
-We72de42d8b	L2e18df08c7	πλεύνων	wn_on_comp		fixed	gen pl	ionic doric					morpheus:steminds/nomind:20180
-Wde1c9c1c23	L2e18df08c7	πλεύνως	adverb		fixed		ionic doric					morpheus:steminds/nomind:20181
+W3e682d5e9d	L2e18df08c7	πλεόνως	adverb		fixed	comp						morpheus:steminds/nomind:20169
+W0155ab761b	L2e18df08c7	πλεῦν	wn_on_comp		fixed	neut nom/acc/voc sg comp	ionic doric					morpheus:steminds/nomind:20170
+We898f27fd4	L2e18df08c7	πλεῦνα	wn_on_comp		fixed	masc/fem acc sg comp	ionic doric					morpheus:steminds/nomind:20171
+Wa5a4fd0ab3	L2e18df08c7	πλεῦνα	wn_on_comp		fixed	neut nom/acc/voc pl comp	ionic doric					morpheus:steminds/nomind:20171
+W274ec00385	L2e18df08c7	πλεῦνας	wn_on_comp		fixed	masc/fem acc pl comp	ionic doric					morpheus:steminds/nomind:20172
+W127888d007	L2e18df08c7	πλεῦνε	wn_on_comp		fixed	nom/acc/voc du comp	ionic doric					morpheus:steminds/nomind:20173
+W4b3b27d18e	L2e18df08c7	πλεῦνες	wn_on_comp		fixed	masc/fem nom/voc pl comp	ionic doric					morpheus:steminds/nomind:20174
+W98c272c301	L2e18df08c7	πλεῦνες	wn_on_comp		fixed	masc/fem nom pl comp	ionic doric					morpheus:steminds/nomind:20174
+W7e2ed702d8	L2e18df08c7	πλεύνεσι	wn_on_comp		fixed	dat pl comp	ionic doric	poetic				morpheus:steminds/nomind:20175
+Wafb0eaf4be	L2e18df08c7	πλεύνεσιν	wn_on_comp		fixed	dat pl comp	ionic doric	movable_nu poetic				morpheus:steminds/nomind:20176
+We86d3663f8	L2e18df08c7	πλεῦνι	wn_on_comp		fixed	dat sg comp	ionic doric					morpheus:steminds/nomind:20177
+Wcb63288c4a	L2e18df08c7	πλεύνοιν	wn_on_comp		fixed	gen/dat du comp	ionic doric					morpheus:steminds/nomind:20178
+Wbcb29fca48	L2e18df08c7	πλεῦνος	wn_on_comp		fixed	gen sg comp	ionic doric					morpheus:steminds/nomind:20179
+We72de42d8b	L2e18df08c7	πλεύνων	wn_on_comp		fixed	gen pl comp	ionic doric					morpheus:steminds/nomind:20180
+Wde1c9c1c23	L2e18df08c7	πλεύνως	adverb		fixed	comp	ionic doric					morpheus:steminds/nomind:20181
 W36f42988c8	Lba4ed79210	πλεύνως	adverb		fixed							morpheus:steminds/nomind:20181
 W05b8897829	Lc4a61ce120	πλευροειδῶς	adverb		fixed							morpheus:steminds/nomind:20182
 W01611b36fa	Lc62838cd83	πλευρόθεν	adverb		fixed							morpheus:steminds/nomind:20183
-W9c464581be	L2e18df08c7	πλεῦσι	wn_on_comp		fixed	dat pl	ionic doric					morpheus:steminds/nomind:20184
-W7ed1309899	L2e18df08c7	πλεῦσιν	wn_on_comp		fixed	dat pl	ionic doric	movable_nu				morpheus:steminds/nomind:20185
+W9c464581be	L2e18df08c7	πλεῦσι	wn_on_comp		fixed	dat pl comp	ionic doric					morpheus:steminds/nomind:20184
+W7ed1309899	L2e18df08c7	πλεῦσιν	wn_on_comp		fixed	dat pl comp	ionic doric	movable_nu				morpheus:steminds/nomind:20185
 W654ae6efc0	L352fe5341e	πλημυρόντως	adverb		fixed							morpheus:steminds/nomind:20186
 We279511127	L28684e7a8b	πλήν	prep		fixed							morpheus:steminds/nomind:20187
 We43a5153e1	Lb1597f1b76	πληθικῶς	adverb		fixed							morpheus:steminds/nomind:20188
@@ -4332,15 +4332,15 @@ Web6808e756	Ld8180c551d	πόθι	adverb		fixed							morpheus:steminds/nomind:20
 W52e9ee6b9d	L49562a69f8	πορπηδόν	adverb		fixed							morpheus:steminds/nomind:20253
 W57a9f49447	Lc7aa1757b5	πόρρω	adverb		fixed		attic					morpheus:steminds/nomind:20254
 Wad19431b2a	Ldf1ab7a6b0	πόρρωθεν	adverb		fixed		attic					morpheus:steminds/nomind:20255
-We7d4bd8e18	Lc7aa1757b5	πορρώτατα	adverb		fixed			no_comparison			irregular_superlative	morpheus:steminds/nomind:20256
-W70b16bd5b2	Le424a201c9	πορρωτάτω	adverb		fixed		attic	no_comparison			irregular_superlative	morpheus:steminds/nomind:20257
-Wab7da6182f	Lc7aa1757b5	πορρώτερον	adverb		fixed			no_comparison			irregular_comparative	morpheus:steminds/nomind:20258
-W7417f21938	Lc7aa1757b5	πορρωτέρω	adverb		fixed			no_comparison			irregular_comparative	morpheus:steminds/nomind:20259
+We7d4bd8e18	Lc7aa1757b5	πορρώτατα	adverb		fixed	superl		no_comparison			irregular_superlative	morpheus:steminds/nomind:20256
+W70b16bd5b2	Le424a201c9	πορρωτάτω	adverb		fixed	superl comp	attic	no_comparison			irregular_superlative	morpheus:steminds/nomind:20257
+Wab7da6182f	Lc7aa1757b5	πορρώτερον	adverb		fixed	comp		no_comparison			irregular_comparative	morpheus:steminds/nomind:20258
+W7417f21938	Lc7aa1757b5	πορρωτέρω	adverb		fixed	comp		no_comparison			irregular_comparative	morpheus:steminds/nomind:20259
 W97d4a0d8ae	Ldf89561500	πορρωτέρωθεν	adverb		fixed							morpheus:steminds/nomind:20260
-Wa76353d695	Lc7aa1757b5	πόρσιον	adverb		fixed			no_comparison poetic			irregular_comparative	morpheus:steminds/nomind:20261
-W1cfe0dd923	Lc7aa1757b5	πόρσιστα	adverb		fixed			no_comparison poetic			irregular_superlative	morpheus:steminds/nomind:20262
+Wa76353d695	Lc7aa1757b5	πόρσιον	adverb		fixed	comp		no_comparison poetic			irregular_comparative	morpheus:steminds/nomind:20261
+W1cfe0dd923	Lc7aa1757b5	πόρσιστα	adverb		fixed	superl		no_comparison poetic			irregular_superlative	morpheus:steminds/nomind:20262
 W312d0404bb	Lc7aa1757b5	πόρσω	adverb		fixed		attic doric					morpheus:steminds/nomind:20263
-W0c31dcb42e	Le424a201c9	πορσωτέρω	adverb		fixed		attic	no_comparison			irregular_comparative	morpheus:steminds/nomind:20264
+W0c31dcb42e	Le424a201c9	πορσωτέρω	adverb		fixed	comp	attic	no_comparison			irregular_comparative	morpheus:steminds/nomind:20264
 Wfacaeeae00	Ledae153307	ποσάκις	adverb		fixed							morpheus:steminds/nomind:20265
 W56e8106940	Ldc8a31d1ec	ποσαχῶς	adverb		fixed							morpheus:steminds/nomind:20266
 W8e4866e98b	Le3a0eed4aa	πόσε	adverb		fixed							morpheus:steminds/nomind:20267
@@ -4431,11 +4431,11 @@ Wa022d824d8	Lc7aa1757b5	πρόσσω	adverb		fixed							morpheus:steminds/nomin
 W44aef304ac	Lc7aa1757b5	πρόσω	adverb		fixed							morpheus:steminds/nomind:20348
 W23f404d4d5	Lc132038fe3	προσωπικῶς	adverb		fixed							morpheus:steminds/nomind:20349
 Wcabaa235ad	Ldf1ab7a6b0	πρόσωθεν	adverb		fixed							morpheus:steminds/nomind:20350
-W251043d1c4	Le424a201c9	προσώτατα	adverb		fixed			no_comparison			irregular_superlative	morpheus:steminds/nomind:20351
-W3fc6e848f1	Lc7aa1757b5	προσωτάτω	adverb		fixed			no_comparison			irregular_superlative	morpheus:steminds/nomind:20352
-W5d9342403c	Le424a201c9	προσωτάτω	adverb		fixed			no_comparison			irregular_superlative	morpheus:steminds/nomind:20352
-W04570ff1f2	Lc7aa1757b5	προσωτέρω	adverb		fixed			no_comparison			irregular_comparative	morpheus:steminds/nomind:20353
-W294d6d1d56	Le424a201c9	προσωτέρω	adverb		fixed			no_comparison			irregular_comparative	morpheus:steminds/nomind:20353
+W251043d1c4	Le424a201c9	προσώτατα	adverb		fixed	superl comp		no_comparison			irregular_superlative	morpheus:steminds/nomind:20351
+W3fc6e848f1	Lc7aa1757b5	προσωτάτω	adverb		fixed	superl		no_comparison			irregular_superlative	morpheus:steminds/nomind:20352
+W5d9342403c	Le424a201c9	προσωτάτω	adverb		fixed	superl comp		no_comparison			irregular_superlative	morpheus:steminds/nomind:20352
+W04570ff1f2	Lc7aa1757b5	προσωτέρω	adverb		fixed	comp		no_comparison			irregular_comparative	morpheus:steminds/nomind:20353
+W294d6d1d56	Le424a201c9	προσωτέρω	adverb		fixed	comp		no_comparison			irregular_comparative	morpheus:steminds/nomind:20353
 W1486031de2	Lf4c797b8b0	προσχαρακτηρικῶς	adverb		fixed							morpheus:steminds/nomind:20354
 W96dcd7b8b9	L1aa054184e	προσχρῶτα	adverb		fixed							morpheus:steminds/nomind:20355
 W91cc26c691	L06ec7ff68c	προταινί	adverb		fixed							morpheus:steminds/nomind:20356
@@ -4463,8 +4463,8 @@ Wa05be6bb52	L8363f1a6b7	πρῴ	adverb		fixed							morpheus:steminds/nomind:203
 Wbb0948380c	L8363f1a6b7	πρῶϊ	adverb		fixed		epic					morpheus:steminds/nomind:20377
 Wa10cfabb44	L8363f1a6b7	πρῷ	adverb		fixed		attic					morpheus:steminds/nomind:20377
 W23181b59be	L8363f1a6b7	πρωί	adverb		fixed							morpheus:steminds/nomind:20377
-W608f619b45	L8363f1a6b7	πρωιαίτατα	adverb		fixed			no_comparison			irregular_superlative	morpheus:steminds/nomind:20378
-Wd9744807c0	L8363f1a6b7	πρῳαίτερον	adverb		fixed			no_comparison			irregular_comparative	morpheus:steminds/nomind:20379
+W608f619b45	L8363f1a6b7	πρωιαίτατα	adverb		fixed	superl		no_comparison			irregular_superlative	morpheus:steminds/nomind:20378
+Wd9744807c0	L8363f1a6b7	πρῳαίτερον	adverb		fixed	comp		no_comparison			irregular_comparative	morpheus:steminds/nomind:20379
 Wf007bac0e1	L498e397dfe	πρωίθεν	adverb		fixed							morpheus:steminds/nomind:20380
 W64742c5f16	Lb55f6b730d	πρῴρᾱθε	adverb		fixed							morpheus:steminds/nomind:20381
 Wde3dd8aa25	Lb55f6b730d	πρῴρᾱθεν	adverb		fixed							morpheus:steminds/nomind:20382
@@ -4581,7 +4581,7 @@ W16b639613a	Lffca4c2847	ῥέα	adverb		fixed							morpheus:steminds/nomind:204
 Wb7a160b678	Lb060087864	ῥεῖα	adverb		fixed							morpheus:steminds/nomind:20483
 W286a3661fe	L053e979689	ῥήδην	adverb		fixed							morpheus:steminds/nomind:20484
 W2694976cb3	L95a9e95282	ῥηγμῑ́ς	s_nos		fixed	masc nom sg						morpheus:steminds/nomind:20485
-W2a89ad93d4	Lf37c16c82b	ῥίγιον	adverb		fixed		epic	no_comparison			irregular_comparative	morpheus:steminds/nomind:20486
+W2a89ad93d4	Lf37c16c82b	ῥίγιον	adverb		fixed	comp	epic	no_comparison			irregular_comparative	morpheus:steminds/nomind:20486
 W7379da1391	L18a036d14d	ῥίμφα	adverb		fixed							morpheus:steminds/nomind:20487
 Wc92dbe1e1b	L0801327569	ῥίν	n_nos		fixed	fem nom sg					late	morpheus:steminds/nomind:20488
 W9c8d372195	L1b307bc6d0	ῥιζηδόν	adverb		fixed							morpheus:steminds/nomind:20489
@@ -5121,7 +5121,7 @@ W448c3d0236	Le40d6c1809	τηλόθε	adverb		fixed							morpheus:steminds/nomin
 Wbdd056dc38	Le40d6c1809	τηλόθεν	adverb		fixed							morpheus:steminds/nomind:20949
 W5bada2d763	L115279464c	τηλόθι	adverb		fixed							morpheus:steminds/nomind:20950
 W3cc2c803e8	Ld593056620	τηλόσε	adverb		fixed							morpheus:steminds/nomind:20951
-W7a168a180b	Lb74fd426d3	τηλοτάτω	adverb		fixed			no_comparison			irregular_superlative	morpheus:steminds/nomind:20952
+W7a168a180b	Lb74fd426d3	τηλοτάτω	adverb		fixed	superl		no_comparison			irregular_superlative	morpheus:steminds/nomind:20952
 W1ccabc0108	Lc781ed1d87	τηλοῦ	adverb		fixed							morpheus:steminds/nomind:20953
 W83058b470d	Lc7a7f3fca4	τηλῶθεν	adverb		fixed							morpheus:steminds/nomind:20954
 W06766b4ac4	Lf3c685f926	τήμερον	adverb		fixed		attic					morpheus:steminds/nomind:20955
@@ -5592,8 +5592,8 @@ W3e86cb3ed4	La7d58e080b	ὕεσσι	irreg_decl3		fixed	masc/fem dat pl	epic aeol
 W98951e834d	La7d58e080b	ὕεσσιν	irreg_decl3		fixed	masc/fem dat pl	epic aeolic	movable_nu				morpheus:steminds/nomind:21319
 W16a53d91ce	L471eae277e	ὑφειμένως	adverb		fixed							morpheus:steminds/nomind:21320
 W5609c6f50d	L2a98aefded	ὑφωμαδόν	adverb		fixed							morpheus:steminds/nomind:21321
-Wdc8589c283	L6edc4d51ff	ὑγιᾶ	hs_es		fixed	masc/fem acc sg						morpheus:steminds/nomind:21322
-Wdc822def74	L6edc4d51ff	ὑγιᾶ	hs_es		fixed	neut nom/acc/voc pl						morpheus:steminds/nomind:21322
+Wdc8589c283	L6edc4d51ff	ὑγιᾶ	hs_es		fixed	masc/fem acc sg comp						morpheus:steminds/nomind:21322
+Wdc822def74	L6edc4d51ff	ὑγιᾶ	hs_es		fixed	neut nom/acc/voc pl comp						morpheus:steminds/nomind:21322
 W22a8816e4c	Le43d66b266	ὑμᾶς	pron1		fixed	2 acc pl						morpheus:steminds/nomind:21323
 Wed2d618d72	Le43d66b266	ῡ̔μέ	pron1		fixed	2 acc pl	doric					morpheus:steminds/nomind:21324
 W3df6554170	Le43d66b266	ὑμέας	pron1		fixed	2 acc pl	epic					morpheus:steminds/nomind:21325
@@ -5701,7 +5701,7 @@ Wa99a7e882a	La9906dee02	ὕψοι	adverb		fixed							morpheus:steminds/nomind:2
 W09957dd40a	L0cd2d46551	ὑψόθεν	adverb		fixed							morpheus:steminds/nomind:21416
 W304b5b14cb	L40881351dd	ὑψόθι	adverb		fixed							morpheus:steminds/nomind:21417
 W424f226dd8	L41e6a95b63	ὑψόσε	adverb		fixed							morpheus:steminds/nomind:21418
-W30cb2b6d2a	Ld7f94f1af6	ὑψοτάτω	adverb		fixed							morpheus:steminds/nomind:21419
+W30cb2b6d2a	Ld7f94f1af6	ὑψοτάτω	adverb		fixed	superl						morpheus:steminds/nomind:21419
 W075679c5fb	Ld457ef8312	ὑψοῦ	adverb		fixed							morpheus:steminds/nomind:21420
 W8fa946a100	L3afae76b17	ὔ	exclam		fixed							morpheus:steminds/nomind:21421
 W421874a2e1	L3afae76b17	ὖ	exclam		fixed							morpheus:steminds/nomind:21421
@@ -5784,7 +5784,7 @@ W1c62b64bf7	L59973dbd45	ὤδῑν	n_nos		fixed	fem acc sg					late	morpheus:ste
 W3b2f65dad0	L8ce903d6d7	ὠή	exclam		fixed							morpheus:steminds/nomind:21483
 Wd8f57cb182	Lf58d305deb	ὦκα	adverb		fixed			poetic				morpheus:steminds/nomind:21484
 W55838fdcd5	L875dc22aeb	ὠκέως	adverb		fixed							morpheus:steminds/nomind:21485
-W353a851d0f	L3162f88abf	ὤκιστα	adverb		fixed			no_comparison			irregular_superlative	morpheus:steminds/nomind:21486
+W353a851d0f	L3162f88abf	ὤκιστα	adverb		fixed	superl		no_comparison			irregular_superlative	morpheus:steminds/nomind:21486
 Wa08d414a06	L5b6c9fee0a	ὠμαδόν	adverb		fixed							morpheus:steminds/nomind:21487
 W7512bebe33	L9b5780329b	ὠμοφρόνω	adverb		fixed							morpheus:steminds/nomind:21488
 W5b45ab5c4f	L9b5780329b	ὠμοφρόνως	adverb		fixed							morpheus:steminds/nomind:21489
@@ -5846,16 +5846,16 @@ Wd7ce4dfc75	Lec9ab72d01	χένας	irreg_decl3		fixed	fem acc pl						morpheus:s
 W6f787836e7	L465f6abd29	χέρα	irreg_decl3		fixed	fem acc sg		poetic				morpheus:steminds/nomind:21543
 W1a68a06fb9	L465f6abd29	χέρας	irreg_decl3		fixed	fem acc pl		poetic				morpheus:steminds/nomind:21544
 We93a88f137	L465f6abd29	χέρε	irreg_decl3		fixed	fem nom/acc/voc du		poetic				morpheus:steminds/nomind:21545
-W262ce3b54f	L385f1f1012	χέρεια	wn_on_comp		fixed	neut acc pl	epic	no_comparison			irregular_comparative	morpheus:steminds/nomind:21546
+W262ce3b54f	L385f1f1012	χέρεια	wn_on_comp		fixed	neut acc comp pl	epic	no_comparison			irregular_comparative	morpheus:steminds/nomind:21546
 W422c23030e	L465f6abd29	χέρες	irreg_decl3		fixed	fem nom pl		poetic				morpheus:steminds/nomind:21547
 W8228db08dc	L465f6abd29	χέρεσι	irreg_decl3		fixed	fem dat pl		poetic				morpheus:steminds/nomind:21548
 W7128480581	L465f6abd29	χέρεσιν	irreg_decl3		fixed	fem dat pl		movable_nu poetic				morpheus:steminds/nomind:21549
 W9492f11b9a	L465f6abd29	χέρεσσι	irreg_decl3		fixed	fem dat pl	epic aeolic					morpheus:steminds/nomind:21550
 Wd878edb54a	L465f6abd29	χέρεσσιν	irreg_decl3		fixed	fem dat pl	epic aeolic	movable_nu				morpheus:steminds/nomind:21551
-Wf34a72e37b	Lb669e5cdc6	χέρηα	hs_eos		fixed	masc/fem acc sg	epic	no_comparison			irregular_comparative	morpheus:steminds/nomind:21552
-W00fe293842	Lb669e5cdc6	χέρηα	hs_eos		fixed	neut nom/acc/voc pl	epic	no_comparison			irregular_comparative	morpheus:steminds/nomind:21552
-Wa3d2bc3a9e	Lb669e5cdc6	χέρηες	hs_eos		fixed	masc/fem nom pl	epic	no_comparison			irregular_comparative	morpheus:steminds/nomind:21553
-Wa003f4f95f	Lb669e5cdc6	χέρῃ	hs_eos		fixed	masc/fem/neut dat sg	epic	no_comparison			irregular_comparative	morpheus:steminds/nomind:21554
+Wf34a72e37b	Lb669e5cdc6	χέρηα	hs_eos		fixed	masc/fem acc comp sg	epic	no_comparison			irregular_comparative	morpheus:steminds/nomind:21552
+W00fe293842	Lb669e5cdc6	χέρηα	hs_eos		fixed	neut nom/acc/voc comp pl	epic	no_comparison			irregular_comparative	morpheus:steminds/nomind:21552
+Wa3d2bc3a9e	Lb669e5cdc6	χέρηες	hs_eos		fixed	masc/fem nom comp pl	epic	no_comparison			irregular_comparative	morpheus:steminds/nomind:21553
+Wa003f4f95f	Lb669e5cdc6	χέρῃ	hs_eos		fixed	masc/fem/neut dat comp sg	epic	no_comparison			irregular_comparative	morpheus:steminds/nomind:21554
 W89d3e46261	L465f6abd29	χερί	irreg_decl3		fixed	fem dat sg		poetic				morpheus:steminds/nomind:21555
 W1d32c0145a	L465f6abd29	χέροιϊν	irreg_decl3		fixed	fem gen/dat du	epic					morpheus:steminds/nomind:21556
 W4fe72d49ac	L465f6abd29	χεροῖν	irreg_decl3		fixed	fem gen/dat du						morpheus:steminds/nomind:21557

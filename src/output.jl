@@ -1,6 +1,6 @@
 # Nine-character tags and exporters.
 
-const POS_TAG = Dict(:verb => 'v', :noun => 'n', :adjective => 'a', :adverb => 'd', :article => 'l',
+const POS_TAG = Dict(:verb => 'v', :noun => 'n', :adjective => 'a', :verbal_adjective => 'a', :adverb => 'd', :article => 'l',
     :particle => 'g', :conjunction => 'c', :preposition => 'r', :pronoun => 'p', :numeral => 'm',
     :interjection => 'i', :other => 'x')
 
@@ -98,7 +98,7 @@ end
 
 const FULL_HEADER = ["token", "form", "lexeme_id", "morpheus_lemma", "lemma", "pos", "features",
     "postag", "lsj_urn", "beta_form", "dramaturg_lemma", "beta_lemma", "class", "dialects", "flags",
-    "attested", "stem_id", "rule_id", "rules", "source", "alias_lemmata"]
+    "attested", "stem_id", "rule_id", "rules", "source", "alias_lemmata", "verb_lemmata"]
 
 """
     write_full(io, analyses; header=true)
@@ -123,7 +123,7 @@ function write_full(io::IO, as::AbstractVector{Analysis}; header::Bool=true)
                 println(io, join((a.token, a.form, a.lexeme_id, a.key, a.lemma, a.pos,
                     feature_string(f), t, u, bc, lu, lb, a.class, dialect_string(a.dialects),
                     flag_string(a.flags), a.attested ? "1" : "0", a.stem_id, a.rule_id,
-                    join(a.trace, ","), a.source, join(a.aliases, " ")), '\t'))
+                    join(a.trace, ","), a.source, join(a.aliases, " "), join(a.verbs, " ")), '\t'))
             end
         end
     end

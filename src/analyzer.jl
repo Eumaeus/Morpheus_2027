@@ -19,6 +19,7 @@ struct Analysis
     source::String
     attested::Bool
     aliases::Vector{String} # other external keys for the same lexeme
+    verbs::Vector{String}   # verb keys a verbal adjective is formed from
 end
 
 function Base.show(io::IO, a::Analysis)

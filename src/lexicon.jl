@@ -154,6 +154,7 @@ const SCHEMA = Dict(
     "augments" => ["id", "kind", "from", "to", "dialects", "exclusive", "source"],
     "crasis" => ["id", "surface", "restored", "first", "constraint", "dialects", "source"],
     "links" => ["lexeme", "urn", "method", "source"],
+    "verb_links" => ["lexeme", "verb", "method", "source"],
 )
 
 newtable(name::AbstractString) = Table(copy(SCHEMA[name]))
@@ -181,10 +182,11 @@ mutable struct Lexicon
     compound_of::Dict{Int,Int}
     aliases::Dict{Int,Vector{String}}   # other external keys for the same lexeme
     inner_aliases::Dict{String,String}  # stem id -> `preverb-lemma` key
+    verbs::Dict{Int,Vector{String}}     # verbal adjective -> verb keys
 end
 
 Lexicon() = Lexicon(Dict(), Lexeme[], Dict(), Dict(), Dict(), Stem[], WholeForm[], Root[],
-    Dict(), Compound[], Dict(), Dict(), AugmentRule[], CrasisRule[], Dict(), Dict(), Dict(), Dict(), Dict(), Dict(), Dict())
+    Dict(), Compound[], Dict(), Dict(), AugmentRule[], CrasisRule[], Dict(), Dict(), Dict(), Dict(), Dict(), Dict(), Dict(), Dict())
 
 pushidx!(d::Dict{K,Vector{Int}}, k, v) where {K} = push!(get!(() -> Int[], d, k), v)
 
@@ -306,6 +308,15 @@ function load!(L::Lexicon, dir::AbstractString)
         i == 0 && continue
         v = get!(() -> String[], L.links, i)
         r["urn"] in v || push!(v, r["urn"])
+    end
+    for r in tab("verb_links")
+        i = get(L.lexeme_index, r["lexeme"], 0)
+        j = get(L.lexeme_index, r["verb"], 0)
+        (i == 0 || j == 0) && continue
+        v = get!(() -> String[], L.verbs, i)
+        k = L.lexemes[j].key
+        isempty(k) && (k = L.lexemes[j].lemma)
+        k in v || push!(v, k)
     end
     return L
 end

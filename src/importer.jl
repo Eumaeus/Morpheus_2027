@@ -6,6 +6,7 @@ using ..Morpheus2027
 using ..Morpheus2027: Word, Letter, Features, NO_FEATURES, Table, newtable, addrow!, write_table,
     parse_beta, to_unicode, to_beta, encode, hasaccent, stripaccent, nsyllables, isvowel,
     feature_string, dialect_string, flag_string, parse_dialects, FLAG_BITS, with, with_diaeresis,
+    Features,
     with_subscript, FL_NO_COMPARISON, FL_ENCLITIC, FL_PROCLITIC, FL_PROPER_NAME, F_SG, F_ADV,
     DIALECT_BITS, D_EPIC, D_IONIC, D_DORIC, D_ATTIC, D_AEOLIC, lemma_key, barekey, normalize_word,
     decapitalize, parse_unicode, matchkey, SHA
@@ -166,6 +167,14 @@ function parse_keys(toks, derivs::Set{String}, R::Report)
 end
 
 kfeats(k::Keys) = Features(join(k.feats, ' '))
+
+"""Put comparative or superlative degree on an irregular comparison stem."""
+function degree_features(f::Features, notes)
+    f.degree != 0 && return f
+    "irregular_comparative" in notes && return with(f; degree=Features("comp").degree)
+    "irregular_superlative" in notes && return with(f; degree=Features("superl").degree)
+    return f
+end
 kdial(k::Keys) = dialect_string(parse_dialects(join(k.dial, ' ')))
 
 # ------------------------------------------------------------------ state
@@ -191,6 +200,7 @@ function lexeme!(S::State, key::String, pos::String)
     base = replace(key, r"-pl$" => "")
     # Class membership decides. The `:no:`/`:aj:` markers are unreliable:
     # most two-termination adjectives in lsj.nom are marked `:no:`.
+    key in ADJECTIVE_LEMMATA && (pos = "adjective")
     S.lexemes[key] = (id, pos)
     src = get(S.origin, base, nothing)
     addrow!(S.T["lexemes"]; id=id, lemma=lemma_text(key), pos=pos, key=key,
@@ -223,9 +233,16 @@ function classify(name, kind)
     end
     decl = occursin(r"[123]$", kind) ? string(last(kind)) : ""
     fam = startswith(kind, "adj") ? "adjective" : kind == "indecl" ? "indeclinable" : "noun"
-    pos = get(CLASS_POS, name, fam == "adjective" ? "adjective" : "noun")
+    pos = name in ("verb_adj1", "verb_adj2") ? "verbal_adjective" :
+        get(CLASS_POS, name, fam == "adjective" ? "adjective" : "noun")
     return (fam, pos, decl, "")
 end
+
+# τοιοῦτος, τοσοῦτος, ἄλλος and the like decline as adjectives. οὐδείς and
+# μηδείς do too; the treebank usually tags them as pronouns, and that choice
+# is recorded in the coverage notes.
+const ADJECTIVE_LEMMATA = Set(["a)/llos", "toiou=tos", "tosou=tos", "thlikou=tos", "tunnou=tos",
+    "ou)dei/s", "mhdei/s"])
 
 """Record which source files mention each lemma."""
 function scan_sources!(S::State)
@@ -349,7 +366,7 @@ function import_index!(S::State, file::String, patterns::Set{String})
             k = parse_keys(q[4:end], S.derivs, S.R)
             k === nothing && (skip!(S.R, "unsupported preverb", lem, src, full); continue)
             push!(S.used, c)
-            f = kfeats(k)
+            f = degree_features(kfeats(k), k.notes)
             over = c == "indecl" ? get(LEMMA_POS, lem, "") : ""
             lid = lexeme!(S, lem, isempty(over) ? pos : over)
             # An indeclinable stored without an accent matches any accent.
@@ -500,10 +517,35 @@ end
 
 # ------------------------------------------------------------------ LSJ links
 
+"""Homograph letter at the head of an LSJ entry, or "" when LSJ does not mark one."""
+function lsj_letter(entry::AbstractString)
+    head = first(entry, min(lastindex(entry), 90))
+    m = match(r"\(([A-Z])\)", head)
+    return m === nothing ? "" : String(m.captures[1])
+end
+
+"""Read `urn => homograph letter` from the LSJ CITE file."""
+function read_lsj_letters(cex::AbstractString)
+    letters = Dict{String,String}()
+    heads = Dict{String,String}()
+    for line in eachline(cex)
+        isempty(line) || !isdigit(line[1]) && continue
+        parts = split(line, '#'; limit=4)
+        length(parts) == 4 || continue
+        urn = String(parts[2])
+        letters[urn] = lsj_letter(parts[4])
+        heads[urn] = String(parts[4])
+    end
+    return letters, heads
+end
+
 """
 Link lexemes to LSJ URNs by lemma: exact match first, then ignoring diacritics.
+When the CITE text marks homographs with (A), (B), a Morpheus lemma ending in
+that number keeps only the matching entry. A higher number, such as le/gw3,
+stays on the last lettered entry when LSJ does not split that sense out.
 """
-function link_lsj(lexemes::Table, index::AbstractString)
+function link_lsj(lexemes::Table, index::AbstractString; cex=nothing)
     exact = Dict{String,Vector{String}}()
     loose = Dict{String,Vector{String}}()
     for l in eachline(index)
@@ -517,6 +559,7 @@ function link_lsj(lexemes::Table, index::AbstractString)
             c[1] in v || push!(v, String(c[1]))
         end
     end
+    letters, heads = cex === nothing ? (Dict{String,String}(), Dict{String,String}()) : read_lsj_letters(cex)
     T = newtable("links")
     n = Dict{String,Int}()
     for r in Morpheus2027.rows(lexemes)
@@ -529,15 +572,202 @@ function link_lsj(lexemes::Table, index::AbstractString)
         if isempty(urns)
             urns, how = get(loose, barekey(w; breath=false), String[]), "unaccented"
         end
-        # Dramaturg excludes this homograph of λέγω.
-        occursin("le/gw", r["key"]) && (urns = filter(u -> !endswith(u, ":n62204"), urns))
+        # -τέος is filed in LSJ under the neuter -τέον.
+        if isempty(urns) && endswith(r["lemma"], "έος")
+            alt = first(r["lemma"], length(r["lemma"]) - 2) * "ον"
+            aw = normalize_word(decapitalize(parse_unicode(alt)))
+            urns = get(exact, matchkey(aw), String[])
+            isempty(urns) || (how = "neuter_headword")
+        end
+        num = match(r"([0-9]+)$", r["key"])
+        if num !== nothing && !isempty(letters)
+            want = string(Char(64 + parse(Int, num.captures[1])))
+            marked = filter(u -> !isempty(get(letters, u, "")), urns)
+            if !isempty(marked)
+                hit = filter(u -> get(letters, u, "") == want, urns)
+                if !isempty(hit)
+                    how = "homograph"
+                else
+                    # A further Morpheus number may be an LSJ entry with no letter,
+                    # as εὐαγής3 is the third entry, not a repeat of (B).
+                    unmarked = filter(u -> isempty(get(letters, u, "")), urns)
+                    if !isempty(unmarked)
+                        hit = unmarked
+                        how = "homograph_unmarked"
+                    else
+                        last = maximum(get(letters, u, "A") for u in marked)
+                        hit = filter(u -> get(letters, u, "") == last, marked)
+                        how = "homograph_last"
+                    end
+                end
+                urns = hit
+            end
+        end
         bump!(n, isempty(urns) ? "unlinked" : how)
         length(urns) > 1 && bump!(n, "ambiguous")
+        src = cex === nothing ? "dramaturg:lsj_index_beta.tsv" : "dramaturg:lsj_index_beta.tsv,lsj_chicago.cex"
         for u in urns
-            addrow!(T; lexeme=r["id"], urn=u, method=how, source="dramaturg:lsj_index_beta.tsv")
+            addrow!(T; lexeme=r["id"], urn=u, method=how, source=src)
         end
     end
-    return T, n
+    return T, n, heads
+end
+
+"""Prefer, inside each compound group, the lemma that resolves to an LSJ entry."""
+function prefer_lsj_compounds!(compounds::Table, links::Table)
+    linked = Set(r["lexeme"] for r in Morpheus2027.rows(links))
+    groups = Dict{Tuple{String,String},Vector{Int}}()
+    rows = compounds.rows
+    for (i, r) in enumerate(rows)
+        push!(get!(() -> Int[], groups, (r[3], r[4])), i)  # preverbs, base
+    end
+    moved = 0
+    for ix in values(groups)
+        length(ix) < 2 && continue
+        rows[ix[1]][2] in linked && continue
+        j = findfirst(i -> rows[i][2] in linked, ix)
+        j === nothing && continue
+        a, b = ix[1], ix[j]
+        rows[a], rows[b] = rows[b], rows[a]
+        moved += 1
+    end
+    return moved
+end
+
+const VERBAL_END = r"(τός|τή|τόν|τέος|τέα|τέον)$"
+
+"""
+Link verbal adjectives back to their verbs. Sources, in order: a nominal stem
+filed under the verb, a verb root plus a nominal derivation suffix, and the
+parenthesis LSJ prints after the headword.
+"""
+function link_verbs!(S::State, heads::Dict{String,String}, links::Table)
+    T = S.T["verb_links"]
+    stems_by = Dict{String,Vector{String}}()  # bare stem -> adjective lexeme ids
+    for r in Morpheus2027.rows(S.T["stems"])
+        S.classes[r["class"]][1] == "verb" && continue
+        push!(get!(() -> String[], stems_by, barekey(parse_unicode(r["stem"]))), r["lexeme"])
+    end
+    seen = Set{Tuple{String,String}}()
+    function add!(adj, verb, method, src)
+        (adj == verb || (adj, verb) in seen) && return
+        push!(seen, (adj, verb))
+        addrow!(T; lexeme=adj, verb=verb, method=method, source=src)
+    end
+    # Nominal stems in the verb index name the verb as their lemma.
+    for (n, l) in enumerate(eachline(joinpath(S.lib, "steminds", "vbind")))
+        t = split(l)
+        length(t) < 2 && continue
+        key = String(t[1])
+        key[1] in ('1', '2', '3') && continue
+        for rec in t[2:end]
+            q = split(String(rec), ':')
+            length(q) < 3 && continue
+            c = String(q[3])
+            haskey(S.classes, c) && S.classes[c][1] == "verb" && continue
+            verb = get(S.lexemes, String(q[2]), nothing)
+            verb === nothing && continue
+            form = isempty(q[1]) ? key : fix_caps(String(q[1]))
+            valid_beta(form) || continue
+            stem = barekey(parse_beta(form))
+            for adj in get(stems_by, stem, String[])
+                add!(adj, verb[1], "verb_index", "morpheus:steminds/vbind:$n")
+            end
+        end
+    end
+    # Root plus a nominal suffix.
+    suffixes = Dict{String,Vector{String}}()
+    for p in S.derivs
+        path = joinpath(S.lib, "derivs", "ascii", p * ".asc")
+        isfile(path) || continue
+        for l in eachline(path)
+            t = split(l)
+            length(t) < 2 && continue
+            c = String(t[2])
+            haskey(S.classes, c) && S.classes[c][1] != "verb" || continue
+            suf = String(t[1])
+            suf == "*" && (suf = "")
+            (isempty(suf) || valid_beta(suf)) || continue
+            push!(get!(() -> String[], suffixes, p), suf)
+        end
+    end
+    for r in Morpheus2027.rows(S.T["roots"])
+        for suf in get(suffixes, r["pattern"], String[])
+            stem = barekey(parse_unicode(r["root"] * (isempty(suf) ? "" : encode_suffix(suf))))
+            for adj in get(stems_by, stem, String[])
+                add!(adj, r["lexeme"], "derivation", r["source"])
+            end
+        end
+    end
+    # LSJ parenthesis, for adjectives still without a verb.
+    linked_adj = Set(row[1] for row in T.rows)
+    urn_of = Dict{String,String}()
+    for r in Morpheus2027.rows(links)
+        get!(urn_of, r["lexeme"], r["urn"])
+    end
+    by_lemma = Dict{String,String}()
+    for r in Morpheus2027.rows(S.T["lexemes"])
+        r["pos"] == "verb" || continue
+        by_lemma[matchkey(normalize_word(decapitalize(parse_unicode(r["lemma"]))))] = r["id"]
+    end
+    for r in Morpheus2027.rows(S.T["lexemes"])
+        r["id"] in linked_adj && continue
+        occursin(VERBAL_END, r["lemma"]) || continue
+        urn = get(urn_of, r["id"], "")
+        text = get(heads, urn, "")
+        isempty(text) && continue
+        m = match(r"\(([^)]{1,40})\)", first(text, min(lastindex(text), 160)))
+        m === nothing && continue
+        verbword = strip(replace(m.captures[1], r"[0-9]" => ""))
+        Morpheus2027.hasgreek(verbword) || continue
+        vid = get(by_lemma, matchkey(normalize_word(decapitalize(parse_unicode(verbword)))), nothing)
+        vid === nothing && continue
+        add!(r["id"], vid, "lsj", "dramaturg:lsj_chicago.cex")
+    end
+    # Mark linked -τός and -τέος lemmata as verbal adjectives.
+    verbs = Set(row[1] for row in T.rows)
+    for r in S.T["lexemes"].rows
+        r[1] in verbs || continue
+        occursin(VERBAL_END, r[2]) || r[3] == "verbal_adjective" || continue
+        r[3] = "verbal_adjective"
+    end
+    return length(T.rows)
+end
+
+encode_suffix(suf) = encode(parse_beta(suf); final=false)
+
+"""Copy LSJ's 'Comp. of' and 'Sup. of' onto the forms of that lemma."""
+function apply_lsj_degree!(S::State, heads::Dict{String,String}, links::Table)
+    degree = Dict{String,String}()
+    urn_of = Dict{String,String}()
+    for r in Morpheus2027.rows(links)
+        get!(urn_of, r["lexeme"], r["urn"])
+    end
+    for (id, urn) in urn_of
+        text = get(heads, urn, "")
+        isempty(text) && continue
+        cut = findfirst("`A`", text)
+        head = cut === nothing ? first(text, min(length(text), 220)) : text[1:prevind(text, first(cut))]
+        if occursin(r"Sup\. of|serving as Sup|irreg\. Sup", head)
+            degree[id] = "superl"
+        elseif occursin(r"Comp\. of|irreg\. Comp|Adv\. Comp", head)
+            degree[id] = "comp"
+        end
+    end
+    n = 0
+    for name in ("stems", "forms")
+        rows = S.T[name].rows
+        fi = findfirst(==("features"), S.T[name].header)
+        li = findfirst(==("lexeme"), S.T[name].header)
+        for r in rows
+            d = get(degree, r[li], "")
+            isempty(d) && continue
+            occursin(d, r[fi]) && continue
+            r[fi] = isempty(r[fi]) ? d : r[fi] * " " * d
+            n += 1
+        end
+    end
+    return n
 end
 
 # ------------------------------------------------------------------ driver
@@ -580,7 +810,7 @@ end
 Convert a checkout of perseids-tools/morpheus into tables under `out`.
 """
 function import_morpheus(root::AbstractString, out::AbstractString;
-                         classes=MILESTONE_CLASSES, lsj_index=nothing, links_out=nothing)
+                         classes=MILESTONE_CLASSES, lsj_index=nothing, links_out=nothing, lsj_cex=nothing)
     lib = joinpath(root, "stemlib", "Greek")
     cls = Dict(k => classify(k, v) for (k, v) in read_class_table(joinpath(lib, "rule_files", "stemtypes.table")))
     derivs = Set(keys(read_class_table(joinpath(lib, "rule_files", "derivtypes.table"))))
@@ -611,7 +841,17 @@ function import_morpheus(root::AbstractString, out::AbstractString;
     end
     stats = Dict{String,Int}()
     if lsj_index !== nothing
-        L, stats = link_lsj(T["lexemes"], lsj_index)
+        L, stats, heads = link_lsj(T["lexemes"], lsj_index; cex=lsj_cex)
+        moved = prefer_lsj_compounds!(T["compounds"], L)
+        stats["compound lemmas preferred"] = moved
+        stats["verb links"] = link_verbs!(S, heads, L)
+        stats["lsj comparison forms"] = apply_lsj_degree!(S, heads, L)
+        # Lexeme rows and comparison features changed after the first write.
+        write_table(joinpath(out, "lexemes.tsv"), T["lexemes"])
+        write_table(joinpath(out, "stems.tsv"), T["stems"])
+        write_table(joinpath(out, "forms.tsv"), T["forms"])
+        write_table(joinpath(out, "compounds.tsv"), T["compounds"])
+        write_table(joinpath(out, "verb_links.tsv"), T["verb_links"])
         write_table(joinpath(links_out, "links.tsv"), L)
     end
     write_report(S, joinpath(out, "import-report"), stats)

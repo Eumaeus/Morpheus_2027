@@ -4,8 +4,11 @@
 imported_classes(L::Lexicon) = Set(keys(L.endings))
 in_scope(b::BaselineAnalysis, cls) = is_whole_form(b) || b.class in cls
 
-# Compare on lemma and features; part of speech is deliberately left out.
-cmp_keys(lemma, f::Features) = [lemma * " " * feature_string(x) for x in expand(f)]
+# Compare on lemma and features. Part of speech and degree are left out:
+# Morpheus -S output does not print degree, and the new tags add it.
+function cmp_keys(lemma, f::Features)
+    [lemma * " " * feature_string(with(x; degree=0)) for x in expand(f)]
+end
 
 mutable struct Tally
     base::Int
@@ -126,7 +129,8 @@ end
 gold_lemma(s::AbstractString) = lemma_key(replace(s, r"%?[0-9]+$" => ""))
 
 """Candidate (lemma key, tag) pairs for scoring."""
-candidates(as::Vector{Analysis}) = [(gold_lemma(a.lemma), t) for a in as for t in postags(a)]
+candidates(as::Vector{Analysis}) =
+    Tuple{String,String}[(gold_lemma(l), t) for a in as for l in (a.lemma, a.aliases...) for t in postags(a)]
 """Candidates that also accept the other Morpheus lemmata of a lexeme."""
 candidates_with_aliases(as::Vector{Analysis}) =
     Tuple{String,String}[(gold_lemma(l), t) for a in as for l in (a.lemma, a.aliases...) for t in postags(a)]

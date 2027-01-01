@@ -42,6 +42,7 @@ end
     @test length(expand(Features("masc/fem nom/acc/voc pl"))) == 6
     @test M.restrict(Features("fem"), Features("masc nom sg")) === nothing
     @test M.restrict(Features("fem"), Features("masc/fem nom sg")) == Features("fem nom sg")
+    @test M.restrict(Features("comp"), Features("masc nom sg")) == Features("masc nom sg comp")
     @test postag(:verb, f) == "v3saia---"
     @test postag(:verb, Features("pres ind mp 1 sg")) == "v1spie---"
     @test postag(:adjective, Features("fem dat pl comp")) == "a-p---fdc"
@@ -147,6 +148,13 @@ end
     @test ("δεινός", "a-p---mnc") in readings("δεινότεροι")
     @test ("καλός", "d--------") in readings("καλῶς")
     @test ("ὁ", "l-s---mn-") in readings("ὁ")
+    @test all(a -> a.pos == :adjective, filter(a -> a.lemma in ("ἄλλος", "τοιοῦτος", "τοσοῦτος", "οὐδείς"),
+        vcat(analyze(A, "ἄλλος"), analyze(A, "τοιοῦτος"), analyze(A, "τοσοῦτος"), analyze(A, "οὐδείς"))))
+    @test all(a -> a.pos == :pronoun, filter(a -> a.lemma == "οὗτος", analyze(A, "οὗτος")))
+    @test any(a -> a.lemma == "ἁπλόος" && a.features.degree == M.Features("comp").degree, analyze(A, "ἁπλούστερος"))
+    @test any(a -> a.lemma == "βέλτιστος" && a.features.degree == M.Features("superl").degree, analyze(A, "βέλτιστος"))
+    ly = filter(a -> a.lemma == "λυτός", analyze(A, "λυτός"))
+    @test !isempty(ly) && all(a -> a.pos == :verbal_adjective && "lu/w" in a.verbs && !isempty(a.urns), ly)
 end
 
 @testset "surface variants" begin
@@ -163,9 +171,11 @@ end
 end
 
 @testset "profiles" begin
-    @test isempty(analyze(A, "ἀνθρώποιο"; profile="attic"))
+    attic_epic = analyze(A, "ἀνθρώποιο"; profile="attic")
+    @test !isempty(attic_epic)
     @test !isempty(analyze(A, "ἀνθρώποιο"; profile="epic"))
-    @test !isempty(analyze(A, "ἀνθρώποιο"; profile="attic-ranked"))
+    both = analyze(A, "ἀνθρώπους"; profile="attic")
+    @test !isempty(both) && (both[1].dialects == 0 || both[1].dialects & M.D_ATTIC != 0)
     @test "ἄνθρωπος" in lemmata("ἀνθρωπος"; profile=Profile(ignore_accents=true))
     @test_throws ErrorException profile("klingon")
     mktempdir() do d
@@ -259,7 +269,9 @@ end
     C = compare(A, fs, B; details=false)
     @test C.total.base > 1900
     @test C.total.found / C.total.base >= 0.98
-    @test C.total.extra / C.total.ours < 0.01
+    # Guessed compounds are kept and marked, so the extra rate is higher than
+    # when they appeared only as a fallback.
+    @test C.total.extra / C.total.ours < 0.08
     @test !isempty(read_debug_baseline(base("morpheus", "lysias1-d.txt")))
     @test M.split_form_lemma("a)na/,kata/-lu/w") == ("", "a)na/,kata/-lu/w")
     @test M.split_form_lemma("lo/gos,lo/gos") == ("lo/gos", "lo/gos")

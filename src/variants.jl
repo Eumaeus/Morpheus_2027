@@ -70,8 +70,9 @@ end
 
 function cased(c::Ctx, w::Word; short_final=false)
     hits = literal(c, w; short_final=short_final)
-    if isempty(hits) && iscapitalized(w) && enabled(c, :lowercase)
-        hits = tag([g for (g, _) in literal(c, decapitalize(w); short_final=short_final)], ["lowercase"])
+    # A capital may be a proper name or the start of a sentence. Keep both readings.
+    if iscapitalized(w) && enabled(c, :lowercase)
+        append!(hits, tag([g for (g, _) in literal(c, decapitalize(w); short_final=short_final)], ["lowercase"]))
     end
     return hits
 end
@@ -204,7 +205,14 @@ end
 
 # ---------------------------------------------------------------- results
 
-pos_of(g::Generated) = g.features.gender == F_ADV ? :adverb : g.pos
+function pos_of(L::Lexicon, g::Generated)
+    g.features.gender == F_ADV && return :adverb
+    if g.lexeme != 0
+        lp = L.lexemes[g.lexeme].pos
+        lp in (:adjective, :verbal_adjective) && g.pos in (:pronoun, :adjective, :verbal_adjective) && return lp
+    end
+    return g.pos
+end
 
 function comparison_key(L::Lexicon, g::Generated)
     if g.lexeme != 0
@@ -220,11 +228,12 @@ function to_analysis(L::Lexicon, token::String, g::Generated, tr::Vector{String}
     x = g.lexeme != 0 ? L.lexemes[g.lexeme] : nothing
     return Analysis(token, to_unicode(g.form), lemma(L, g),
         x === nothing ? L.lexemes[g.base].id * "+" * join(g.preverbs, '+') : x.id,
-        comparison_key(L, g), pos_of(g), g.features, g.class.id, g.dialects, g.flags,
+        comparison_key(L, g), pos_of(L, g), g.features, g.class.id, g.dialects, g.flags,
         x === nothing ? String[] : get(L.links, g.lexeme, String[]),
         g.stem_id, g.rule_id, vcat(tr, g.trace), g.source,
         x !== nothing && !x.provisional,
-        x === nothing ? NO_TRACE : aliases_of(L, g))
+        x === nothing ? NO_TRACE : aliases_of(L, g),
+        x === nothing ? String[] : get(L.verbs, g.lexeme, String[]))
 end
 
 function aliases_of(L::Lexicon, g::Generated)
@@ -251,13 +260,14 @@ function finalize(L::Lexicon, token::String, hits::Vector{Hit}, p::Profile)
             fl = o.flags
             has(a.flags, FL_UNAUGMENTED) || (fl &= ~FL_UNAUGMENTED)
             out[j] = Analysis(o.token, o.form, o.lemma, o.lexeme_id, o.key, o.pos, o.features, o.class,
-                d, fl, o.urns, o.stem_id, o.rule_id, o.trace, o.source, o.attested, o.aliases)
+                d, fl, o.urns, o.stem_id, o.rule_id, o.trace, o.source, o.attested, o.aliases, o.verbs)
         end
     end
     if p.open_compounds == :fallback && any(a -> a.attested, out)
         filter!(a -> a.attested, out)
     end
     rank(a) = (a.attested ? 0 : 1,
+               isempty(a.urns) ? 1 : 0,
                (compatible(p.dialects, a.dialects) && !has(a.flags, p.exclude)) ? 0 : 1,
                has(a.flags, FL_UNAUGMENTED) ? 1 : 0,
                (a.dialects == 0 || a.dialects & D_ATTIC != 0) ? 0 : 1,
