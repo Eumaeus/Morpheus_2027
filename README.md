@@ -61,13 +61,16 @@ files; see `profiles/lysias.toml`.
 `--dramaturg` writes the six-column TSV that Dramaturg.jl's `align_lemmata.jl`
 produces, so it can replace the Morpheus, parsing and alignment steps.
 `--full` writes a wider TSV with `lexeme_id`, the original Morpheus lemma,
-dialects, provenance, and the verb a verbal adjective is formed from. Both
-are described in [docs/formats.md](docs/formats.md).
+dialects, provenance, the verb a verbal adjective is formed from, and the
+LSJ short meaning of each link. Both are described in
+[docs/formats.md](docs/formats.md).
 
 When several Morpheus lemmata name the same compound, the displayed lemma is
 the one that resolves to an LSJ entry. Analyses are linked to LSJ, and a
 Morpheus homograph number selects the LSJ entry marked (A), (B), and so on,
-where LSJ makes that distinction. Verbal adjectives are their own part of
+where LSJ makes that distinction. Each linked analysis carries the concise
+LSJ meaning from Dramaturg's `lsj_short_defs.tsv`. For `λέγω`, the reading
+whose short meaning begins with "say" is listed first. Verbal adjectives are their own part of
 speech, keep their LSJ link, and name the verb they come from. Comparatives
 and superlatives, including irregular ones, carry degree `c` or `s`. The
 nine-character tag still writes a verbal adjective as `a`, because that is
@@ -106,6 +109,6 @@ generous license; that conversation is the basis recorded here, and it does
 not erase the published notices.
 
 - [data/morpheus/](data/morpheus/README.md): lexicon and grammar tables from Morpheus (repository MPL 2.0; Perseus release CC BY-SA 3.0).
-- [data/lsj-links/](data/lsj-links/README.md): links to LSJ from Dramaturg.jl (LSJ "CC 3.0 NC-BY-SA").
+- [data/lsj-links/](data/lsj-links/README.md): links to LSJ and LSJ short definitions from Dramaturg.jl (LSJ "CC 3.0 NC-BY-SA").
 - [baseline/](baseline/README.md): frozen Morpheus output and the AGDT treebank (AGDT CC BY-SA 3.0).
 - [results/](results/README.md): output derived from the above.

@@ -805,12 +805,31 @@ function write_report(S::State, dir, linkstats)
 end
 
 """
+    write_short_defs(src, dest) -> count
+
+Copy Dramaturg's `lsj_short_defs.tsv` (`urn`, shortened entry) to `dest`.
+Comment lines beginning with `//` are skipped.
+"""
+function write_short_defs(src::AbstractString, dest::AbstractString)
+    T = Table(["urn", "short"])
+    for line in eachline(src)
+        (isempty(line) || startswith(line, "//") || startswith(line, "#")) && continue
+        parts = split(line, '\t'; limit=2, keepempty=true)
+        length(parts) == 2 || error("short definition without a tab in $src")
+        addrow!(T; urn=parts[1], short=parts[2])
+    end
+    write_table(dest, T)
+    return length(T.rows)
+end
+
+"""
     import_morpheus(root, out; classes, lsj_index, links_out)
 
 Convert a checkout of perseids-tools/morpheus into tables under `out`.
 """
 function import_morpheus(root::AbstractString, out::AbstractString;
-                         classes=MILESTONE_CLASSES, lsj_index=nothing, links_out=nothing, lsj_cex=nothing)
+                         classes=MILESTONE_CLASSES, lsj_index=nothing, links_out=nothing, lsj_cex=nothing,
+                         lsj_short=nothing)
     lib = joinpath(root, "stemlib", "Greek")
     cls = Dict(k => classify(k, v) for (k, v) in read_class_table(joinpath(lib, "rule_files", "stemtypes.table")))
     derivs = Set(keys(read_class_table(joinpath(lib, "rule_files", "derivtypes.table"))))
@@ -853,6 +872,10 @@ function import_morpheus(root::AbstractString, out::AbstractString;
         write_table(joinpath(out, "compounds.tsv"), T["compounds"])
         write_table(joinpath(out, "verb_links.tsv"), T["verb_links"])
         write_table(joinpath(links_out, "links.tsv"), L)
+    end
+    if lsj_short !== nothing
+        dest = links_out === nothing ? joinpath(out, "lsj-links") : links_out
+        stats["short definitions"] = write_short_defs(lsj_short, joinpath(dest, "short_defs.tsv"))
     end
     write_report(S, joinpath(out, "import-report"), stats)
     return S.R

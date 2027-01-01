@@ -14,7 +14,7 @@ export Features, feature_string, values_of, expand, dialect_string, flag_string
 export Lexicon, load_lexicon, load!, find_lexemes
 export Generated, generate, lemma
 export Profile, profile, load_profile, ALL_DIALECTS
-export Analyzer, Analysis, analyze, analyze_all
+export Analyzer, Analysis, analyze, analyze_all, first_short_meaning
 export postag, postags, dramaturg_rows, write_dramaturg, write_full
 export read_baseline, read_debug_baseline, read_agdt, compare, score_gold, carry_over
 

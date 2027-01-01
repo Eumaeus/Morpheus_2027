@@ -197,6 +197,7 @@ end
     col = Dict(h => i for (i, h) in enumerate(t[1]))
     @test all(r -> length(r) == length(M.FULL_HEADER), t)
     @test all(r -> startswith(r[col["lexeme_id"]], "L") && r[col["morpheus_lemma"]] != "", t[2:end])
+    @test any(r -> startswith(r[col["short_meaning"]], "ἄδικος;"), t[2:end])
     rebuilt = Set(join([r[col[c]] for c in ("token", "beta_form", "dramaturg_lemma", "beta_lemma", "lsj_urn", "postag")], '\t') for r in t[2:end])
     @test all(r -> join(r, '\t') in rebuilt, rows)
     @test M.lemma_forms("ἀντί-βολέω")[2] == "a)nti/-bole/w"
@@ -211,6 +212,18 @@ end
 @testset "identity and aliases" begin
     as = filter(a -> a.key == "le/gw2", analyze(A, "λέγειν"))
     @test !isempty(as) && all(a -> isempty(a.aliases), as)
+    verbs = filter(a -> a.key in ("le/gw1", "le/gw2", "le/gw3"), analyze(A, "λέγει"))
+    @test !isempty(verbs) && verbs[1].key == "le/gw3"
+    @test Set(a.key for a in verbs) == Set(["le/gw1", "le/gw2", "le/gw3"])
+    @test all(a -> !isempty(a.urns), verbs)
+    @test all(a -> !isempty(first_short_meaning(a)), verbs)
+    @test startswith(lowercase(strip(split(first_short_meaning(verbs[1]), ';')[2])), "say")
+    @test any(a -> a.key == "le/gw1" && occursin("lay", first_short_meaning(a)), verbs)
+    @test any(a -> a.key == "le/gw2" && occursin("say", first_short_meaning(a)), verbs)
+    say = findfirst(a -> a.key == "le/gw3", verbs)
+    gather = findfirst(a -> a.key == "le/gw2", verbs)
+    lay = findfirst(a -> a.key == "le/gw1", verbs)
+    @test say < gather < lay
     @test any(a -> "dia/-diaita/w" in a.aliases, analyze(A, "διῃτώμην"))
     @test any(a -> a.key == "e)mpi/ptw" && "e)mpi/tnw" in a.aliases, analyze(A, "ἐμπεσεῖν"))
     a = only(filter(a -> a.key == "a)nti/-bole/w", analyze(A, "ἠντεβόλει")))
@@ -225,6 +238,7 @@ end
         L2 = load_lexicon(; links=nothing, extra=[d])
         a = only(analyze(Analyzer(L2), "βλιτυροῦ"))
         @test a.lexeme_id == "X1" && a.urns == ["urn:test:1"] && a.source == "editor"
+        @test a.short_meanings == [""]
     end
 end
 
@@ -252,10 +266,13 @@ end
         @test "unknown class" in reasons && "nominal derivation from verb roots" in reasons
         @test "compound whose base verb is absent" in reasons
         @test R.deferred["ma_matos"] == 1
+        put("short.tsv", "// comment\nurn:test:7\tἄδικος; unjust\n")
+        M.Importer.write_short_defs(joinpath(d, "short.tsv"), joinpath(d, "links", "short_defs.tsv"))
         L2 = load_lexicon(out; links=joinpath(d, "links"))
         A2 = Analyzer(L2)
         a = only(analyze(A2, "ἄδικος"))
         @test a.pos == :adjective && a.key == "a)/dikos" && a.urns == ["urn:test:7"]
+        @test a.short_meanings == ["ἄδικος; unjust"]
         @test a.lexeme_id == M.Importer.sid("L", "a)/dikos")
         @test only(analyze(A2, "ἀπολύω")).lemma == "ἀπολύω"
         @test only(analyze(A2, "καί")).pos == :conjunction

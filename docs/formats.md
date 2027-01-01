@@ -17,6 +17,7 @@ length is written with a combining macron or breve. Column lists are in
 | `compounds` | attested compound verb (preverbs + base lexeme) |
 | `preverbs`, `augments`, `crasis` | sound and surface rules |
 | `links` | link from a lexeme to a lexicon URN |
+| `short_defs` | LSJ URN and the concise definition shown before the full article |
 | `verb_links` | verbal adjective linked back to its verb |
 
 Ids are hashes of the source content, so reimporting the same data gives the
@@ -55,6 +56,7 @@ One row per analysis, feature combination and LSJ link.
 | `lemma` | Display lemma |
 | `pos`, `features`, `postag` | Part of speech, readable features, nine-character tag |
 | `lsj_urn` | Linked lexicon entry, or empty |
+| `short_meaning` | Concise LSJ definition for that URN, or empty |
 | `beta_form`, `dramaturg_lemma`, `beta_lemma` | The remaining columns of the Dramaturg row |
 | `class`, `dialects`, `flags` | Inflection class, dialects, behavioral flags |
 | `attested` | `0` for unattested compounds and provisional lemmata |
